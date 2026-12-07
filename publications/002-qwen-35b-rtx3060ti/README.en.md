@@ -2,7 +2,7 @@
 
 [Srpski](README.md)
 
-## Running a 35B MoE Language Model on an 8 GB GPU: Performance Optimization and Serbian Language Evaluation
+## Qwen4-35B-A3B on llama.cpp with an 8 GB GPU (RTX 3060 Ti): ~45 tok/s, but Serbian language quality did not meet project criteria
 
 Experiments: December 6, 2026.
 
