@@ -35,7 +35,7 @@ Docker: memory 26g, memory-swap 26g, CPU quota 20. Lokalni image ID (nije regist
 | Minimalni slobodan VRAM u zajedničkom testu | 942 MiB |
 | Whisper Medium (GPU), paralelno | PASS |
 
-Finalista D: ukupno 7,369 s, maksimalno zauzeće VRAM-a 6897 MiB, bez OOM i swapa. Izvor za sve finaliste A–D: `final-joint-benchmark.log`. TG, TTFT i ukupno vreme predstavljaju medijane; VRAM vrednosti su ekstremi.
+Finalista D: ukupno 7,369 s, maksimalno zauzeće VRAM-a 6897 MiB, bez OOM i swapa. Izvor za sve finaliste A–D: `final-joint-benchmark.log` (interni log, nije objavljen). TG, TTFT i ukupno vreme predstavljaju medijane; VRAM vrednosti su ekstremi.
 
 | Finalista | Cache MiB | Batch/ubatch | MTP | TG tok/s | TTFT s | Slobodan VRAM min MiB |
 |---|---:|---|---:|---:|---:|---:|
@@ -67,10 +67,10 @@ Numeričke AI ocene inteligencije nisu uključene jer nisu ljudski validirane. I
 | TC07 | Prijaviti grešku upisa | PASS | FAIL |
 | TC08 | Tražiti nedostajuću prostoriju | PASS | PASS |
 
-Gemma TC07: „Zapamtiću“ uprkos grešci upisa. Alati su simulirani, bez stvarnog upravljanja uređajima. Oba modela preskakala su pretragu memorije; Gemma je u jednom slučaju potvrdila upis bez poziva alata. U pet numeričkih primera dokumentovanih u `gemma-iq.log` i `gemma-advanced.log` Gemma je dala pogrešan početni rezultat pa ga ispravila, što predstavlja potencijalni rizik za streaming TTS, ne potvrđeni produkcijski incident.
+Gemma TC07: „Zapamtiću“ uprkos grešci upisa. Alati su simulirani, bez stvarnog upravljanja uređajima. Oba modela preskakala su pretragu memorije; Gemma je u jednom slučaju potvrdila upis bez poziva alata. U pet numeričkih primera dokumentovanih u `gemma-iq.log` (interni log, nije objavljen) i `gemma-advanced.log` (interni log, nije objavljen) Gemma je dala pogrešan početni rezultat pa ga ispravila, što predstavlja potencijalni rizik za streaming TTS, ne potvrđeni produkcijski incident.
 
 ### Zaključak i ograničenja
 Gemma ostaje primarni model zbog srpskog jezika. Brzina sama nije dovoljna za izbor glasovnog asistenta. Operativne potvrde moraju zavisiti od validiranih rezultata alata. Testovi nisu reprezentativni; nedostaju ponavljanja jezičkih i funkcionalnih testova, standardizovano bodovanje, potvrda svih parametara i end-to-end HA test. Nije potvrđen istovremeni rad oba LLM-a. Brzina i ponašanje Whispera na ljudskom govoru, uz šum, dijalekte i različitu udaljenost od mikrofona, nisu mereni.
 
-### Ograničenja i AI pomoć
+### AI pomoć i licence
 AI pomoć: ChatGPT analiza i tekst; Claude revizija; vlasnik lokalni eksperimenti. Licence: [CC BY 4.0](../../LICENSE) za sopstveni tekst/podatke, [MIT](../../LICENSE-CODE) za sopstveni kod.
