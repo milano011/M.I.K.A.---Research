@@ -2,7 +2,7 @@
 
 [Srpski](README.md)
 
-## Gemma 4 26B MoE on Ollama with an 8 GB GPU (RTX 3060 Ti): ~40% faster generation by disabling default speculative decoding (MTP draft), and Serbian language quality
+## Gemma 4 26B MoE on Ollama with an 8 GB GPU (RTX 3060 Ti): ~40% faster generation after disabling default speculative decoding (MTP draft), and Serbian language quality
 
 Experiments: November 2026.
 
