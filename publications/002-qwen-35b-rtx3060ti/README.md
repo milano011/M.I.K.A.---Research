@@ -1,4 +1,4 @@
-# M.I.K.A. Research — Studija 001
+# M.I.K.A. Research — Studija 002
 
 [English](README.en.md)
 

@@ -1,4 +1,4 @@
-# M.I.K.A. Research — Studija 002
+# M.I.K.A. Research — Studija 001
 
 [English](README.en.md)
 
@@ -92,7 +92,7 @@ Prema izveštaju, nije nezavisno provereno:
 9. Voice Mode Prompt u Open WebUI menja sistemski prompt; uskladiti ga sa pravilima modela.
 10. Model može izmisliti izvršenu radnju ili vreme. Neutralni primer: tvrdi da je lampa uključena bez potvrde. Prompt ublažava problem, ali potvrdu mora kontrolisati sistem.
 11. Model može protumačiti pogrešnu STT transkripciju iz konteksta; rizične uređaje ne izlagati bez pouzdane validacije.
-12. Preskakanje memorijske pretrage, lažne potvrde upisa i samoispravke predstavljaju rizik za alate i streaming TTS. Uporedivi test alata obrađen je u Studiji 001; ovde se ne ponavljaju brojke.
+12. Preskakanje memorijske pretrage, lažne potvrde upisa i samoispravke predstavljaju rizik za alate i streaming TTS. Uporedivi test alata obrađen je u Studiji 002; ovde se ne ponavljaju brojke.
 
 ### Karakter i iskrenost
 

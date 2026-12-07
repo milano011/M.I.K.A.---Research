@@ -23,3 +23,5 @@ Serbian is tested in both scripts, Cyrillic and Latin. Each test states the scri
 ## Publication
 
 Report limitations, failed attempts and upstream optimization credits. Never invent missing measurements. Review [privacy](PRIVACY.en.md) and distribution rights before publication.
+
+A published study number is permanent and does not change.

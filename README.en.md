@@ -30,9 +30,9 @@ Reference environment as of December 2026. Each study specifies its own measurem
 
 ## Publications
 
-[Study 001](publications/001-qwen-35b-rtx3060ti/README.en.md): Qwen 35B MoE on an RTX 3060 Ti with 8 GB VRAM. **Published**.
+[Study 001](publications/001-gemma4-26b-ollama-rtx3060ti/README.en.md): Gemma 4 26B MoE on Ollama, RTX 3060 Ti 8 GB — **Published**.
 
-[Study 002](publications/002-gemma4-26b-ollama-rtx3060ti/README.en.md): Gemma 4 26B MoE on Ollama, RTX 3060 Ti 8 GB — **Published**.
+[Study 002](publications/002-qwen-35b-rtx3060ti/README.en.md): Qwen 35B MoE on an RTX 3060 Ti with 8 GB VRAM. **Published**.
 
 [Methodology](METHODOLOGY.en.md) · [AI disclosure](AI-DISCLOSURE.en.md) · [Privacy](PRIVACY.en.md) · [Roadmap](ROADMAP.en.md)
 

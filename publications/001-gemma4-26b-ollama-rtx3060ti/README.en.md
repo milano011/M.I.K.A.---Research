@@ -1,4 +1,4 @@
-# M.I.K.A. Research — Study 002
+# M.I.K.A. Research — Study 001
 
 [Srpski](README.md)
 
@@ -92,7 +92,7 @@ Reported, not independently verified:
 9. Open WebUI Voice Mode Prompt changes the system prompt; align it with model rules.
 10. The model may invent completed actions or time. Neutral example: claiming a lamp is on without confirmation. Prompt rules mitigate the problem, but the system must enforce confirmation.
 11. The model may interpret incorrect STT transcription using context; do not expose risky devices without reliable validation.
-12. Skipped memory searches, false write confirmations and self-corrections pose tool and streaming TTS risks. Comparable tool testing is covered in Study 001; numerical results are not repeated here.
+12. Skipped memory searches, false write confirmations and self-corrections pose tool and streaming TTS risks. Comparable tool testing is covered in Study 002; numerical results are not repeated here.
 
 ### Personality and honesty
 

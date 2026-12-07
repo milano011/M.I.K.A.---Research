@@ -23,3 +23,5 @@ Srpski testiramo na oba pisma, ćirilici i latinici. Za svaki test navodimo pism
 ## Objavljivanje
 
 Objavljujemo ograničenja, neuspešne pokušaje i izvore optimizacija. Nedostajuća merenja ne izmišljamo. Pre objave proveravamo [privatnost](PRIVACY.md) i prava na distribuciju.
+
+Broj objavljene studije je trajan i ne menja se.

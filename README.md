@@ -30,9 +30,9 @@ Referentno okruženje iz decembra 2026. Svaka studija navodi sopstvene uslove me
 
 ## Publikacije
 
-[Studija #001 — Qwen 35B MoE na RTX 3060 Ti 8 GB](publications/001-qwen-35b-rtx3060ti/README.md) — **objavljeno**.
+[Studija #001 — Gemma 4 26B MoE na Ollami, RTX 3060 Ti 8 GB](publications/001-gemma4-26b-ollama-rtx3060ti/README.md) — **objavljeno**.
 
-[Studija #002 — Gemma 4 26B MoE na Ollami, RTX 3060 Ti 8 GB](publications/002-gemma4-26b-ollama-rtx3060ti/README.md) — **objavljeno**.
+[Studija #002 — Qwen 35B MoE na RTX 3060 Ti 8 GB](publications/002-qwen-35b-rtx3060ti/README.md) — **objavljeno**.
 
 ## Principi
 
