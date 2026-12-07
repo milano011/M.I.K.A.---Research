@@ -13,6 +13,21 @@ Independent research into local AI, language model optimization on accessible ha
 - Speech recognition and synthesis.
 - Local home assistant architecture and security.
 
+## Research environment
+
+| Component | Configuration |
+|---|---|
+| CPU | Intel Xeon E5-2673 v4 |
+| RAM | 48 GB |
+| GPU | NVIDIA GeForce RTX 3060 Ti, 8 GB VRAM |
+| Virtualization | Proxmox / LXC |
+| LXC memory | 32 GiB RAM + 2 GiB swap |
+| Containers | Docker |
+| NVIDIA driver | 580.178.04 |
+| CUDA (reported version) | 13.0 |
+
+Reference environment as of December 2026. Each study specifies its own measurement conditions. RAM speed, storage and OS version await confirmation.
+
 ## Publications
 
 [Study 001](publications/001-qwen-35b-rtx3060ti/README.en.md): Qwen 35B MoE on an RTX 3060 Ti with 8 GB VRAM. In preparation; results pending verification.
