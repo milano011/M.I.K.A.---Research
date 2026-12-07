@@ -8,6 +8,11 @@ Srpski | [English](README.en.md)
 
 Nezavisni istraživački projekat posvećen lokalnoj veštačkoj inteligenciji, optimizaciji jezičkih modela na pristupačnom hardveru i kvalitetu srpskog jezika.
 
+## Ključni nalazi
+
+- Gemma 4 26B na Ollami 0.34.4, 8 GB VRAM-a, deo modela na CPU-u: isključivanje podrazumevanog MTP drafta (`draft_num_predict 0`) povećalo je medijanu brzine generisanja sa 22,84 na 31,88 tok/s (oko 40%). [Studija 001](publications/001-gemma4-26b-ollama-rtx3060ti/README.md)
+- Qwen4-35B-A3B na llama.cpp dostigao je 45,56 tok/s uz Whisper na istom GPU-u sa 8 GB VRAM-a, ali kvalitet srpskog jezika nije zadovoljio kriterijume projekta. [Studija 002](publications/002-qwen-35b-rtx3060ti/README.md)
+
 ## Oblasti istraživanja
 
 - Performanse lokalnih jezičkih modela i raspodela između CPU-a i GPU-a.
