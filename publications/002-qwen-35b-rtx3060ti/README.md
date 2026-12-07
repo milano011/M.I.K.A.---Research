@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-## Pokretanje 35B MoE modela na GPU-u sa 8 GB VRAM-a: optimizacija performansi i evaluacija srpskog jezika
+## Qwen4-35B-A3B na llama.cpp sa 8 GB VRAM-a (RTX 3060 Ti): oko 45 tok/s, ali kvalitet srpskog jezika nije zadovoljio kriterijume
 
 Eksperimenti: 6. decembar 2026.
 
