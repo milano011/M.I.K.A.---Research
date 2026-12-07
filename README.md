@@ -1,3 +1,5 @@
+![M.I.K.A. Research](banner.jpg)
+
 # M.I.K.A. — Research
 
 **Moj Inteligentni Kućni Asistent**
