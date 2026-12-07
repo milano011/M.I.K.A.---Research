@@ -17,6 +17,6 @@ Independent research into local AI, language model optimization on accessible ha
 
 [Study 001](publications/001-qwen-35b-rtx3060ti/README.en.md): Qwen 35B MoE on an RTX 3060 Ti with 8 GB VRAM. In preparation; results pending verification.
 
-[Methodology](METHODOLOGY.en.md) · [AI disclosure](AI-DISCLOSURE.en.md) · [Roadmap](ROADMAP.en.md)
+[Methodology](METHODOLOGY.en.md) · [AI disclosure](AI-DISCLOSURE.en.md) · [Privacy](PRIVACY.en.md) · [Roadmap](ROADMAP.en.md)
 
 Project lead: [milano011](https://github.com/milano011).
