@@ -19,4 +19,10 @@ Independent research into local AI, language model optimization on accessible ha
 
 [Methodology](METHODOLOGY.en.md) · [AI disclosure](AI-DISCLOSURE.en.md) · [Privacy](PRIVACY.en.md) · [Roadmap](ROADMAP.en.md)
 
+## License
+
+Text, results and data: [CC BY 4.0](LICENSE). Code and scripts: [MIT](LICENSE-CODE). Free to use with attribution.
+
+Third-party materials retain their original licenses.
+
 Project lead: [milano011](https://github.com/milano011).
