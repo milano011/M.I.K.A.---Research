@@ -13,6 +13,21 @@ Nezavisni istraživački projekat posvećen lokalnoj veštačkoj inteligenciji, 
 - Prepoznavanje i sinteza govora.
 - Arhitektura i bezbednost lokalnih kućnih asistenata.
 
+## Istraživačko okruženje
+
+| Komponenta | Konfiguracija |
+|---|---|
+| CPU | Intel Xeon E5-2673 v4 |
+| RAM | 48 GB |
+| GPU | NVIDIA GeForce RTX 3060 Ti, 8 GB VRAM |
+| Virtualizacija | Proxmox / LXC |
+| LXC memorija | 32 GiB RAM + 2 GiB swap |
+| Kontejnerizacija | Docker |
+| NVIDIA drajver | 580.178.04 |
+| CUDA (prijavljena verzija) | 13.0 |
+
+Referentno okruženje iz decembra 2026. Svaka studija navodi sopstvene uslove merenja. Brzina RAM-a, diskovi i verzija OS-a čekaju potvrdu.
+
 ## Publikacije
 
 [Studija #001 — Qwen 35B MoE na RTX 3060 Ti 8 GB](publications/001-qwen-35b-rtx3060ti/README.md) — u pripremi. Rezultati čekaju proveru originalnih merenja.
