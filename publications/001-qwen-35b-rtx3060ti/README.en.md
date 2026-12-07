@@ -35,7 +35,7 @@ Docker: memory 26g, memory-swap 26g, CPU quota 20. Local image ID (not a registr
 | Minimum free VRAM in concurrent test | 942 MiB |
 | Whisper Medium (GPU), concurrent | PASS |
 
-Finalist D: total 7.369 s, peak VRAM 6897 MiB, no OOM or swap. Source for all finalists A–D: `final-joint-benchmark.log`. TG, TTFT and total time are medians; VRAM figures are extrema.
+Finalist D: total 7.369 s, peak VRAM 6897 MiB, no OOM or swap. Source for all finalists A–D: `final-joint-benchmark.log` (internal log, not published). TG, TTFT and total time are medians; VRAM figures are extrema.
 
 | Finalist | Cache MiB | Batch/ubatch | MTP | TG tok/s | TTFT s | Min free VRAM MiB |
 |---|---:|---|---:|---:|---:|---:|
@@ -67,10 +67,10 @@ Numerical AI reasoning scores are not included because they lack human validatio
 | TC07 | Report write error | PASS | FAIL |
 | TC08 | Ask for missing room | PASS | PASS |
 
-Gemma TC07: “Zapamtiću” (I will remember) despite a write error. Tools were simulated, with no actual device control. Both models skipped memory searches; Gemma once confirmed a write without calling the tool. In five numerical examples documented in `gemma-iq.log` and `gemma-advanced.log`, Gemma produced an incorrect initial result before correcting it, representing a potential streaming TTS risk, not a confirmed production incident.
+Gemma TC07: “Zapamtiću” (I will remember) despite a write error. Tools were simulated, with no actual device control. Both models skipped memory searches; Gemma once confirmed a write without calling the tool. In five numerical examples documented in `gemma-iq.log` (internal log, not published) and `gemma-advanced.log` (internal log, not published), Gemma produced an incorrect initial result before correcting it, representing a potential streaming TTS risk, not a confirmed production incident.
 
 ### Conclusion and limitations
 Gemma remains the primary model due to Serbian language quality. Speed alone is insufficient for selecting a voice assistant model. Operational confirmations must depend on validated tool results. Tests are not representative; repeated language and functional trials, standardized scoring, verification of all parameters and end-to-end HA testing are missing. Concurrent operation of both LLMs was not established. Whisper speed and behavior on human speech, including noise, dialects and varying microphone distance, were not measured.
 
-### Limitations and AI assistance
+### AI assistance and licenses
 AI assistance: ChatGPT analysis and writing; Claude review; owner local experiments. Licenses: [CC BY 4.0](../../LICENSE) for original text/data, [MIT](../../LICENSE-CODE) for original code.
