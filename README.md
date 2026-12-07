@@ -30,7 +30,7 @@ Referentno okruženje iz decembra 2026. Svaka studija navodi sopstvene uslove me
 
 ## Publikacije
 
-[Studija #001 — Qwen 35B MoE na RTX 3060 Ti 8 GB](publications/001-qwen-35b-rtx3060ti/README.md) — u pripremi. Rezultati čekaju proveru originalnih merenja.
+[Studija #001 — Qwen 35B MoE na RTX 3060 Ti 8 GB](publications/001-qwen-35b-rtx3060ti/README.md) — **objavljeno**.
 
 ## Principi
 
