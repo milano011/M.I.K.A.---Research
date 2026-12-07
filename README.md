@@ -23,4 +23,10 @@ Nezavisni istraživački projekat posvećen lokalnoj veštačkoj inteligenciji, 
 
 Objavljujemo proverljive rezultate, ograničenja i neuspešne eksperimente. Srpski je primarni jezik projekta; engleska izdanja namenjena su međunarodnoj zajednici.
 
+## Licenca
+
+Tekstovi, rezultati i podaci: [CC BY 4.0](LICENSE). Kod i skripte: [MIT](LICENSE-CODE). Slobodno koristite uz navođenje izvora.
+
+Materijali trećih strana zadržavaju originalne licence.
+
 Projekat vodi [milano011](https://github.com/milano011).
