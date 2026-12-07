@@ -8,6 +8,11 @@
 
 Independent research into local AI, language model optimization on accessible hardware, and Serbian language quality.
 
+## Key findings
+
+- Gemma 4 26B on Ollama 0.34.4, 8 GB VRAM, partial CPU offload: disabling the default MTP draft (`draft_num_predict 0`) raised median generation speed from 22.84 to 31.88 tok/s (~40%). [Study 001](publications/001-gemma4-26b-ollama-rtx3060ti/README.en.md)
+- Qwen4-35B-A3B on llama.cpp reached 45.56 tok/s alongside Whisper on the same 8 GB GPU, but Serbian output did not meet project criteria. [Study 002](publications/002-qwen-35b-rtx3060ti/README.en.md)
+
 ## Research areas
 
 - Local LLM performance and CPU/GPU offloading.
