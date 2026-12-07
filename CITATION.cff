@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite them as below."
+title: "M.I.K.A. Research — Local AI on consumer hardware and Serbian language quality"
+authors:
+  - alias: milano011
+type: dataset
+repository-code: "https://github.com/milano011/M.I.K.A.---Research"
+license: CC-BY-4.0
+keywords:
+  - local LLM
+  - Gemma 4
+  - Ollama
+  - llama.cpp
+  - speculative decoding
+  - 8 GB VRAM
+  - Serbian language
+date-released: 2026-12-07
