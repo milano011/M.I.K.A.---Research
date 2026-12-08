@@ -9,6 +9,14 @@ Engleski naslov: *Gemma 4 26B on an 8 GB GPU: llama.cpp vs Ollama — generation
 Eksperimenti: 7–8. decembar 2026.  
 Status: nacrt za pregled, nije objavljen.
 
+### Ukratko
+
+Gemma 4 26B Q4_K_M testirana je 7–8. decembra 2026. na RTX 3060 Ti sa 8 GB VRAM-a (memorije grafičke kartice), uz Ollamu 0.34.4 i llama.cpp b13024. U dokumentovanom opterećenju na ovom hardveru proseci generisanja iznose 32,456 i 44,591 tok/s, a obrade 2813 tokena bez keša 394,650 i 504,450 tok/s. Integracija llama.cpp sa Home Assistantom ostaje otvorena. Studija je nacrt.
+
+![Prosek generisanja 32,456 prema 44,591 tok/s (+37,4%), obrada 394,650 prema 504,450 tok/s (+27,8%), TTFT 7,265 prema 5,519 s; dokumentovano opterećenje i hardver.](../../assets/study-003-pregled.sr.svg)
+
+Poređenje konfiguracija, ne univerzalna prednost pokretača.
+
 ## Sažetak
 
 Na računaru sa RTX 3060 Ti i 8 GB VRAM-a upoređene su dve konfiguracije istog osnovnog modela Gemma 4 26B MoE, Q4_K_M, sa kontekstom od 16.384 tokena. U dokumentovanom opterećenju llama.cpp b13024 ostvario je prosečno 44,59 tok/s pri generisanju, prema 32,46 tok/s na Ollami 0.34.4 (+37,4%). Pri obradi prompta od 2813 tokena bez pogodaka keša prosečne brzine bile su 504,45 i 394,65 tok/s (+27,8%). Medijana vremena do prvog vidljivog fragmenta odgovora za isti dugi prompt smanjena je sa 7,265 na 5,519 s.
@@ -18,6 +26,18 @@ Obe konfiguracije završile su sekvencijalni test prepoznavanja govora na istom 
 Raniji testovi srpskog jezika i simuliranih alata nisu ustanovili statistički dokazanu razliku u kvalitetu. Rezultati opravdavaju dalju integracionu proveru llama.cpp, ali ne dokazuju njegovu spremnost za zamenu produkcionog glasovnog asistenta.
 
 Oznake: **POTVRĐENO** — rezultat iz proverene arhive; **PRETPOSTAVKA** — moguće tumačenje, nije izolovano dokazano; **OTVORENO** — nije izmereno ili nije potvrđeno. Naknadna potvrda rada produkcije posebno je označena kao posmatranje vlasnika, ne kao benchmark.
+
+## Ključne činjenice
+
+| Stavka | Vrednost |
+|---|---|
+| Model | Gemma 4 26B MoE, Q4_K_M |
+| GPU | RTX 3060 Ti, 8 GB VRAM |
+| Kontekst | 16384 |
+| Verzije | Ollama 0.34.4; llama.cpp b13024 |
+| Datum | 7–8. decembar 2026. |
+| Ponavljanja TG/P2 | 6 Ollama, 3 llama.cpp |
+| Status | Nacrt |
 
 ## Okruženje
 
@@ -41,6 +61,16 @@ Whisper je bio na GPU-u; ComfyUI nije radio. Dva jezička modela nisu istovremen
 
 ### 1. Generisanje i obrada prompta — POTVRĐENO
 
+![Generisanje 32,456 prema 44,591 tok/s, +37,4% u dokumentovanom opterećenju.](../../assets/study-003-generisanje.sr.svg)
+
+Meri generisanje, ne ukupnu glasovnu latenciju.
+
+
+![Obrada 2813 tokena bez keša: 394,650 prema 504,450 tok/s, +27,8% u dokumentovanom opterećenju.](../../assets/study-003-obrada-prompta.sr.svg)
+
+P2 bez keša; rezultat važi za ovo opterećenje.
+
+
 Ollama referenca potiče iz dva kontrolna ciklusa T2 od 8.12.2026, po tri ponavljanja. llama.cpp kandidat E2 meren je u završnoj sesiji istog dana, sa tri ponavljanja. Za generisanje korišćen je isti tekst od 850 ulaznih tokena i 400 izlaznih tokena; prvi zahtev bez keša, sledeća dva sa 845 keširanih tokena. P2 koristi iste tekstove sa različitim identifikatorima na početku radi izbegavanja pogodaka keša: 2813 ulaznih tokena, bez keša, četiri izlazna tokena.
 
 | Metrika | Ollama — prosek / medijana / raspon | llama.cpp — prosek / medijana / raspon | Promena proseka |
@@ -59,6 +89,11 @@ Procenti se računaju iz nezaokruženih proseka. Generisanje i obrada ulaza posm
 
 ### 2. Vreme do prvog tokena (TTFT) — POTVRĐENO
 
+![Medijane TTFT 7,265 prema 5,519 s; ponovljeni dugi 120 prema 75 ms, kratki 262 prema 178 ms; prvi kratki i P1 izostavljeni zbog keša.](../../assets/study-003-ttft.sr.svg)
+
+Medijane prvog vidljivog fragmenta, ne ukupno vreme odgovora.
+
+
 U završnoj sesiji oba pokretača merena su streaming zahtevima sa istim tekstovima. TTFT označava vreme od slanja zahteva do prvog vidljivog fragmenta teksta. Svaki uslov ima tri ponavljanja po pokretaču.
 
 | Uslov | Ollama — medijana (raspon), s | llama.cpp — medijana (raspon), s |
@@ -76,6 +111,11 @@ Hladno pokretanje llama.cpp do prvog vidljivog fragmenta trajalo je 27,539 s (je
 
 ### 3. Prepoznavanje govora i raspoloživi VRAM — POTVRĐENO
 
+![Minimum VRAM-a 936/1442, 904/1410, 808/1314 MiB; razlika 506 MiB je memorijska rezerva, ne bolja obrada govora.](../../assets/study-003-vram-govor.sr.svg)
+
+Ovo je memorijska rezerva, ne bolja obrada govora.
+
+
 Ista tri WAV snimka prirodnog govora (trajanja i SHA256 u arhivi; zvučni format nije posebno dokumentovan) korišćena su u obe lestvice. Whisper radi na GPU-u, dok je jezički model učitan. STT i LLM inferencija nisu istovremeni u ovom testu. Sigurnosni prag za prekid daljih zahteva iznosio je 500 MiB, a prelazak na duži snimak zahtevao je najmanje 700 MiB slobodnog VRAM-a tokom prethodnog koraka. Pre i posle operacija primenjivana je zaštitna provera od 900 MiB.
 
 | Snimak (s) | Ollama — minimum VRAM (MiB) | llama.cpp — minimum VRAM (MiB) | Ollama STT (s) | llama.cpp STT (s) |
@@ -91,6 +131,11 @@ Ovo je nalaz o memorijskoj rezervi, ne o boljoj toleranciji dugog govora ili pro
 **PRETPOSTAVKA:** veća stabilna rezerva VRAM-a mogla bi biti korisna za druga opterećenja. To nije potvrđeno ovim testom. Monitoring registruje prekoračenje praga i sprečava sledeće zahteve; ne garantuje prekid već aktivnog zahteva.
 
 ### 4. Srpski jezik i simulirani alati — POTVRĐENO u ranijim fazama
+
+![AI ocena: 50/42 greške, 1,173/0,941 na 100 jedinica, izbor 36/48 prema 39/48, validni pozivi 24/36 prema 27/36; opisno, simulirani alati.](../../assets/study-003-raniji-testovi.sr.svg)
+
+AI ocena nije nezavisna ni potpuno slepa; statistička značajnost nije ustanovljena.
+
 
 Ranije faze iste studije uključuju jezičke uzorke B1p/B2 i simulirane alate C1p/C2. Ovo nisu nova merenja iz završne sesije. Faze B2 i C2 izvedene su na istoj porodici parametara llama.cpp (isti MoE keš, kontekst 16384 i 20 niti), ali ne nužno na istom kompletnom komandnom redu kao E2 u odeljku B.1.
 
@@ -190,3 +235,27 @@ Ne izmisljaj podatke.
 Ne potvrduj izvrsenje radnje bez uspesnog
 rezultata alata. Timeout znaci nepoznat ishod.
 ```
+
+
+## Česta pitanja
+
+**Može li Gemma 4 26B da radi na 8 GB VRAM-a?** Da, uz CPU/GPU raspodelu u dokumentovanoj konfiguraciji.
+
+**Da li je llama.cpp brži od Ollame?** U dokumentovanom opterećenju na ovom hardveru prosek generisanja je +37,4%, a P2 +27,8%; ne važi univerzalno.
+
+**Koliko tokena u sekundi daje Gemma 4 26B na RTX 3060 Ti?** Prosečno 32,456 na Ollami i 44,591 na llama.cpp u ovom testu.
+
+**Može li Whisper biti na istom GPU-u?** Da, oba pokretača završila su sekvencijalni test snimka od 32,853 s; istovremena inferencija nije potvrđena.
+
+**Da li je llama.cpp bolji za srpski?** Nije ustanovljeno; ocena je AI, nije nezavisna ni potpuno slepa.
+
+**Da li rezultati važe za druge računare?** OTVORENO: potrebna su nova merenja.
+
+## Povezane studije
+
+- [Studija 001](../001-gemma4-26b-ollama-rtx3060ti/README.md) — ista Gemma, ranije Ollama merenje.
+- [Studija 002](../002-qwen-35b-rtx3060ti/README.md) — alternativni model i jezički kriterijumi.
+
+## Kako citirati
+
+milano011. (2026). Gemma 4 26B na GPU-u sa 8 GB VRAM-a: llama.cpp naspram Ollame — brzina generisanja, obrada prompta i glasovno opterećenje. M.I.K.A. Research, Studija 003 (nacrt). https://github.com/milano011/M.I.K.A.---Research/blob/studija-003-nacrt/publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md

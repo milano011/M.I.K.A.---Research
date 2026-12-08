@@ -7,6 +7,14 @@
 Experiments: 7–8 December 2026.  
 Status: draft for review, not formally published.
 
+### At a glance
+
+Gemma 4 26B Q4_K_M was tested on 7–8 December 2026 on an RTX 3060 Ti with 8 GB of VRAM (graphics memory), using Ollama 0.34.4 and llama.cpp b13024. Under the documented workload on this hardware, mean generation was 32.456 vs 44.591 tok/s and uncached 2813-token processing was 394.650 vs 504.450 tok/s. Home Assistant integration with llama.cpp remains open. This study is a draft.
+
+![Mean generation 32.456 vs 44.591 tok/s (+37.4%), processing 394.650 vs 504.450 tok/s (+27.8%), TTFT 7.265 vs 5.519 s; documented workload and hardware.](../../assets/study-003-pregled.en.svg)
+
+Configuration comparison, not a universal runtime advantage.
+
 ## Abstract
 
 Two configurations of the same base model, Gemma 4 26B MoE, Q4_K_M, with a context of 16,384 tokens, were compared on an RTX 3060 Ti with 8 GB of VRAM. Under the documented workload, llama.cpp b13024 achieved an average generation speed of 44.59 tok/s, compared with 32.46 tok/s on Ollama 0.34.4 (+37.4%). For a 2,813-token prompt without cache hits, average processing speeds were 504.45 and 394.65 tok/s (+27.8%). Median time to the first visible response fragment for the same long prompt decreased from 7.265 to 5.519 s.
@@ -16,6 +24,18 @@ Both configurations completed the sequential speech recognition test on the same
 Earlier Serbian language and simulated tool tests did not establish a statistically demonstrated quality difference. The results justify further integration testing of llama.cpp but do not demonstrate its readiness to replace the production voice assistant.
 
 Labels: **CONFIRMED** — result from the verified archive; **HYPOTHESIS** — possible interpretation, not demonstrated in isolation; **OPEN** — not measured or confirmed. Subsequent confirmation of production operation is separately identified as an owner's observation, not a benchmark.
+
+## Key facts
+
+| Item | Value |
+|---|---|
+| Model | Gemma 4 26B MoE, Q4_K_M |
+| GPU | RTX 3060 Ti, 8 GB VRAM |
+| Context | 16384 |
+| Versions | Ollama 0.34.4; llama.cpp b13024 |
+| Date | 7–8 December 2026 |
+| TG/P2 repetitions | 6 Ollama, 3 llama.cpp |
+| Status | Draft |
 
 ## Environment
 
@@ -39,6 +59,16 @@ Whisper was on the GPU; ComfyUI was not running. Two language models were not he
 
 ### 1. Generation and prompt processing — CONFIRMED
 
+![Generation 32.456 vs 44.591 tok/s, +37.4% under the documented workload.](../../assets/study-003-generisanje.en.svg)
+
+Generation, not total voice latency.
+
+
+![2813 uncached tokens: 394.650 vs 504.450 tok/s, +27.8% under the documented workload.](../../assets/study-003-obrada-prompta.en.svg)
+
+Uncached P2; result applies to this workload.
+
+
 The Ollama reference comes from two T2 control cycles on 8 December 2026, with three repetitions each. The llama.cpp E2 candidate was measured in the final session on the same day, with three repetitions. Generation used the same text, with 850 input tokens and 400 output tokens; the first request had no cache hits, and the next two had 845 cached tokens. P2 uses the same texts with different identifiers at the beginning to avoid cache hits: 2,813 input tokens, no cache hits, four output tokens.
 
 | Metric | Ollama — mean / median / range | llama.cpp — mean / median / range | Change in mean |
@@ -57,6 +87,11 @@ Percentages are calculated from unrounded means. Generation and input processing
 
 ### 2. Time to first token (TTFT) — CONFIRMED
 
+![TTFT medians 7.265 vs 5.519 s; repeated long 120 vs 75 ms, short 262 vs 178 ms; first short and P1 omitted due to cache.](../../assets/study-003-ttft.en.svg)
+
+Median first visible fragment, not total response time.
+
+
 In the final session, both runtimes were measured using streaming requests with the same texts. TTFT denotes the time from sending a request to the first visible text fragment. Each condition has three repetitions per runtime.
 
 | Condition | Ollama — median (range), s | llama.cpp — median (range), s |
@@ -74,6 +109,11 @@ A cold llama.cpp launch to the first visible fragment took 27.539 s (one measure
 
 ### 3. Speech recognition and available VRAM — CONFIRMED
 
+![Minimum VRAM 936/1442, 904/1410, 808/1314 MiB; 506 MiB is headroom, not better speech recognition.](../../assets/study-003-vram-govor.en.svg)
+
+Memory headroom, not better speech recognition.
+
+
 The same three natural-speech WAV recordings (durations and SHA256 are in the archive; the audio format was not separately documented) were used in both ladders. Whisper runs on the GPU while the language model remains loaded. STT and LLM inference are not simultaneous in this test. The safety threshold for stopping further requests was 500 MiB; proceeding to a longer recording required at least 700 MiB of free VRAM during the previous step. A guard of 900 MiB was applied before and after operations.
 
 | Recording (s) | Ollama — minimum VRAM (MiB) | llama.cpp — minimum VRAM (MiB) | Ollama STT (s) | llama.cpp STT (s) |
@@ -89,6 +129,11 @@ This is a finding about memory headroom, not about better tolerance of long spee
 **HYPOTHESIS:** greater stable VRAM headroom could be useful for other workloads. This test does not establish that. Monitoring registers a threshold breach and prevents subsequent requests; it does not guarantee cancellation of an already active request.
 
 ### 4. Serbian language and simulated tools — CONFIRMED in earlier phases
+
+![AI rating: 50/42 errors, 1.173/0.941 per 100 units, selection 36/48 vs 39/48, valid calls 24/36 vs 27/36; descriptive, simulated tools.](../../assets/study-003-raniji-testovi.en.svg)
+
+AI rating is not independent or fully blind; statistical significance was not established.
+
 
 Earlier phases of the same study include language samples B1p/B2 and simulated tool tests C1p/C2. These are not new measurements from the final session. Phases B2 and C2 ran on the same llama.cpp parameter family (same MoE cache, context 16384 and 20 threads), but not necessarily the same complete command line as E2 in section B.1.
 
@@ -188,3 +233,27 @@ Ne izmisljaj podatke.
 Ne potvrduj izvrsenje radnje bez uspesnog
 rezultata alata. Timeout znaci nepoznat ishod.
 ```
+
+
+## FAQ
+
+**Can Gemma 4 26B run on 8 GB VRAM?** Yes, with CPU/GPU allocation in the documented configuration.
+
+**Is llama.cpp faster than Ollama?** Under the documented workload on this hardware, mean generation is +37.4% and P2 +27.8%; not a universal result.
+
+**How many tokens per second does Gemma 4 26B deliver on RTX 3060 Ti?** Mean 32.456 on Ollama and 44.591 on llama.cpp in this test.
+
+**Can Whisper share the GPU?** Yes, both completed the sequential 32.853 s recording test; simultaneous inference was not established.
+
+**Is llama.cpp better for Serbian?** Not established; AI rating was not independent or fully blind.
+
+**Do results apply to other computers?** OPEN: additional measurements are needed.
+
+## Related studies
+
+- [Study 001](../001-gemma4-26b-ollama-rtx3060ti/README.en.md) — same Gemma, earlier Ollama measurement.
+- [Study 002](../002-qwen-35b-rtx3060ti/README.en.md) — alternative model and language criteria.
+
+## How to cite
+
+milano011. (2026). Gemma 4 26B on an 8 GB GPU: llama.cpp vs Ollama — generation speed, prompt processing and voice workload. M.I.K.A. Research, Study 003 (draft). https://github.com/milano011/M.I.K.A.---Research/blob/studija-003-nacrt/publications/003-gemma4-26b-llamacpp-rtx3060ti/README.en.md

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img"><title>Gemma 4 26B: llama.cpp naspram Ollame</title>
+<rect x="0" y="0" width="1200" height="675" fill="#081321" opacity="1"/>
+<rect x="0" y="0" width="600" height="5" fill="#ed5265" opacity="1"/>
+<rect x="600" y="0" width="600" height="5" fill="#39a9ff" opacity="1"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="48" y="53" font-size="32" fill="#f3f7fc" text-anchor="start" font-weight="bold">Gemma 4 26B MoE · RTX 3060 Ti 8 GB</text>
+<text x="48" y="91" font-size="29" fill="#f3f7fc" text-anchor="start" font-weight="bold">Gemma 4 26B: llama.cpp naspram Ollame</text>
+<text x="48" y="125" font-size="21" fill="#b8c9dc" text-anchor="start">Q4_K_M · kontekst 16.384 · Ollama 0.34.4 (69% CPU / 31% GPU) · llama.cpp b13024</text>
+<text x="510" y="178" font-size="23" fill="#ed5265" text-anchor="middle" font-weight="bold">Ollama</text>
+<text x="755" y="178" font-size="23" fill="#39a9ff" text-anchor="middle" font-weight="bold">llama.cpp</text>
+<line x1="48" y1="280" x2="1152" y2="280" stroke="#34465c" stroke-width="1" />
+<text x="48" y="250" font-size="23" fill="#f3f7fc" text-anchor="start">Generisanje (tok/s)</text>
+<text x="510" y="250" font-size="32" fill="#ed5265" text-anchor="middle" font-weight="bold">32,456</text>
+<text x="755" y="250" font-size="32" fill="#39a9ff" text-anchor="middle" font-weight="bold">44,591</text>
+<text x="1040" y="250" font-size="25" fill="#7ed0ff" text-anchor="middle" font-weight="bold">+37,4%</text>
+<line x1="48" y1="385" x2="1152" y2="385" stroke="#34465c" stroke-width="1" />
+<text x="48" y="355" font-size="23" fill="#f3f7fc" text-anchor="start">Obrada 2813 tokena (tok/s)</text>
+<text x="510" y="355" font-size="32" fill="#ed5265" text-anchor="middle" font-weight="bold">394,650</text>
+<text x="755" y="355" font-size="32" fill="#39a9ff" text-anchor="middle" font-weight="bold">504,450</text>
+<text x="1040" y="355" font-size="25" fill="#7ed0ff" text-anchor="middle" font-weight="bold">+27,8%</text>
+<line x1="48" y1="490" x2="1152" y2="490" stroke="#34465c" stroke-width="1" />
+<text x="48" y="460" font-size="23" fill="#f3f7fc" text-anchor="start">TTFT dugog prompta (s)</text>
+<text x="510" y="460" font-size="32" fill="#ed5265" text-anchor="middle" font-weight="bold">7,265</text>
+<text x="755" y="460" font-size="32" fill="#39a9ff" text-anchor="middle" font-weight="bold">5,519</text>
+<text x="1040" y="460" font-size="25" fill="#7ed0ff" text-anchor="middle" font-weight="bold">oko 24,0% kraće</text>
+<text x="48" y="562" font-size="22" fill="#b8c9dc" text-anchor="start">Ograničenja: jedan hardver, dokumentovano opterećenje;</text>
+<text x="48" y="595" font-size="22" fill="#b8c9dc" text-anchor="start">dalja integraciona provera potrebna. Nacrt.</text>
+<text x="48" y="649" font-size="17" fill="#b8c9dc" text-anchor="start">Izvor: M.I.K.A. Research, Studija 003 — github.com/milano011/M.I.K.A.---Research</text>
+</g></svg>

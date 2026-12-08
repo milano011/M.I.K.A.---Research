@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img"><title>Earlier language and simulated tool tests</title>
+<rect x="0" y="0" width="1200" height="675" fill="#081321" opacity="1"/>
+<rect x="0" y="0" width="600" height="5" fill="#ed5265" opacity="1"/>
+<rect x="600" y="0" width="600" height="5" fill="#39a9ff" opacity="1"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="48" y="53" font-size="32" fill="#f3f7fc" text-anchor="start" font-weight="bold">Gemma 4 26B MoE · RTX 3060 Ti 8 GB</text>
+<text x="48" y="91" font-size="29" fill="#f3f7fc" text-anchor="start" font-weight="bold">Earlier language and simulated tool tests</text>
+<text x="48" y="125" font-size="21" fill="#b8c9dc" text-anchor="start">Q4_K_M · context 16,384 · Ollama 0.34.4 (69% CPU / 31% GPU) · llama.cpp b13024</text>
+<rect x="800" y="148" width="18" height="18" fill="#ed5265" opacity="1"/>
+<text x="826" y="164" font-size="18" fill="#f3f7fc" text-anchor="start">Ollama</text>
+<rect x="935" y="148" width="18" height="18" fill="#39a9ff" opacity="1"/>
+<text x="961" y="164" font-size="18" fill="#f3f7fc" text-anchor="start">llama.cpp</text>
+<text x="230" y="215" font-size="21" fill="#f3f7fc" text-anchor="middle" font-weight="bold">Errors / 100 units</text>
+<rect x="130" y="303.6" width="90" height="156.39999999999998" fill="#ed5265" opacity="0.78"/>
+<text x="175" y="291.6" font-size="24" fill="#f3f7fc" text-anchor="middle" font-weight="bold">1.173</text>
+<rect x="235" y="334.53333333333336" width="90" height="125.46666666666664" fill="#39a9ff" opacity="0.78"/>
+<text x="280" y="322.53333333333336" font-size="24" fill="#f3f7fc" text-anchor="middle" font-weight="bold">0.941</text>
+<line x1="100" y1="460" x2="370" y2="460" stroke="#34465c" stroke-width="2" />
+<text x="230" y="495" font-size="17" fill="#b8c9dc" text-anchor="middle">50 / 42 errors · 70 answers each</text>
+<text x="610" y="215" font-size="21" fill="#f3f7fc" text-anchor="middle" font-weight="bold">Tool selection</text>
+<rect x="510" y="310" width="90" height="150" fill="#ed5265" opacity="0.78"/>
+<text x="555" y="298" font-size="24" fill="#f3f7fc" text-anchor="middle" font-weight="bold">36/48</text>
+<rect x="615" y="297.5" width="90" height="162.5" fill="#39a9ff" opacity="0.78"/>
+<text x="660" y="285.5" font-size="24" fill="#f3f7fc" text-anchor="middle" font-weight="bold">39/48</text>
+<line x1="480" y1="460" x2="750" y2="460" stroke="#34465c" stroke-width="2" />
+<text x="990" y="215" font-size="21" fill="#f3f7fc" text-anchor="middle" font-weight="bold">Valid calls</text>
+<rect x="890" y="326.6666666666667" width="90" height="133.33333333333331" fill="#ed5265" opacity="0.78"/>
+<text x="935" y="314.6666666666667" font-size="24" fill="#f3f7fc" text-anchor="middle" font-weight="bold">24/36</text>
+<rect x="995" y="310" width="90" height="150" fill="#39a9ff" opacity="0.78"/>
+<text x="1040" y="298" font-size="24" fill="#f3f7fc" text-anchor="middle" font-weight="bold">27/36</text>
+<line x1="860" y1="460" x2="1130" y2="460" stroke="#34465c" stroke-width="2" />
+<text x="48" y="554" font-size="23" fill="#f3f7fc" text-anchor="start" font-weight="bold">AI rating (Claude), not independent or fully blind.</text>
+<text x="48" y="588" font-size="21" fill="#b8c9dc" text-anchor="start">Differences are descriptive; statistical significance not established. Simulated tools.</text>
+<text x="48" y="618" font-size="19" fill="#b8c9dc" text-anchor="start">Earlier phases; not necessarily the identical complete E2 configuration.</text>
+<text x="48" y="649" font-size="17" fill="#b8c9dc" text-anchor="start">Source: M.I.K.A. Research, Study 003 — github.com/milano011/M.I.K.A.---Research</text>
+</g></svg>
