@@ -17,7 +17,7 @@ Qwen4-35B-A3B UD-Q4_K_XL was tested on 6 December 2026 on RTX 3060 Ti with 8 GB 
 | Context | 16384 |
 | Software | llama.cpp b13024 |
 | Date | 6 December 2026 |
-| Repetitions | Insufficiently documented for all tests |
+| Repetitions | Repetitions of language and functional tests are missing |
 | Status | Published |
 
 Experiments: December 6, 2026.

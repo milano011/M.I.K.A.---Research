@@ -43,6 +43,14 @@ Reference environment as of December 2026. Each study specifies its own measurem
 
 [Study 002](publications/002-qwen-35b-rtx3060ti/README.en.md): Qwen 35B MoE on an RTX 3060 Ti with 8 GB VRAM. **Published**.
 
+## Studies at a glance
+
+| No. | Title | Key finding | Status |
+|---|---|---|---|
+| 001 | [Gemma 4 26B on Ollama](publications/001-gemma4-26b-ollama-rtx3060ti/README.en.md) | 22.84 → 31.88 tok/s, median, without draft in the documented test | Published |
+| 002 | [Qwen4-35B-A3B on llama.cpp](publications/002-qwen-35b-rtx3060ti/README.en.md) | 45.56 tok/s in the documented test; Serbian did not meet project criteria | Published |
+| 003 | [Gemma 4 26B: llama.cpp vs Ollama](https://github.com/milano011/M.I.K.A.---Research/blob/studija-003-nacrt/publications/003-gemma4-26b-llamacpp-rtx3060ti/README.en.md) | +37.4% generation and +27.8% prompt processing under the documented workload on RTX 3060 Ti | Draft, not published |
+
 [Methodology](METHODOLOGY.en.md) · [AI disclosure](AI-DISCLOSURE.en.md) · [Privacy](PRIVACY.en.md) · [Roadmap](ROADMAP.en.md)
 
 ## License
