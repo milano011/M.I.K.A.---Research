@@ -4,6 +4,8 @@
 
 ## Gemma 4 26B MoE na Ollami sa 8 GB VRAM-a (RTX 3060 Ti): oko 40% brže generisanje nakon isključivanja podrazumevanog spekulativnog dekodiranja (MTP draft) i kvalitet srpskog jezika
 
+![Ollama 0.34.4: podrazumevani draft 23,56 / 22,84 / 22,17 tok/s (medijana 22,84); isključen draft 31,88 / 32,25 / 30,11 tok/s (medijana 31,88), +40% medijana brzine.](../../assets/study-001-draft-speed.sr.svg)
+
 Eksperimenti: novembar 2026.
 
 ## Sažetak

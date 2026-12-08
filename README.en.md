@@ -10,6 +10,8 @@ Independent research into local AI, language model optimization on accessible ha
 
 ## Key findings
 
+![Ollama 0.34.4: default draft 23.56, 22.84, 22.17 tok/s (median 22.84); disabled draft 31.88, 32.25, 30.11 tok/s (median 31.88), +40% median speed.](assets/study-001-draft-speed.en.svg)
+
 - Gemma 4 26B on Ollama 0.34.4, 8 GB VRAM, partial CPU offload: disabling the default MTP draft (`draft_num_predict 0`) raised median generation speed from 22.84 to 31.88 tok/s (~40%). [Study 001](publications/001-gemma4-26b-ollama-rtx3060ti/README.en.md)
 - Qwen4-35B-A3B on llama.cpp reached 45.56 tok/s alongside Whisper on the same 8 GB GPU, but Serbian output did not meet project criteria. [Study 002](publications/002-qwen-35b-rtx3060ti/README.en.md)
 

@@ -4,6 +4,8 @@
 
 ## Gemma 4 26B MoE on Ollama with an 8 GB GPU (RTX 3060 Ti): ~40% faster generation after disabling default speculative decoding (MTP draft), and Serbian language quality
 
+![Ollama 0.34.4: default draft 23.56, 22.84, 22.17 tok/s (median 22.84); disabled draft 31.88, 32.25, 30.11 tok/s (median 31.88), +40% median speed.](../../assets/study-001-draft-speed.en.svg)
+
 Experiments: November 2026.
 
 ## Abstract

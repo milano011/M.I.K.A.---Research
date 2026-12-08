@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<rect width="1200" height="675" fill="#081321"/>
+<rect x="0" y="0" width="600" height="5" fill="#ed5265"/><rect x="600" y="0" width="600" height="5" fill="#39a9ff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f3f7fc">
+<text x="48" y="53" font-size="32" fill="#f3f7fc" text-anchor="start" font-weight="bold">Gemma 4 26B na GPU-u sa 8 GB VRAM-a:</text>
+<text x="48" y="91" font-size="29" fill="#f3f7fc" text-anchor="start" font-weight="bold">brzina generisanja sa i bez podrazumevanog MTP drafta</text>
+<text x="48" y="128" font-size="21" fill="#b8c9dc" text-anchor="start" font-weight="normal">Ollama 0.34.4 · RTX 3060 Ti 8 GB · deo modela na CPU-u · po 3 merenja, medijana</text>
+<text x="48" y="170" font-size="20" fill="#b8c9dc" text-anchor="start" font-weight="normal">tok/s</text>
+<line x1="105" y1="510" x2="1135" y2="510" stroke="#34465c" stroke-width="2"/>
+<text x="87" y="517" font-size="20" fill="#b8c9dc" text-anchor="end" font-weight="normal">0</text>
+<line x1="105" y1="430" x2="1135" y2="430" stroke="#34465c" stroke-width="1"/>
+<text x="87" y="437" font-size="20" fill="#b8c9dc" text-anchor="end" font-weight="normal">10</text>
+<line x1="105" y1="350" x2="1135" y2="350" stroke="#34465c" stroke-width="1"/>
+<text x="87" y="357" font-size="20" fill="#b8c9dc" text-anchor="end" font-weight="normal">20</text>
+<line x1="105" y1="270" x2="1135" y2="270" stroke="#34465c" stroke-width="1"/>
+<text x="87" y="277" font-size="20" fill="#b8c9dc" text-anchor="end" font-weight="normal">30</text>
+<line x1="105" y1="190" x2="1135" y2="190" stroke="#34465c" stroke-width="1"/>
+<text x="87" y="197" font-size="20" fill="#b8c9dc" text-anchor="end" font-weight="normal">40</text>
+<rect x="220" y="327.28" width="290" height="182.72000000000003" fill="#ed5265" opacity="0.78"/>
+<text x="365" y="304.28" font-size="32" fill="#f3f7fc" text-anchor="middle" font-weight="bold">22,84</text>
+<circle cx="285" cy="321.52" r="7" fill="#ffffff" stroke="#081321" stroke-width="2"/>
+<text x="285" y="351.52" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">23,56</text>
+<circle cx="365" cy="327.28" r="7" fill="#ffffff" stroke="#081321" stroke-width="2"/>
+<text x="365" y="357.28" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">22,84</text>
+<circle cx="445" cy="332.64" r="7" fill="#ffffff" stroke="#081321" stroke-width="2"/>
+<text x="445" y="362.64" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">22,17</text>
+<text x="365" y="548" font-size="26" fill="#f3f7fc" text-anchor="middle" font-weight="bold">Podrazumevano</text>
+<text x="365" y="577" font-size="19" fill="#b8c9dc" text-anchor="middle" font-weight="normal">draft_num_predict 3</text>
+<rect x="720" y="254.96" width="290" height="255.04" fill="#39a9ff" opacity="0.78"/>
+<text x="865" y="231.96" font-size="32" fill="#f3f7fc" text-anchor="middle" font-weight="bold">31,88</text>
+<circle cx="785" cy="254.96" r="7" fill="#ffffff" stroke="#081321" stroke-width="2"/>
+<text x="785" y="284.96000000000004" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">31,88</text>
+<circle cx="865" cy="252.0" r="7" fill="#ffffff" stroke="#081321" stroke-width="2"/>
+<text x="865" y="282.0" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">32,25</text>
+<circle cx="945" cy="269.12" r="7" fill="#ffffff" stroke="#081321" stroke-width="2"/>
+<text x="945" y="299.12" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">30,11</text>
+<text x="865" y="548" font-size="26" fill="#f3f7fc" text-anchor="middle" font-weight="bold">Isključen draft</text>
+<text x="865" y="577" font-size="19" fill="#b8c9dc" text-anchor="middle" font-weight="normal">draft_num_predict 0</text>
+<text x="865" y="190" font-size="28" fill="#7ed0ff" text-anchor="middle" font-weight="bold">+40% (medijana)</text>
+<text x="48" y="612" font-size="19" fill="#b8c9dc" text-anchor="start" font-weight="normal">●  Pojedinačna merenja   ·   Stubovi: medijana</text>
+<text x="48" y="649" font-size="17" fill="#b8c9dc" text-anchor="start" font-weight="normal">Izvor: M.I.K.A. Research, Studija 001 — github.com/milano011/M.I.K.A.---Research</text>
+</g></svg>

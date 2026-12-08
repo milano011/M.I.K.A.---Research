@@ -17,6 +17,8 @@ Nezavisni istraživački projekat posvećen lokalnoj veštačkoj inteligenciji, 
 
 ## Ključni nalazi
 
+![Ollama 0.34.4: podrazumevani draft 23,56 / 22,84 / 22,17 tok/s (medijana 22,84); isključen draft 31,88 / 32,25 / 30,11 tok/s (medijana 31,88), +40% medijana brzine.](assets/study-001-draft-speed.sr.svg)
+
 - Gemma 4 26B na Ollami 0.34.4, 8 GB VRAM-a, deo modela na CPU-u: isključivanje podrazumevanog MTP drafta (`draft_num_predict 0`) povećalo je medijanu brzine generisanja sa 22,84 na 31,88 tok/s (oko 40%). [Studija 001](publications/001-gemma4-26b-ollama-rtx3060ti/README.md)
 - Qwen4-35B-A3B na llama.cpp dostigao je 45,56 tok/s uz Whisper na istom GPU-u sa 8 GB VRAM-a, ali kvalitet srpskog jezika nije zadovoljio kriterijume projekta. [Studija 002](publications/002-qwen-35b-rtx3060ti/README.md)
 
