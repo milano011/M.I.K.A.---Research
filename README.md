@@ -6,6 +6,13 @@
 
 Srpski | [English](README.en.md)
 
+> **English summary:** Independent research on running local LLMs on an 8 GB GPU
+> (RTX 3060 Ti) and on how well they handle Serbian. Key findings:
+> Gemma 4 26B on Ollama 0.34.4 generated ~40% faster after disabling the default
+> MTP draft (22.84 → 31.88 tok/s, Study 001); Qwen4-35B-A3B on llama.cpp reached
+> 45.56 tok/s but failed Serbian language criteria (Study 002).
+> Full English version: [README.en.md](README.en.md)
+
 Nezavisni istraživački projekat posvećen lokalnoj veštačkoj inteligenciji, optimizaciji jezičkih modela na pristupačnom hardveru i kvalitetu srpskog jezika.
 
 ## Ključni nalazi
