@@ -50,6 +50,14 @@ Referentno okruženje iz decembra 2026. Svaka studija navodi sopstvene uslove me
 
 [Studija #002 — Qwen 35B MoE na RTX 3060 Ti 8 GB](publications/002-qwen-35b-rtx3060ti/README.md) — **objavljeno**.
 
+## Studije — pregled
+
+| Broj | Naslov | Ključni nalaz | Status |
+|---|---|---|---|
+| 001 | [Gemma 4 26B na Ollami](publications/001-gemma4-26b-ollama-rtx3060ti/README.md) | 22,84 → 31,88 tok/s, medijana, bez drafta u dokumentovanom testu | Objavljeno |
+| 002 | [Qwen4-35B-A3B na llama.cpp](publications/002-qwen-35b-rtx3060ti/README.md) | 45,56 tok/s u dokumentovanom testu; srpski nije zadovoljio kriterijume projekta | Objavljeno |
+| 003 | [Gemma 4 26B: llama.cpp naspram Ollame](https://github.com/milano011/M.I.K.A.---Research/blob/studija-003-nacrt/publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md) | +37,4% generisanje i +27,8% obrada prompta u dokumentovanom opterećenju na RTX 3060 Ti | Nacrt, nije objavljeno |
+
 ## Principi
 
 [Metodologija](METHODOLOGY.md) · [Upotreba AI alata](AI-DISCLOSURE.md) · [Privatnost](PRIVACY.md) · [Plan istraživanja](ROADMAP.md)

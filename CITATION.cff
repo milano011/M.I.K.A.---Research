@@ -15,3 +15,6 @@ keywords:
   - 8 GB VRAM
   - Serbian language
 date-released: 2026-12-07
+
+url: "https://github.com/milano011/M.I.K.A.---Research"
+abstract: "Independent local LLM research on consumer hardware, including 8 GB GPU inference benchmarks and Serbian language evaluation. Results document specific configurations, workloads, limitations and unsuccessful experiments."

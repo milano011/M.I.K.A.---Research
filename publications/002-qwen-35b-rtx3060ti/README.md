@@ -4,6 +4,22 @@
 
 ## Qwen4-35B-A3B na llama.cpp sa 8 GB VRAM-a (RTX 3060 Ti): oko 45 tok/s, ali kvalitet srpskog jezika nije zadovoljio kriterijume
 
+### Ukratko
+
+Qwen4-35B-A3B UD-Q4_K_XL testiran je 6. decembra 2026. na RTX 3060 Ti sa 8 GB VRAM-a uz llama.cpp b13024. Finalista D dostigao je medijanu 45,56 tok/s i TTFT 1,753 s, uz minimum 942 MiB slobodnog VRAM-a u zajedničkom testu. Srpski jezik nije zadovoljio kriterijume projekta; nije data opšta ocena modela. Studija je objavljena.
+
+### Ključne činjenice
+
+| Stavka | Vrednost |
+|---|---|
+| Model | Qwen4-35B-A3B, UD-Q4_K_XL |
+| GPU | RTX 3060 Ti, 8 GB VRAM |
+| Kontekst | 16384 |
+| Softver | llama.cpp b13024 |
+| Datum | 6. decembar 2026. |
+| Ponavljanja | Nedovoljno dokumentovana za sve testove |
+| Status | Objavljeno |
+
 Eksperimenti: 6. decembar 2026.
 
 ### Sažetak
@@ -74,3 +90,25 @@ Gemma ostaje primarni model zbog srpskog jezika. Brzina sama nije dovoljna za iz
 
 ### AI pomoć i licence
 AI pomoć: ChatGPT analiza i tekst; Claude revizija; vlasnik lokalni eksperimenti. Licence: [CC BY 4.0](../../LICENSE) za sopstveni tekst/podatke, [MIT](../../LICENSE-CODE) za sopstveni kod.
+
+
+## Česta pitanja
+
+**Može li Qwen4-35B-A3B da radi na 8 GB VRAM-a?** Da, uz CPU/GPU raspodelu i dokumentovanu konfiguraciju.
+
+**Koliko tokena u sekundi daje Qwen na RTX 3060 Ti?** Finalista D: medijana 45,56 tok/s u dokumentovanom testu.
+
+**Može li Whisper raditi paralelno?** Zajednički test je prošao, sa minimumom 942 MiB slobodnog VRAM-a; korišćeni su sintetizovani snimci.
+
+**Da li je Qwen dobar za srpski jezik?** Nije zadovoljio kriterijume projekta; nalaz nije opšta ocena modela.
+
+**Da li su alati provereni u stvarnoj kući?** Ne, simulirani su; izbor alata 6/8 za oba modela.
+
+## Povezane studije
+
+- [Studija 001](../001-gemma4-26b-ollama-rtx3060ti/README.md) — dopunski rezultati za lokalne modele.
+- [Studija 003 (nacrt)](https://github.com/milano011/M.I.K.A.---Research/blob/studija-003-nacrt/publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md) — poređenje Gemme na dva pokretača, nije objavljeno.
+
+## Kako citirati
+
+milano011. (2026). Qwen4-35B-A3B na llama.cpp sa 8 GB VRAM-a (RTX 3060 Ti): oko 45 tok/s, ali kvalitet srpskog jezika nije zadovoljio kriterijume. M.I.K.A. Research, Studija 002. https://github.com/milano011/M.I.K.A.---Research/blob/main/publications/002-qwen-35b-rtx3060ti/README.md
