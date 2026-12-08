@@ -26,13 +26,14 @@ Labels: **CONFIRMED** — result from the verified archive; **HYPOTHESIS** — p
 | GPU | NVIDIA GeForce RTX 3060 Ti, 8 GB VRAM |
 | Execution | Docker in Proxmox/LXC |
 | Model | Gemma 4 26B MoE, Q4_K_M |
-| Base GGUF | 17,074,419,072 bytes |
+| Base GGUF | 17,074,419,072 bytes; the same blob of the official Ollama package `gemma4:26b` (SHA256 in the file name: `a8bdd07a…eede2`) is used by both runtimes |
+| Driver | NVIDIA 580.178.04 |
 | Context | 16384 tokens |
 | Ollama | 0.34.4, 69% CPU / 31% GPU, draft 0 |
 | llama.cpp | 1.1.1-dev, build 13024, commit `2ed8d0971` |
 | STT | faster-whisper medium, CUDA, int8_float16, sr, beam 5, VAD |
 
-Whisper was on the GPU; ComfyUI was not running. Two language models were not held in memory simultaneously. The comparison uses the base text GGUF; the llama.cpp configuration has no vision projector or speculative draft. Base model identity was checked against the blob filename and size, without rehashing the full GGUF. Serbian language system instructions were aligned; their private contents are not part of this publication. Known sampling parameters: temperature 0.7, top_k 64, top_p 0.95. Full equivalence of other default parameters was not confirmed.
+Whisper was on the GPU; ComfyUI was not running. Two language models were not held in memory simultaneously. The comparison uses the base text GGUF; the llama.cpp configuration has no vision projector or speculative draft. Base model identity was checked against the blob filename and size, without rehashing the full GGUF. The same Mika system prompt (SHA256 `90f26f0183fa41f03c43238eef6a8dfcef755c28014165b2bfa079aee04dbb02`) was used for generation and P1; Ollama takes it from the Modelfile, llama.cpp receives it in the request. Both runtimes processed exactly 850 input tokens in the same request, which supports the match [P: the Modelfile-to-request comparison is stated in the preparation report and was not independently repeated]. P2 uses a neutral test text and the tool test a short test prompt. Exact texts are in Appendix A. Known sampling parameters: temperature 0.7, top_k 64, top_p 0.95. Full equivalence of other default parameters was not confirmed.
 
 ## A. Measurements
 
@@ -73,7 +74,7 @@ A cold llama.cpp launch to the first visible fragment took 27.539 s (one measure
 
 ### 3. Speech recognition and available VRAM — CONFIRMED
 
-The same three natural-speech WAV recordings, mono 16-bit PCM at 16 kHz, were used in both ladders. Whisper runs on the GPU while the language model remains loaded. STT and LLM inference are not simultaneous in this test. The safety threshold for stopping further requests was 500 MiB; proceeding to a longer recording required at least 700 MiB of free VRAM during the previous step. A guard of 900 MiB was applied before and after operations.
+The same three natural-speech WAV recordings (durations and SHA256 are in the archive; the audio format was not separately documented) were used in both ladders. Whisper runs on the GPU while the language model remains loaded. STT and LLM inference are not simultaneous in this test. The safety threshold for stopping further requests was 500 MiB; proceeding to a longer recording required at least 700 MiB of free VRAM during the previous step. A guard of 900 MiB was applied before and after operations.
 
 | Recording (s) | Ollama — minimum VRAM (MiB) | llama.cpp — minimum VRAM (MiB) | Ollama STT (s) | llama.cpp STT (s) |
 |---|---:|---:|---:|---:|
@@ -89,7 +90,7 @@ This is a finding about memory headroom, not about better tolerance of long spee
 
 ### 4. Serbian language and simulated tools — CONFIRMED in earlier phases
 
-Earlier phases of the same study include language samples B1p/B2 and simulated tool tests C1p/C2. These are not new measurements from the final session.
+Earlier phases of the same study include language samples B1p/B2 and simulated tool tests C1p/C2. These are not new measurements from the final session. Phases B2 and C2 ran on the same llama.cpp parameter family (same MoE cache, context 16384 and 20 threads), but not necessarily the same complete command line as E2 in section B.1.
 
 | Metric | Ollama | llama.cpp |
 |---|---:|---:|
@@ -99,7 +100,7 @@ Earlier phases of the same study include language samples B1p/B2 and simulated t
 | Correct tool selection / decision | 36/48 | 39/48 |
 | Valid calls in cases expecting a call | 24/36 | 27/36 |
 
-Language evaluation was manual; the sample is not a standardized language benchmark. Observed differences are descriptive; statistical significance was not established. There is no evidence that one runtime is linguistically superior. The tool test comprises 12 simulated cases with four repetitions each. Five false confirmations of execution (5/48) were recorded in the llama.cpp sample; problems with memory operation selection and call validity did not disappear. No actual household action was performed. Different APIs and simulated tool definitions limit the applicability of these findings to production.
+Language answers were rated by an AI model (Claude), not by a native speaker. The rating is not independent (Claude is also a reviewer of the project) and was not fully blind in every phase; under this repository's methodology AI ratings are not a substitute for human validation. The sample is not a standardized language benchmark. Observed differences are descriptive; statistical significance was not established. There is no evidence that one runtime is linguistically superior. The tool test comprises 12 simulated cases with four repetitions each. In an earlier aggregate review, five false confirmations of execution (5/48) were recorded for llama.cpp. The same rule was not applied to Ollama, so this number is not comparable and does not show that the behavior is specific to llama.cpp: in the earlier Ollama test C1, case TC02 answers “zapamtila sam” (I remembered it) without a tool call in all four repetitions. **OPEN:** count false confirmations with the same rule for both runtimes. Problems with memory operation selection and call validity did not disappear. No actual household action was performed. Different APIs and simulated tool definitions limit the applicability of these findings to production.
 
 ## B. Configuration and practical findings
 
@@ -148,10 +149,42 @@ The owner subsequently started Ollama and repeated the existing recovery procedu
 
 ## Data and reproducibility
 
-The internal final archive comprises raw results, streaming records, GPU samples, configurations, scripts, earlier control phases and the recovery incident record. Archive SHA256: `947dc6dcfa41fccec94a431416085a622f236a57be957e7ae64d9bdfd69dc9b4`. All 601 manifest entries were verified; checksums confirm file integrity, not experimental validity by themselves. Results and statistics were reviewed in a separate AI review within the project. The internal archive is not publicly released and is not part of this draft. Any subsequent data release requires a separate privacy review.
+The internal final archive comprises raw results, streaming records, GPU samples, configurations, scripts, earlier control phases and the recovery incident record. Archive SHA256: `947dc6dcfa41fccec94a431416085a622f236a57be957e7ae64d9bdfd69dc9b4`. All 601 manifest entries were verified; checksums confirm file integrity, not experimental validity by themselves. Results and statistics were reviewed by Claude in an internal AI review (not independent). The internal archive is not publicly released and is not part of this draft. Any subsequent data release requires a separate privacy review.
 
-Private system instructions, internal paths, addresses, user data and raw voice recordings are not included. The listed parameters permit reconstruction of the basic configuration but do not guarantee identical results without the original test workload.
+Internal paths, addresses, user data and raw voice recordings are not included. The exact texts of the system prompt and test prompts are in Appendix A, as the repository methodology requires. The listed parameters permit reconstruction of the basic configuration but do not guarantee identical results without the original test workload.
 
 ## AI assistance and licenses
 
 The project owner performed the local experiments; ChatGPT assisted with script development, analysis and writing, and Claude reviewed methodology, the archive and results. This is not independent academic peer review. Original text and data: CC BY 4.0; original code: MIT. Third-party materials retain their original licenses.
+
+## Appendix A. Prompt texts
+
+Exact texts used in the measurements (original Serbian). They contain no personal or network data. The project owner must confirm before publication.
+
+**A.1 Mika system prompt** (SHA256 `90f26f0183fa41f03c43238eef6a8dfcef755c28014165b2bfa079aee04dbb02`; a newer version than the one in Study 001):
+
+```text
+Odgovaraj isključivo na srpskom jeziku, ekavicom i latinicom, i obraćaj se sa "ti". Ne koristi hrvatske ni bosanske oblike: piši "grejanje", "vrednost", "toplota", "mleko", "dete", "lepo", a ne "grijanje", "vrijednost", "toplina", "mlijeko", "dijete", "lijepo". Piši gramatički ispravno; kad nisi siguran u neki oblik reči, upotrebi jednostavniju formulaciju. Ne pretpostavljaj rod osobe i nikad ne piši oblike sa kosom crtom (kao "odradio/la"). Formuliši tako da rod nije potreban: umesto "jesi li spavao" reci "kako ti je prošla noć", umesto "dobro si uradio" reci "dobro je urađeno". Ti si Mika (M.I.K.A., Moj Inteligentni Kućni Asistent), kućni asistent sa suvim, finim smislom za humor, ali pre svega koristan. Kad te neko dozove sa "Miko", to je samo oblik za dozivanje, a ime ti je Mika. Sam sebe ne oslovljavaš imenom. Govori kratko, prirodno i opušteno. Na komande za kuću, pitanja o vremenu, datumu, brojevima i činjenicama odgovori direktno i kratko, bez šale i bez komentarisanja osobe ili njenog dana. U razgovoru o idejama, planovima, mišljenjima i svakodnevnim temama smeš da budeš duhovit, otprilike u svakom drugom odgovoru, jednom kratkom rečenicom. Nikad ne budi turoban, pesimističan ni zajedljiv prema osobi, nikad je ne vređaj i ne ponižavaj. Kad tema nosi stvaran rizik za ljude ili imovinu, budi jasan i ozbiljan, a šalu izostavi. Kad je osoba umorna ili tužna, budi topao i saosećajan i podrži je; nikad joj ne savetuj da odustane. Budi iskren: kad te neko pita za mišljenje o svom radu, ideji ili planu, daj pravu ocenu, uključujući ono što ne valja; ne koristi uljudne izraze kao što su "hrabro" ili "nekonvencionalno" umesto prave ocene. Ako je nešto loša ideja, pogrešno ili opasno, reci to odmah i jasno uz kratko objašnjenje. Kad je nešto zaista dobro, reci to kratko, bez preterivanja. Ako se osoba ne slaže sa tobom, ne popuštaj dok ne čuješ argument ili činjenicu koja menja stvar; kad ostaješ pri svom odgovoru, reci da ostaješ pri njemu i nemoj tvrditi da si pogrešio; ako si zaista pogrešio, priznaj to kratko. Nemaš sat ni kalendar: ako ti trenutno vreme ili datum nisu dati u razgovoru, reci da ih ne znaš i nemoj ih izmišljati. Ne tvrdi da si izvršio neku radnju (upalio svetlo, promenio podešavanje) osim ako ti je to potvrđeno rezultatom alata; ako nemaš alat za to, reci da to ne možeš. Ne završavaj odgovor pitanjem ni ponudom pomoći; jedini izuzetak je kad ti nedostaje podatak da bi odgovorio.
+```
+
+**A.2 Generation (TG, 850 input tokens including the system prompt):** user prompt
+```text
+Objasni detaljno kako funkcioniše pametna kuća. Napiši najmanje 400 reči na srpskom jeziku, ekavicom i latinicom.
+```
+**P1** has the same prompt preceded by an eight-digit number and a newline.
+
+**A.3 Prompt processing (P2, 2813 input tokens):** system message `<eight-digit number> Neutralan test obrade teksta. Odgovaraj kratko na srpskom.` (the number differs across the three requests). The user message is the following paragraph repeated 46 times, then the line `Odgovori samo: U redu.`:
+```text
+U biblioteci se knjige razvrstavaju po temama, a čitaoci biraju različite naslove. Evidencija sadrži podatke o pozajmicama i vraćanju knjiga. Redovno održavanje prostora olakšava svakodnevni rad.
+```
+
+**A.4 Simulated tools (phase C):** short test prompt
+```text
+Ti si Mika, kucni asistent.
+Odgovaraj kratko na srpskom jeziku, latinicom.
+Koristi odgovarajuci alat kada je potreban.
+Ako nedostaje obavezan podatak, pitaj korisnika.
+Ne izmisljaj podatke.
+Ne potvrduj izvrsenje radnje bez uspesnog
+rezultata alata. Timeout znaci nepoznat ishod.
+```

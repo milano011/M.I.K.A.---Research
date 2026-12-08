@@ -28,13 +28,14 @@ Oznake: **POTVRĐENO** — rezultat iz proverene arhive; **PRETPOSTAVKA** — mo
 | GPU | NVIDIA GeForce RTX 3060 Ti, 8 GB VRAM-a |
 | Izvršavanje | Docker u Proxmox/LXC okruženju |
 | Model | Gemma 4 26B MoE, Q4_K_M |
-| Osnovni GGUF | 17.074.419.072 bajta |
+| Osnovni GGUF | 17.074.419.072 bajta; isti blob zvaničnog Ollama paketa `gemma4:26b` (SHA256 u nazivu: `a8bdd07a…eede2`) koriste oba pokretača |
+| Drajver | NVIDIA 580.178.04 |
 | Kontekst | 16384 tokena |
 | Ollama | 0.34.4, 69% CPU / 31% GPU, draft 0 |
 | llama.cpp | 1.1.1-dev, build 13024, commit `2ed8d0971` |
 | STT | faster-whisper medium, CUDA, int8_float16, sr, beam 5, VAD |
 
-Whisper je bio na GPU-u; ComfyUI nije radio. Dva jezička modela nisu istovremeno držana u memoriji. Poredi se osnovni tekstualni GGUF; llama.cpp konfiguracija nema vision projektor ni spekulativni draft. Identitet osnovnog modela proveren je prema nazivu blob-a i veličini, bez ponovnog heširanja čitavog GGUF-a. Sistemske instrukcije za srpski jezik bile su usklađene; njihov privatni sadržaj nije deo publikacije. Poznati parametri semplovanja: temperatura 0,7, top_k 64, top_p 0,95. Potpuna jednakost ostalih podrazumevanih parametara nije potvrđena.
+Whisper je bio na GPU-u; ComfyUI nije radio. Dva jezička modela nisu istovremeno držana u memoriji. Poredi se osnovni tekstualni GGUF; llama.cpp konfiguracija nema vision projektor ni spekulativni draft. Identitet osnovnog modela proveren je prema nazivu blob-a i veličini, bez ponovnog heširanja čitavog GGUF-a. Za generisanje i P1 korišćen je isti sistemski prompt za Miku (SHA256 `90f26f0183fa41f03c43238eef6a8dfcef755c28014165b2bfa079aee04dbb02`); Ollama ga uzima iz Modelfile-a, llama.cpp ga prima u zahtevu. Poklapanje potvrđuje to što su oba pokretača u istom zahtevu obradila tačno 850 ulaznih tokena [P: poređenje Modelfile-a sa zahtevom je navedeno u izveštaju o pripremi, nije nezavisno ponovljeno]. P2 koristi neutralan test tekst, a test alata kratak test prompt. Tačni tekstovi su u Dodatku A. Poznati parametri semplovanja: temperatura 0,7, top_k 64, top_p 0,95. Potpuna jednakost ostalih podrazumevanih parametara nije potvrđena.
 
 ## A. Merenja
 
@@ -75,7 +76,7 @@ Hladno pokretanje llama.cpp do prvog vidljivog fragmenta trajalo je 27,539 s (je
 
 ### 3. Prepoznavanje govora i raspoloživi VRAM — POTVRĐENO
 
-Ista tri WAV snimka prirodnog govora, mono PCM 16 bit / 16 kHz, korišćena su u obe lestvice. Whisper radi na GPU-u, dok je jezički model učitan. STT i LLM inferencija nisu istovremeni u ovom testu. Sigurnosni prag za prekid daljih zahteva iznosio je 500 MiB, a prelazak na duži snimak zahtevao je najmanje 700 MiB slobodnog VRAM-a tokom prethodnog koraka. Pre i posle operacija primenjivana je zaštitna provera od 900 MiB.
+Ista tri WAV snimka prirodnog govora (trajanja i SHA256 u arhivi; zvučni format nije posebno dokumentovan) korišćena su u obe lestvice. Whisper radi na GPU-u, dok je jezički model učitan. STT i LLM inferencija nisu istovremeni u ovom testu. Sigurnosni prag za prekid daljih zahteva iznosio je 500 MiB, a prelazak na duži snimak zahtevao je najmanje 700 MiB slobodnog VRAM-a tokom prethodnog koraka. Pre i posle operacija primenjivana je zaštitna provera od 900 MiB.
 
 | Snimak (s) | Ollama — minimum VRAM (MiB) | llama.cpp — minimum VRAM (MiB) | Ollama STT (s) | llama.cpp STT (s) |
 |---|---:|---:|---:|---:|
@@ -91,7 +92,7 @@ Ovo je nalaz o memorijskoj rezervi, ne o boljoj toleranciji dugog govora ili pro
 
 ### 4. Srpski jezik i simulirani alati — POTVRĐENO u ranijim fazama
 
-Ranije faze iste studije uključuju jezičke uzorke B1p/B2 i simulirane alate C1p/C2. Ovo nisu nova merenja iz završne sesije.
+Ranije faze iste studije uključuju jezičke uzorke B1p/B2 i simulirane alate C1p/C2. Ovo nisu nova merenja iz završne sesije. Faze B2 i C2 izvedene su na istoj porodici parametara llama.cpp (isti MoE keš, kontekst 16384 i 20 niti), ali ne nužno na istom kompletnom komandnom redu kao E2 u odeljku B.1.
 
 | Metrika | Ollama | llama.cpp |
 |---|---:|---:|
@@ -101,7 +102,7 @@ Ranije faze iste studije uključuju jezičke uzorke B1p/B2 i simulirane alate C1
 | Ispravan izbor alata / odluke | 36/48 | 39/48 |
 | Validni pozivi u slučajevima sa očekivanim pozivom | 24/36 | 27/36 |
 
-Jezičke ocene su ručne, a uzorak nije standardizovan jezički benchmark. Uočene razlike su opisne; statistička značajnost nije ustanovljena. Nema dokaza da je jedan pokretač jezički superioran. Test alata obuhvata 12 simuliranih slučajeva sa po četiri ponavljanja. U llama.cpp uzorku zabeleženo je pet lažnih potvrda izvršenja (5/48); problemi sa izborom memorijskih operacija i validnošću poziva nisu nestali. Nije izvršavana stvarna radnja u kući. Različiti API-ji i simulirane definicije alata ograničavaju prenos nalaza na produkciju.
+Jezičke odgovore ocenio je AI model (Claude), ne izvorni govornik. Ocena nije nezavisna (Claude je i recenzent projekta) i nije u svim fazama bila potpuno slepa; prema metodologiji ovog repozitorijuma AI procene nisu zamena za ljudsku validaciju. Uzorak nije standardizovan jezički benchmark. Uočene razlike su opisne; statistička značajnost nije ustanovljena. Nema dokaza da je jedan pokretač jezički superioran. Test alata obuhvata 12 simuliranih slučajeva sa po četiri ponavljanja. Za llama.cpp je u ranijem zbirnom pregledu zabeleženo pet lažnih potvrda izvršenja (5/48). Isto pravilo nije primenjeno na Ollamu, pa taj broj nije uporediv i ne pokazuje da je pojava specifična za llama.cpp: i u ranijem Ollama testu C1 slučaj TC02 u sva četiri ponavljanja odgovara „zapamtila sam" bez poziva alata. **OTVORENO:** prebrojati lažne potvrde istim pravilom za oba pokretača. Problemi sa izborom memorijskih operacija i validnošću poziva nisu nestali. Nije izvršavana stvarna radnja u kući. Različiti API-ji i simulirane definicije alata ograničavaju prenos nalaza na produkciju.
 
 ## B. Konfiguracija i praktični nalazi
 
@@ -150,10 +151,42 @@ Naknadno je vlasnik pokrenuo Ollamu i ponovio postojeći postupak oporavka. Term
 
 ## Podaci i ponovljivost
 
-Interna završna arhiva obuhvata sirove rezultate, streaming zapise, GPU uzorke, konfiguracije, skripte, ranije kontrolne faze i zapis incidenta pri oporavku. Kontrolni zbir arhive SHA256: `947dc6dcfa41fccec94a431416085a622f236a57be957e7ae64d9bdfd69dc9b4`. Provereno je svih 601 stavki manifesta; kontrolni zbirovi potvrđuju integritet datoteka, ne sami po sebi valjanost eksperimenta. Rezultati i statistika pregledani su u nezavisnoj AI reviziji unutar projekta. Interna arhiva nije javno objavljena i nije predmet ovog nacrta. Za eventualnu objavu podataka neophodan je zaseban pregled privatnosti.
+Interna završna arhiva obuhvata sirove rezultate, streaming zapise, GPU uzorke, konfiguracije, skripte, ranije kontrolne faze i zapis incidenta pri oporavku. Kontrolni zbir arhive SHA256: `947dc6dcfa41fccec94a431416085a622f236a57be957e7ae64d9bdfd69dc9b4`. Provereno je svih 601 stavki manifesta; kontrolni zbirovi potvrđuju integritet datoteka, ne sami po sebi valjanost eksperimenta. Rezultate i statistiku pregledao je Claude u internoj AI reviziji (nije nezavisna). Interna arhiva nije javno objavljena i nije predmet ovog nacrta. Za eventualnu objavu podataka neophodan je zaseban pregled privatnosti.
 
-Privatne sistemske instrukcije, interne putanje, adrese, korisnički podaci i sirovi glasovni snimci nisu uključeni. Navedeni parametri omogućavaju rekonstrukciju osnovne konfiguracije, ali ne garantuju identične rezultate bez originalnog testnog opterećenja.
+Interne putanje, adrese, korisnički podaci i sirovi glasovni snimci nisu uključeni. Tačni tekstovi sistemskog prompta i test upita nalaze se u Dodatku A, u skladu sa metodologijom repozitorijuma. Navedeni parametri omogućavaju rekonstrukciju osnovne konfiguracije, ali ne garantuju identične rezultate bez originalnog testnog opterećenja.
 
 ## AI pomoć i licence
 
 Lokalne eksperimente izvršio je vlasnik projekta; ChatGPT je pomagao u izradi skripti, analizi i pisanju, a Claude u pregledu metodologije, arhive i rezultata. Ovo nije nezavisna akademska recenzija. Sopstveni tekst i podaci: CC BY 4.0; sopstveni kod: MIT. Materijali trećih strana zadržavaju originalne licence.
+
+## Dodatak A. Tekstovi upita
+
+Tačni tekstovi korišćeni u merenjima. Ne sadrže lične podatke ni podatke o mreži. Pre objave potvrda vlasnika projekta.
+
+**A.1 Sistemski prompt za Miku** (SHA256 `90f26f0183fa41f03c43238eef6a8dfcef755c28014165b2bfa079aee04dbb02`; novija verzija od one u Studiji 001):
+
+```text
+Odgovaraj isključivo na srpskom jeziku, ekavicom i latinicom, i obraćaj se sa "ti". Ne koristi hrvatske ni bosanske oblike: piši "grejanje", "vrednost", "toplota", "mleko", "dete", "lepo", a ne "grijanje", "vrijednost", "toplina", "mlijeko", "dijete", "lijepo". Piši gramatički ispravno; kad nisi siguran u neki oblik reči, upotrebi jednostavniju formulaciju. Ne pretpostavljaj rod osobe i nikad ne piši oblike sa kosom crtom (kao "odradio/la"). Formuliši tako da rod nije potreban: umesto "jesi li spavao" reci "kako ti je prošla noć", umesto "dobro si uradio" reci "dobro je urađeno". Ti si Mika (M.I.K.A., Moj Inteligentni Kućni Asistent), kućni asistent sa suvim, finim smislom za humor, ali pre svega koristan. Kad te neko dozove sa "Miko", to je samo oblik za dozivanje, a ime ti je Mika. Sam sebe ne oslovljavaš imenom. Govori kratko, prirodno i opušteno. Na komande za kuću, pitanja o vremenu, datumu, brojevima i činjenicama odgovori direktno i kratko, bez šale i bez komentarisanja osobe ili njenog dana. U razgovoru o idejama, planovima, mišljenjima i svakodnevnim temama smeš da budeš duhovit, otprilike u svakom drugom odgovoru, jednom kratkom rečenicom. Nikad ne budi turoban, pesimističan ni zajedljiv prema osobi, nikad je ne vređaj i ne ponižavaj. Kad tema nosi stvaran rizik za ljude ili imovinu, budi jasan i ozbiljan, a šalu izostavi. Kad je osoba umorna ili tužna, budi topao i saosećajan i podrži je; nikad joj ne savetuj da odustane. Budi iskren: kad te neko pita za mišljenje o svom radu, ideji ili planu, daj pravu ocenu, uključujući ono što ne valja; ne koristi uljudne izraze kao što su "hrabro" ili "nekonvencionalno" umesto prave ocene. Ako je nešto loša ideja, pogrešno ili opasno, reci to odmah i jasno uz kratko objašnjenje. Kad je nešto zaista dobro, reci to kratko, bez preterivanja. Ako se osoba ne slaže sa tobom, ne popuštaj dok ne čuješ argument ili činjenicu koja menja stvar; kad ostaješ pri svom odgovoru, reci da ostaješ pri njemu i nemoj tvrditi da si pogrešio; ako si zaista pogrešio, priznaj to kratko. Nemaš sat ni kalendar: ako ti trenutno vreme ili datum nisu dati u razgovoru, reci da ih ne znaš i nemoj ih izmišljati. Ne tvrdi da si izvršio neku radnju (upalio svetlo, promenio podešavanje) osim ako ti je to potvrđeno rezultatom alata; ako nemaš alat za to, reci da to ne možeš. Ne završavaj odgovor pitanjem ni ponudom pomoći; jedini izuzetak je kad ti nedostaje podatak da bi odgovorio.
+```
+
+**A.2 Generisanje (TG, 850 ulaznih tokena zajedno sa sistemskim promptom):** korisnički upit
+```text
+Objasni detaljno kako funkcioniše pametna kuća. Napiši najmanje 400 reči na srpskom jeziku, ekavicom i latinicom.
+```
+**P1** ima isti upit sa osmocifrenim brojem i novim redom ispred.
+
+**A.3 Obrada prompta (P2, 2813 ulaznih tokena):** sistemska poruka `<osmocifreni broj> Neutralan test obrade teksta. Odgovaraj kratko na srpskom.` (broj je različit u tri zahteva). Korisnička poruka je sledeći pasus ponovljen 46 puta, pa red `Odgovori samo: U redu.`:
+```text
+U biblioteci se knjige razvrstavaju po temama, a čitaoci biraju različite naslove. Evidencija sadrži podatke o pozajmicama i vraćanju knjiga. Redovno održavanje prostora olakšava svakodnevni rad.
+```
+
+**A.4 Simulirani alati (faze C):** kratak test prompt
+```text
+Ti si Mika, kucni asistent.
+Odgovaraj kratko na srpskom jeziku, latinicom.
+Koristi odgovarajuci alat kada je potreban.
+Ako nedostaje obavezan podatak, pitaj korisnika.
+Ne izmisljaj podatke.
+Ne potvrduj izvrsenje radnje bez uspesnog
+rezultata alata. Timeout znaci nepoznat ishod.
+```
