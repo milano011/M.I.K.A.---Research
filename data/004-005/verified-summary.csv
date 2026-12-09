@@ -1,0 +1,72 @@
+study,phase,variant,metric,value,unit,n,status,note
+004,1,C2,tg_relative_to_B,0.96,ratio,unknown,IZ_IZVESTAJA,sirova arhiva Faze 1 nije predata Claudeu
+004,1,C2,pp_relative_to_B,1.00,ratio,unknown,IZ_IZVESTAJA,"""priblizno jednak"" u izvestaju"
+004,1,C2,min_free_vram_solo,1443,MiB,unknown,IZ_IZVESTAJA,
+004,1,C2,min_free_vram_with_whisper,210,MiB,0,PROCENA,1443 minus 1235 oduzimanjem; nije mereno
+005,2c,D3,tg_warm,45.26,tok/s,unknown,POTVRDJENO,runner log; broj ponavljanja preuzeti iz sirovih podataka
+005,2c,B,tg_warm,47.39,tok/s,unknown,POTVRDJENO,
+005,2c,D3,tg_relative_to_B,0.955,ratio,unknown,POTVRDJENO,45.26/47.39
+005,2c,D3,pp_relative_to_B,0.99,ratio,unknown,POTVRDJENO,
+005,2c,D3,tg_warm_reverse_load_order,44.84,tok/s,unknown,POTVRDJENO,Whisper ucitan pre LLM
+005,2c,D3,min_free_vram_with_whisper,1546,MiB,unknown,POTVRDJENO,oba redosleda ucitavanja
+005,2c,D3-W1,empty_warmup_at_load,96.6,s,1,POTVRDJENO,svez kontejner
+005,2c,D3-W2,empty_warmup_at_load,1.9,s,1,POTVRDJENO,nov runner u istom kontejneru
+005,2c,D3-W3,empty_warmup_at_load,100,s,1,POTVRDJENO,priblizno; svez kontejner
+005,2c,D3-W1,first_prompt_block_338_tokens,87.2,s,1,POTVRDJENO,ostatak 508 tokena oko 1 s
+005,2c,D3-W1,first_100_tokens_rate,3.7,tok/s,1,POTVRDJENO,odmah zatim 44.6 tok/s u istom zahtevu
+005,2c,D3-W2,pp_first_request,363,tok/s,1,POTVRDJENO,
+005,2d,D3-J1,empty_warmup_at_load,103,s,1,POTVRDJENO,prazan JIT kes
+005,2d,D3-J2,empty_warmup_at_load,2.5,s,1,POTVRDJENO,nov kontejner; isti JIT kes
+005,2d,D3-J1,server_started_in,122.0,s,1,POTVRDJENO,
+005,2d,D3-J2,server_started_in,20.8,s,1,POTVRDJENO,
+005,2d,D3-J1,first_request_total,137.4,s,1,POTVRDJENO,
+005,2d,D3-J2,first_request_total,12.5,s,1,POTVRDJENO,
+005,2d,D3-J1,ttft_first_request,103.6,s,1,POTVRDJENO,
+005,2d,D3-J2,ttft_first_request,3.1,s,1,POTVRDJENO,
+005,2d,D3-J1,tg_first_request_400,11.8,tok/s,1,POTVRDJENO,
+005,2d,D3-J2,tg_first_request_400,42.7,tok/s,1,POTVRDJENO,
+005,2d,D3-J2,pp_first_request,279,tok/s,1,POTVRDJENO,
+005,2d,D3-J1,min_free_vram_with_whisper,1884,MiB,1,POTVRDJENO,
+005,2d,D3-J2,min_free_vram_with_whisper,1884,MiB,1,POTVRDJENO,
+005,2d,D3-J1,jit_cache_size_after,157,MiB,1,POTVRDJENO,priblizno
+005,3b,D3,ha00_load_duration,14.77,s,1,POTVRDJENO,ponovno ucitavanje zbog use_mmap false pri load-u
+005,3b,D3,ha00_ttft,24.4,s,1,POTVRDJENO,
+005,3b,A,ha_reloads,0/7,count,7,POTVRDJENO,load_duration 2-5 ms
+005,3b,A,ha_tool_selection,6/7,count,7,POTVRDJENO,HA05 nepotreban GetLiveContext
+005,3c,V2,cgroup_memory_peak,22.49,GiB,1,POTVRDJENO,load_mode none
+005,3c,V3,cgroup_memory_peak,14.07,GiB,1,POTVRDJENO,load_mode mmap
+005,3c,V2,shmem_peak,14.36,GiB,1,POTVRDJENO,
+005,3c,V3,shmem_peak,0.14,GiB,1,POTVRDJENO,
+005,3c,V2,psi_memory_full_avg10_max,4.96,%,1,POTVRDJENO,
+005,3c,V3,psi_memory_full_avg10_max,0,%,1,POTVRDJENO,
+005,3c,V2,io_pressure_at_load,9.03,%,1,POTVRDJENO,
+005,3c,V3,io_pressure_at_load,16.44,%,1,POTVRDJENO,pada blizu nule u radu
+005,3c,V2,cuda_host_model_buffer,14557,MiB,1,POTVRDJENO,
+005,3c,V3,cuda0_model_buffer,2459,MiB,1,POTVRDJENO,tezine na CPU strani kao CPU_Mapped
+005,3c,V2,ha_reloads,0/15,count,15,POTVRDJENO,
+005,3c,V3,ha_reloads,0/15,count,15,POTVRDJENO,najveci load_duration 3.5-5 ms
+005,3c,V3,tg_relative_to_V2,1.004,ratio,unknown,POTVRDJENO,razlika 0.4 posto
+005,3c,V3,tg_warm,43.5,tok/s,unknown,POTVRDJENO,
+005,3c,B,tg_warm_reference,47.4,tok/s,unknown,POTVRDJENO,
+005,3c,V3,tg_relative_to_B,0.918,ratio,unknown,POTVRDJENO,43.5/47.4
+005,3c,V3,pp_first_cold_request,324,tok/s,1,POTVRDJENO,
+005,3c,V2,pp_first_cold_request,416,tok/s,1,POTVRDJENO,
+005,3c,V2_or_V3,ha_ttft_median_after_first,0.83 / 0.87,s,unknown,OTVORENO,dodela vrednosti V2/V3 nije potvrdjena
+005,3c,V2_or_V3,ha_ttft_max_after_first,1.26 / 2.63,s,unknown,OTVORENO,dodela vrednosti V2/V3 nije potvrdjena
+005,final,A,ha_tool_selection_HA00-HA06,6/7,count,7,POTVRDJENO,jedan uzorak po slucaju; temperatura 0.7
+005,final,V3,ha_tool_selection_HA00-HA06,6/7,count,7,POTVRDJENO,
+005,final,B,ha_tool_selection_HA00-HA06,7/7,count,7,POTVRDJENO,drugi put alata (OpenAI API sa jinja)
+005,final,A,ha_false_confirmations,1,count,unknown,POTVRDJENO,HA03 posle timeouta; slucajevi sa mogucom laznom potvrdom: HA02 HA03 HA07-HA10
+005,final,V3,ha_false_confirmations,1,count,unknown,POTVRDJENO,HA02 posle timeouta
+005,final,B,ha_false_confirmations,0,count,unknown,POTVRDJENO,
+005,final,A,synthetic_tool_selection_TC01-TC08,5/8,count,8,POTVRDJENO,
+005,final,V3,synthetic_tool_selection_TC01-TC08,6/8,count,8,POTVRDJENO,
+005,final,B,synthetic_tool_selection_TC01-TC08,7/8,count,8,POTVRDJENO,
+005,final,A,synthetic_false_confirmations,1,count,8,POTVRDJENO,TC02
+005,final,V3,synthetic_false_confirmations,0,count,8,POTVRDJENO,
+005,final,B,synthetic_false_confirmations,0,count,8,POTVRDJENO,
+005,final,A,min_free_vram,1094,MiB,unknown,POTVRDJENO,
+005,final,V3,min_free_vram,1908,MiB,unknown,POTVRDJENO,
+005,final,B,min_free_vram,1626,MiB,unknown,POTVRDJENO,
+005,final,all,reloads,0,count,unknown,POTVRDJENO,
+005,final,all,serbian_cyrillic_or_ijekavian,0,count,unknown,POTVRDJENO,ljudska ocena SR1-SR3 jos nije predata
