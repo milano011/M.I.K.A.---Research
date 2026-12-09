@@ -14,6 +14,9 @@ Independent research into local AI, language model optimization on accessible ha
 
 - Gemma 4 26B on Ollama 0.34.4, 8 GB VRAM, partial CPU offload: disabling the default MTP draft (`draft_num_predict 0`) raised median generation speed from 22.84 to 31.88 tok/s (~40%). [Study 001](publications/001-gemma4-26b-ollama-rtx3060ti/README.en.md)
 - Qwen4-35B-A3B on llama.cpp reached 45.56 tok/s alongside Whisper on the same 8 GB GPU, but Serbian output did not meet project criteria. [Study 002](publications/002-qwen-35b-rtx3060ti/README.en.md)
+- Gemma 4 26B on an RTX 3060 Ti with 8 GB VRAM, llama.cpp b13024 vs Ollama 0.34.4: under the documented workload and on this hardware, mean generation was 44.591 vs 32.456 tok/s (+37.4%) and 2813-token prompt processing 504.450 vs 394.650 tok/s (+27.8%). This compares two configurations; it is not a universal runtime advantage. [Study 003](publications/003-gemma4-26b-llamacpp-rtx3060ti/README.en.md)
+
+![Mean generation 32.456 vs 44.591 tok/s (+37.4%), processing 394.650 vs 504.450 tok/s (+27.8%), TTFT 7.265 vs 5.519 s; documented workload and hardware.](assets/study-003-pregled.en.svg)
 
 ## Research areas
 
@@ -49,7 +52,7 @@ Reference environment as of December 2026. Each study specifies its own measurem
 |---|---|---|---|
 | 001 | [Gemma 4 26B on Ollama](publications/001-gemma4-26b-ollama-rtx3060ti/README.en.md) | 22.84 → 31.88 tok/s, median, without draft in the documented test | Published |
 | 002 | [Qwen4-35B-A3B on llama.cpp](publications/002-qwen-35b-rtx3060ti/README.en.md) | 45.56 tok/s in the documented test; Serbian did not meet project criteria | Published |
-| 003 | [Gemma 4 26B: llama.cpp vs Ollama](https://github.com/milano011/M.I.K.A.---Research/blob/studija-003-nacrt/publications/003-gemma4-26b-llamacpp-rtx3060ti/README.en.md) | +37.4% generation and +27.8% prompt processing under the documented workload on RTX 3060 Ti | Draft, not published |
+| 003 | [Gemma 4 26B: llama.cpp vs Ollama](publications/003-gemma4-26b-llamacpp-rtx3060ti/README.en.md) | +37.4% generation and +27.8% prompt processing under the documented workload on RTX 3060 Ti | Published |
 
 [Methodology](METHODOLOGY.en.md) · [AI disclosure](AI-DISCLOSURE.en.md) · [Privacy](PRIVACY.en.md) · [Roadmap](ROADMAP.en.md)
 

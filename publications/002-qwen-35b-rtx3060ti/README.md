@@ -107,7 +107,7 @@ AI pomoć: ChatGPT analiza i tekst; Claude revizija; vlasnik lokalni eksperiment
 ## Povezane studije
 
 - [Studija 001](../001-gemma4-26b-ollama-rtx3060ti/README.md) — dopunski rezultati za lokalne modele.
-- [Studija 003 (nacrt)](https://github.com/milano011/M.I.K.A.---Research/blob/studija-003-nacrt/publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md) — poređenje Gemme na dva pokretača, nije objavljeno.
+- [Studija 003](../003-gemma4-26b-llamacpp-rtx3060ti/README.md) — poređenje Gemme na dva pokretača, llama.cpp naspram Ollame.
 
 ## Kako citirati
 

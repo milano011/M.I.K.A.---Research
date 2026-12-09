@@ -148,7 +148,7 @@ Odgovaraj isključivo na srpskom jeziku, ekavicom i latinicom, i obraćaj se sa 
 ## Related studies
 
 - [Study 002](../002-qwen-35b-rtx3060ti/README.en.md) — complementary local-model results.
-- [Study 003 (draft)](https://github.com/milano011/M.I.K.A.---Research/blob/studija-003-nacrt/publications/003-gemma4-26b-llamacpp-rtx3060ti/README.en.md) — Gemma runtime comparison, not formally published.
+- [Study 003](../003-gemma4-26b-llamacpp-rtx3060ti/README.en.md) — Gemma runtime comparison, llama.cpp vs Ollama.
 
 ## How to cite
 
