@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img"><title>Uncached prompt processing</title>
+<rect x="0" y="0" width="1200" height="675" fill="#081321" opacity="1"/>
+<rect x="0" y="0" width="600" height="5" fill="#ed5265" opacity="1"/>
+<rect x="600" y="0" width="600" height="5" fill="#39a9ff" opacity="1"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="48" y="53" font-size="32" fill="#f3f7fc" text-anchor="start" font-weight="bold">Gemma 4 26B MoE · RTX 3060 Ti 8 GB</text>
+<text x="48" y="91" font-size="29" fill="#f3f7fc" text-anchor="start" font-weight="bold">Uncached prompt processing</text>
+<text x="48" y="125" font-size="21" fill="#b8c9dc" text-anchor="start">Q4_K_M · context 16,384 · Ollama 0.34.4 (69% CPU / 31% GPU) · llama.cpp b13024</text>
+<text x="48" y="165" font-size="20" fill="#b8c9dc" text-anchor="start">tok/s · 2813 uncached tokens</text>
+<line x1="105" y1="510" x2="1135" y2="510" stroke="#34465c" stroke-width="2" />
+<text x="93" y="516" font-size="17" fill="#b8c9dc" text-anchor="end">0</text>
+<line x1="105" y1="459.1666666666667" x2="1135" y2="459.1666666666667" stroke="#34465c" stroke-width="1" />
+<text x="93" y="465.1666666666667" font-size="17" fill="#b8c9dc" text-anchor="end">100</text>
+<line x1="105" y1="408.3333333333333" x2="1135" y2="408.3333333333333" stroke="#34465c" stroke-width="1" />
+<text x="93" y="414.3333333333333" font-size="17" fill="#b8c9dc" text-anchor="end">200</text>
+<line x1="105" y1="357.5" x2="1135" y2="357.5" stroke="#34465c" stroke-width="1" />
+<text x="93" y="363.5" font-size="17" fill="#b8c9dc" text-anchor="end">300</text>
+<line x1="105" y1="306.66666666666663" x2="1135" y2="306.66666666666663" stroke="#34465c" stroke-width="1" />
+<text x="93" y="312.66666666666663" font-size="17" fill="#b8c9dc" text-anchor="end">400</text>
+<line x1="105" y1="255.83333333333334" x2="1135" y2="255.83333333333334" stroke="#34465c" stroke-width="1" />
+<text x="93" y="261.83333333333337" font-size="17" fill="#b8c9dc" text-anchor="end">500</text>
+<line x1="105" y1="205" x2="1135" y2="205" stroke="#34465c" stroke-width="1" />
+<text x="93" y="211" font-size="17" fill="#b8c9dc" text-anchor="end">600</text>
+<rect x="155" y="309.38625" width="420" height="200.61374999999998" fill="#ed5265" opacity="0.78"/>
+<text x="365" y="289.38625" font-size="32" fill="#f3f7fc" text-anchor="middle" font-weight="bold">394.650</text>
+<circle cx="190" cy="311.6361333333333" r="7" fill="#fff" stroke="#081321" stroke-width="2"/>
+<text x="190" y="340.6361333333333" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">390.224</text>
+<circle cx="260" cy="312.18970833333333" r="7" fill="#fff" stroke="#081321" stroke-width="2"/>
+<text x="260" y="370.18970833333333" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">389.135</text>
+<circle cx="330" cy="313.108775" r="7" fill="#fff" stroke="#081321" stroke-width="2"/>
+<text x="330" y="342.108775" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">387.327</text>
+<circle cx="400" cy="306.5899083333333" r="7" fill="#fff" stroke="#081321" stroke-width="2"/>
+<text x="400" y="364.5899083333333" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">400.151</text>
+<circle cx="470" cy="306.3759" r="7" fill="#fff" stroke="#081321" stroke-width="2"/>
+<text x="470" y="335.3759" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">400.572</text>
+<circle cx="540" cy="306.41758333333337" r="7" fill="#fff" stroke="#081321" stroke-width="2"/>
+<text x="540" y="364.41758333333337" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">400.490</text>
+<text x="365" y="550" font-size="26" fill="#f3f7fc" text-anchor="middle" font-weight="bold">Ollama</text>
+<rect x="700" y="253.57125000000002" width="330" height="256.42875" fill="#39a9ff" opacity="0.78"/>
+<text x="865" y="233.57125000000002" font-size="32" fill="#f3f7fc" text-anchor="middle" font-weight="bold">504.450</text>
+<circle cx="755" cy="254.91528333333335" r="7" fill="#fff" stroke="#081321" stroke-width="2"/>
+<text x="755" y="283.9152833333334" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">501.806</text>
+<circle cx="865" cy="254.34086666666667" r="7" fill="#fff" stroke="#081321" stroke-width="2"/>
+<text x="865" y="283.34086666666667" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">502.936</text>
+<circle cx="975" cy="251.4576" r="7" fill="#fff" stroke="#081321" stroke-width="2"/>
+<text x="975" y="280.4576" font-size="17" fill="#f3f7fc" text-anchor="middle" font-weight="bold">508.608</text>
+<text x="865" y="550" font-size="26" fill="#f3f7fc" text-anchor="middle" font-weight="bold">llama.cpp</text>
+<text x="865" y="178" font-size="29" fill="#7ed0ff" text-anchor="middle" font-weight="bold">+27.8%</text>
+<text x="48" y="590" font-size="19" fill="#b8c9dc" text-anchor="start">● Individual measurements · Bars: mean</text>
+<text x="48" y="618" font-size="19" fill="#b8c9dc" text-anchor="start">Result applies only to the documented workload and this hardware.</text>
+<text x="48" y="649" font-size="17" fill="#b8c9dc" text-anchor="start">Source: M.I.K.A. Research, Study 003 — github.com/milano011/M.I.K.A.---Research</text>
+</g></svg>

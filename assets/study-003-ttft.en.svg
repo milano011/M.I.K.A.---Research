@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img"><title>Time to first visible fragment (TTFT)</title>
+<rect x="0" y="0" width="1200" height="675" fill="#081321" opacity="1"/>
+<rect x="0" y="0" width="600" height="5" fill="#ed5265" opacity="1"/>
+<rect x="600" y="0" width="600" height="5" fill="#39a9ff" opacity="1"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="48" y="53" font-size="32" fill="#f3f7fc" text-anchor="start" font-weight="bold">Gemma 4 26B MoE · RTX 3060 Ti 8 GB</text>
+<text x="48" y="91" font-size="29" fill="#f3f7fc" text-anchor="start" font-weight="bold">Time to first visible fragment (TTFT)</text>
+<text x="48" y="125" font-size="21" fill="#b8c9dc" text-anchor="start">Q4_K_M · context 16,384 · Ollama 0.34.4 (69% CPU / 31% GPU) · llama.cpp b13024</text>
+<rect x="800" y="148" width="18" height="18" fill="#ed5265" opacity="1"/>
+<text x="826" y="164" font-size="18" fill="#f3f7fc" text-anchor="start">Ollama</text>
+<rect x="935" y="148" width="18" height="18" fill="#39a9ff" opacity="1"/>
+<text x="961" y="164" font-size="18" fill="#f3f7fc" text-anchor="start">llama.cpp</text>
+<text x="95" y="195" font-size="22" fill="#f3f7fc" text-anchor="start" font-weight="bold">A · Uncached long prompt (s)</text>
+<text x="650" y="195" font-size="22" fill="#f3f7fc" text-anchor="start" font-weight="bold">B · Repeated prompts (ms)</text>
+<line x1="100" y1="505" x2="555" y2="505" stroke="#34465c" stroke-width="2" />
+<text x="88" y="511" font-size="17" fill="#b8c9dc" text-anchor="end">0</text>
+<line x1="100" y1="438.75" x2="555" y2="438.75" stroke="#34465c" stroke-width="1" />
+<text x="88" y="444.75" font-size="17" fill="#b8c9dc" text-anchor="end">2</text>
+<line x1="100" y1="372.5" x2="555" y2="372.5" stroke="#34465c" stroke-width="1" />
+<text x="88" y="378.5" font-size="17" fill="#b8c9dc" text-anchor="end">4</text>
+<line x1="100" y1="306.25" x2="555" y2="306.25" stroke="#34465c" stroke-width="1" />
+<text x="88" y="312.25" font-size="17" fill="#b8c9dc" text-anchor="end">6</text>
+<line x1="100" y1="240" x2="555" y2="240" stroke="#34465c" stroke-width="1" />
+<text x="88" y="246" font-size="17" fill="#b8c9dc" text-anchor="end">8</text>
+<line x1="655" y1="505" x2="1135" y2="505" stroke="#34465c" stroke-width="2" />
+<text x="643" y="511" font-size="17" fill="#b8c9dc" text-anchor="end">0</text>
+<line x1="655" y1="416.6666666666667" x2="1135" y2="416.6666666666667" stroke="#34465c" stroke-width="1" />
+<text x="643" y="422.6666666666667" font-size="17" fill="#b8c9dc" text-anchor="end">100</text>
+<line x1="655" y1="328.33333333333337" x2="1135" y2="328.33333333333337" stroke="#34465c" stroke-width="1" />
+<text x="643" y="334.33333333333337" font-size="17" fill="#b8c9dc" text-anchor="end">200</text>
+<line x1="655" y1="240" x2="1135" y2="240" stroke="#34465c" stroke-width="1" />
+<text x="643" y="246" font-size="17" fill="#b8c9dc" text-anchor="end">300</text>
+<rect x="155" y="264.346875" width="125" height="240.653125" fill="#ed5265" opacity="0.78"/>
+<text x="217" y="252.346875" font-size="23" fill="#f3f7fc" text-anchor="middle" font-weight="bold">7.265</text>
+<text x="217" y="535" font-size="18" fill="#f3f7fc" text-anchor="middle">Ollama</text>
+<text x="217" y="559" font-size="17" fill="#b8c9dc" text-anchor="middle">7.248–7.334</text>
+<rect x="355" y="322.183125" width="125" height="182.81687499999998" fill="#39a9ff" opacity="0.78"/>
+<text x="417" y="310.183125" font-size="23" fill="#f3f7fc" text-anchor="middle" font-weight="bold">5.519</text>
+<text x="417" y="535" font-size="18" fill="#f3f7fc" text-anchor="middle">llama.cpp</text>
+<text x="417" y="559" font-size="17" fill="#b8c9dc" text-anchor="middle">5.507–5.540</text>
+<text x="330" y="224" font-size="23" fill="#7ed0ff" text-anchor="middle" font-weight="bold">about 24.0% lower</text>
+<rect x="710" y="399" width="62" height="106" fill="#ed5265" opacity="0.78"/>
+<text x="741" y="389" font-size="21" fill="#f3f7fc" text-anchor="middle" font-weight="bold">120</text>
+<rect x="785" y="438.75" width="62" height="66.25" fill="#39a9ff" opacity="0.78"/>
+<text x="816" y="428.75" font-size="21" fill="#f3f7fc" text-anchor="middle" font-weight="bold">75</text>
+<rect x="930" y="273.56666666666666" width="62" height="231.43333333333334" fill="#ed5265" opacity="0.78"/>
+<text x="961" y="263.56666666666666" font-size="21" fill="#f3f7fc" text-anchor="middle" font-weight="bold">262</text>
+<rect x="1005" y="347.76666666666665" width="62" height="157.23333333333335" fill="#39a9ff" opacity="0.78"/>
+<text x="1036" y="337.76666666666665" font-size="21" fill="#f3f7fc" text-anchor="middle" font-weight="bold">178</text>
+<text x="778" y="535" font-size="20" fill="#f3f7fc" text-anchor="middle">Long</text>
+<text x="998" y="535" font-size="20" fill="#f3f7fc" text-anchor="middle">Short</text>
+<text x="48" y="592" font-size="19" fill="#b8c9dc" text-anchor="start">Bars: medians · First short request and P1 omitted due to unequal cache hits.</text>
+<text x="48" y="618" font-size="19" fill="#b8c9dc" text-anchor="start">Documented workload; TTFT is not total voice latency.</text>
+<text x="48" y="649" font-size="17" fill="#b8c9dc" text-anchor="start">Source: M.I.K.A. Research, Study 003 — github.com/milano011/M.I.K.A.---Research</text>
+</g></svg>
