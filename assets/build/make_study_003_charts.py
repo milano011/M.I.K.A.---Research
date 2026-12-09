@@ -2,7 +2,7 @@
 """Rebuild the six Study 003 charts in Serbian and English.
 
 Source: publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md,
-sections A.1–A.4, as reviewed on studija-003-nacrt.
+sections A.1–A.4, as reviewed before publication.
 SVG design follows Study 001. Use --png for 1200x675 PNG exports.
 The default PNG renderer is rsvg-convert (librsvg + Cairo). A native
 librsvg/Cairo fallback is provided when the CLI is unavailable.
@@ -160,7 +160,7 @@ def chart(i, lang):
             txt(510,y,fmt(r[1]),32,COLORS[0],'middle',True); txt(755,y,fmt(r[2]),32,COLORS[1],'middle',True)
             txt(1040,y,dec(r[3]),25,ACCENT,'middle',True)
         txt(48,562,t('Ograničenja: jedan hardver, dokumentovano opterećenje;','Limitations: one hardware setup, documented workload;'),22,MUTED)
-        txt(48,595,t('dalja integraciona provera potrebna. Nacrt.','further integration testing required. Draft.'),22,MUTED)
+        txt(48,595,t('dalja integraciona provera potrebna.','further integration testing required.'),22,MUTED)
     txt(48,649,t('Izvor: M.I.K.A. Research, Studija 003 — github.com/milano011/M.I.K.A.---Research','Source: M.I.K.A. Research, Study 003 — github.com/milano011/M.I.K.A.---Research'),17,MUTED)
     add('</g></svg>')
     return '\n'.join(a)

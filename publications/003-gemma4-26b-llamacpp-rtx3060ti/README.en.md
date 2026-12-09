@@ -5,11 +5,12 @@
 ## Gemma 4 26B on an 8 GB GPU: llama.cpp vs Ollama — generation speed, prompt processing and voice workload
 
 Experiments: 7–8 December 2026.  
-Status: draft for review, not formally published.
+Status: published.  
+Published: 9 December 2026.
 
 ### At a glance
 
-Gemma 4 26B Q4_K_M was tested on 7–8 December 2026 on an RTX 3060 Ti with 8 GB of VRAM (graphics memory), using Ollama 0.34.4 and llama.cpp b13024. Under the documented workload on this hardware, mean generation was 32.456 vs 44.591 tok/s and uncached 2813-token processing was 394.650 vs 504.450 tok/s. Home Assistant integration with llama.cpp remains open. This study is a draft.
+Gemma 4 26B Q4_K_M was tested on 7–8 December 2026 on an RTX 3060 Ti with 8 GB of VRAM (graphics memory), using Ollama 0.34.4 and llama.cpp b13024. Under the documented workload on this hardware, mean generation was 32.456 vs 44.591 tok/s and uncached 2813-token processing was 394.650 vs 504.450 tok/s. Home Assistant integration with llama.cpp remains open.
 
 ![Mean generation 32.456 vs 44.591 tok/s (+37.4%), processing 394.650 vs 504.450 tok/s (+27.8%), TTFT 7.265 vs 5.519 s; documented workload and hardware.](../../assets/study-003-pregled.en.svg)
 
@@ -35,7 +36,7 @@ Labels: **CONFIRMED** — result from the verified archive; **HYPOTHESIS** — p
 | Versions | Ollama 0.34.4; llama.cpp b13024 |
 | Date | 7–8 December 2026 |
 | TG/P2 repetitions | 6 Ollama, 3 llama.cpp |
-| Status | Draft |
+| Status | Published |
 
 ## Environment
 
@@ -194,7 +195,7 @@ The owner subsequently started Ollama and repeated the existing recovery procedu
 
 ## Data and reproducibility
 
-The internal final archive comprises raw results, streaming records, GPU samples, configurations, scripts, earlier control phases and the recovery incident record. Archive SHA256: `947dc6dcfa41fccec94a431416085a622f236a57be957e7ae64d9bdfd69dc9b4`. All 601 manifest entries were verified; checksums confirm file integrity, not experimental validity by themselves. Results and statistics were reviewed by Claude in an internal AI review (not independent). The internal archive is not publicly released and is not part of this draft. Any subsequent data release requires a separate privacy review.
+The internal final archive comprises raw results, streaming records, GPU samples, configurations, scripts, earlier control phases and the recovery incident record. Archive SHA256: `947dc6dcfa41fccec94a431416085a622f236a57be957e7ae64d9bdfd69dc9b4`. All 601 manifest entries were verified; checksums confirm file integrity, not experimental validity by themselves. Results and statistics were reviewed by Claude in an internal AI review (not independent). The internal archive is not publicly released and is not part of this publication. Any subsequent data release requires a separate privacy review.
 
 Internal paths, addresses, user data and raw voice recordings are not included. The exact texts of the system prompt and test prompts are in Appendix A, as the repository methodology requires. The listed parameters permit reconstruction of the basic configuration but do not guarantee identical results without the original test workload.
 
@@ -256,4 +257,4 @@ rezultata alata. Timeout znaci nepoznat ishod.
 
 ## How to cite
 
-milano011. (2026). Gemma 4 26B on an 8 GB GPU: llama.cpp vs Ollama — generation speed, prompt processing and voice workload. M.I.K.A. Research, Study 003 (draft). https://github.com/milano011/M.I.K.A.---Research/blob/studija-003-nacrt/publications/003-gemma4-26b-llamacpp-rtx3060ti/README.en.md
+milano011. (2026). Gemma 4 26B on an 8 GB GPU: llama.cpp vs Ollama — generation speed, prompt processing and voice workload. M.I.K.A. Research, Study 003. https://github.com/milano011/M.I.K.A.---Research/blob/main/publications/003-gemma4-26b-llamacpp-rtx3060ti/README.en.md

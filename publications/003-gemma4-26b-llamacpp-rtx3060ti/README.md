@@ -7,11 +7,12 @@
 Engleski naslov: *Gemma 4 26B on an 8 GB GPU: llama.cpp vs Ollama — generation speed, prompt processing and voice workload*
 
 Eksperimenti: 7–8. decembar 2026.  
-Status: nacrt za pregled, nije objavljen.
+Status: objavljeno.  
+Objavljeno: 9. decembar 2026.
 
 ### Ukratko
 
-Gemma 4 26B Q4_K_M testirana je 7–8. decembra 2026. na RTX 3060 Ti sa 8 GB VRAM-a (memorije grafičke kartice), uz Ollamu 0.34.4 i llama.cpp b13024. U dokumentovanom opterećenju na ovom hardveru proseci generisanja iznose 32,456 i 44,591 tok/s, a obrade 2813 tokena bez keša 394,650 i 504,450 tok/s. Integracija llama.cpp sa Home Assistantom ostaje otvorena. Studija je nacrt.
+Gemma 4 26B Q4_K_M testirana je 7–8. decembra 2026. na RTX 3060 Ti sa 8 GB VRAM-a (memorije grafičke kartice), uz Ollamu 0.34.4 i llama.cpp b13024. U dokumentovanom opterećenju na ovom hardveru proseci generisanja iznose 32,456 i 44,591 tok/s, a obrade 2813 tokena bez keša 394,650 i 504,450 tok/s. Integracija llama.cpp sa Home Assistantom ostaje otvorena.
 
 ![Prosek generisanja 32,456 prema 44,591 tok/s (+37,4%), obrada 394,650 prema 504,450 tok/s (+27,8%), TTFT 7,265 prema 5,519 s; dokumentovano opterećenje i hardver.](../../assets/study-003-pregled.sr.svg)
 
@@ -37,7 +38,7 @@ Oznake: **POTVRĐENO** — rezultat iz proverene arhive; **PRETPOSTAVKA** — mo
 | Verzije | Ollama 0.34.4; llama.cpp b13024 |
 | Datum | 7–8. decembar 2026. |
 | Ponavljanja TG/P2 | 6 Ollama, 3 llama.cpp |
-| Status | Nacrt |
+| Status | Objavljeno |
 
 ## Okruženje
 
@@ -196,7 +197,7 @@ Naknadno je vlasnik pokrenuo Ollamu i ponovio postojeći postupak oporavka. Term
 
 ## Podaci i ponovljivost
 
-Interna završna arhiva obuhvata sirove rezultate, streaming zapise, GPU uzorke, konfiguracije, skripte, ranije kontrolne faze i zapis incidenta pri oporavku. Kontrolni zbir arhive SHA256: `947dc6dcfa41fccec94a431416085a622f236a57be957e7ae64d9bdfd69dc9b4`. Provereno je svih 601 stavki manifesta; kontrolni zbirovi potvrđuju integritet datoteka, ne sami po sebi valjanost eksperimenta. Rezultate i statistiku pregledao je Claude u internoj AI reviziji (nije nezavisna). Interna arhiva nije javno objavljena i nije predmet ovog nacrta. Za eventualnu objavu podataka neophodan je zaseban pregled privatnosti.
+Interna završna arhiva obuhvata sirove rezultate, streaming zapise, GPU uzorke, konfiguracije, skripte, ranije kontrolne faze i zapis incidenta pri oporavku. Kontrolni zbir arhive SHA256: `947dc6dcfa41fccec94a431416085a622f236a57be957e7ae64d9bdfd69dc9b4`. Provereno je svih 601 stavki manifesta; kontrolni zbirovi potvrđuju integritet datoteka, ne sami po sebi valjanost eksperimenta. Rezultate i statistiku pregledao je Claude u internoj AI reviziji (nije nezavisna). Interna arhiva nije javno objavljena i nije predmet ove publikacije. Za eventualnu objavu podataka neophodan je zaseban pregled privatnosti.
 
 Interne putanje, adrese, korisnički podaci i sirovi glasovni snimci nisu uključeni. Tačni tekstovi sistemskog prompta i test upita nalaze se u Dodatku A, u skladu sa metodologijom repozitorijuma. Navedeni parametri omogućavaju rekonstrukciju osnovne konfiguracije, ali ne garantuju identične rezultate bez originalnog testnog opterećenja.
 
@@ -258,4 +259,4 @@ rezultata alata. Timeout znaci nepoznat ishod.
 
 ## Kako citirati
 
-milano011. (2026). Gemma 4 26B na GPU-u sa 8 GB VRAM-a: llama.cpp naspram Ollame — brzina generisanja, obrada prompta i glasovno opterećenje. M.I.K.A. Research, Studija 003 (nacrt). https://github.com/milano011/M.I.K.A.---Research/blob/studija-003-nacrt/publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md
+milano011. (2026). Gemma 4 26B na GPU-u sa 8 GB VRAM-a: llama.cpp naspram Ollame — brzina generisanja, obrada prompta i glasovno opterećenje. M.I.K.A. Research, Studija 003. https://github.com/milano011/M.I.K.A.---Research/blob/main/publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md
