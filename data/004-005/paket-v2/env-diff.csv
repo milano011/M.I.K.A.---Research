@@ -1,0 +1,12 @@
+archive,source_file,key,V2,V3,equal
+MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-runner-env.json; V3-runner-env.json,CUDA_CACHE_MAXSIZE,4294967296,4294967296,True
+MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-runner-env.json; V3-runner-env.json,CUDA_CACHE_PATH,<REDACTED_PATH>,<REDACTED_PATH>,True
+MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-runner-env.json; V3-runner-env.json,LLAMA_ARG_CACHE_RAM,2048,2048,True
+MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-runner-env.json; V3-runner-env.json,LLAMA_ARG_CPU_MOE,1,1,True
+MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-runner-env.json; V3-runner-env.json,LLAMA_ARG_LAZY_MODE,off,off,True
+MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-runner-env.json; V3-runner-env.json,LLAMA_ARG_LOAD_MODE,none,<ABSENT>,False
+MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-runner-env.json; V3-runner-env.json,LLAMA_ARG_MMPROJ_OFFLOAD,0,0,True
+MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-runner-env.json; V3-runner-env.json,LLAMA_ARG_MOE_CACHE_CPU_SHARE,0.96,0.96,True
+MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-runner-env.json; V3-runner-env.json,LLAMA_ARG_MOE_CACHE_MIB,1280,1280,True
+MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-runner-env.json; V3-runner-env.json,OLLAMA_FLASH_ATTENTION,true,true,True
+MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-runner-env.json; V3-runner-env.json,OLLAMA_KV_CACHE_TYPE,q8_0,q8_0,True

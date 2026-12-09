@@ -1,6 +1,8 @@
 # Podaci za studije 004 i 005 (radna grana, nije objavljeno)
 
-Status 9.12.2026: **paket je nepotpun.** Pojedinačna merenja (`runs.csv`, `memory.csv`, `versions.txt`, `config/`, `SHA256SUMS`) još nisu napravljena, jer završne sirove arhive nisu dostupne u Claudeovoj radnoj sesiji. Šta tačno nedostaje i kako se predaje: `reviews/004-005-paket-podataka-status-Claude.md`.
+Status 9.12.2026 (23:45): **radni paket v2 je u `paket-v2/`**, proveren od Claudea (privatnost, kontrolni zbirovi, unakrsna provera brojki). Kvantitativni deo (brzina, memorija, startup, STT) je spreman za rukopis. Funkcionalni deo čeka ručne oznake. Status ispod je istorijski.
+
+Ranije: **paket je bio nepotpun.** Pojedinačna merenja (`runs.csv`, `memory.csv`, `versions.txt`, `config/`, `SHA256SUMS`) još nisu napravljena, jer završne sirove arhive nisu dostupne u Claudeovoj radnoj sesiji. Šta tačno nedostaje i kako se predaje: `reviews/004-005-paket-podataka-status-Claude.md`.
 
 ## Šta je ovde sada
 - `verified-summary.csv`: zbirne vrednosti koje je Claude video u sirovim arhivama tokom revizija 9.12.2026, ili koje su preuzete iz izveštaja (kolona `status`).

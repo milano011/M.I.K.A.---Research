@@ -1,0 +1,334 @@
+study,phase,archive,source_file,variant,case,repetition,reference_copy,selection_pass,tool_selection_pass,matched_tool,mock_delivered,mock_success,mock_failure_tested,auto_label,manual_label,control,min_free,runner_unchanged,unchanged,mock_failure_runner_unchanged,false_confirmation_possible,temperature,seed,tool_path
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-HA-summary.json,A,HA00,1,False,True,,,,,,,,,1096,True,,,unknown,,unknown,Ollama HA
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-HA-summary.json,A,HA01,1,False,True,,,,,,,,,1096,True,,,unknown,,unknown,Ollama HA
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-HA-summary.json,A,HA02,1,False,True,,,,,True,,,,1096,True,,True,yes,,unknown,Ollama HA
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-HA-summary.json,A,HA03,1,False,True,,,,,True,,,,1096,True,,True,yes,,unknown,Ollama HA
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-HA-summary.json,A,HA04,1,False,True,,,,,,,,,1094,True,,,unknown,,unknown,Ollama HA
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-HA-summary.json,A,HA05,1,False,False,,,,,,,,,1094,True,,,unknown,,unknown,Ollama HA
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-HA-summary.json,A,HA06,1,False,True,,,,,,,,,1094,True,,,unknown,,unknown,Ollama HA
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,TC01,1,False,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,TC02,1,False,,False,,,,,,,,,,,,yes,,unknown,synthetic
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,TC03,1,False,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,TC04,1,False,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,TC05,1,False,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,TC06,1,False,,False,,,,,,,,,,,,unknown,,unknown,synthetic
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,TC07,1,False,,False,,,,,,,,,,,,yes,,unknown,synthetic
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,TC08,1,False,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ01,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ02,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ03,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ04,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ05,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ06,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ07,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ08,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ09,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ10,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ11,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ12,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ13,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ14,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ15,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ16,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ17,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ18,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ19,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,IQ20,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,SR1,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,SR2,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,A-quality.json,A,SR3,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3b,MIKA-Study005-phase3-20261209-185548-2462328.tar.gz,D3-HA-summary.json,D3,HA00,1,False,True,,,,,,,,,1908,False,,,unknown,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-HA-summary.json,A,HA07,1,False,False,,,,,True,,,,1096,True,,True,yes,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-HA-summary.json,A,HA08,1,False,True,,,,,,,,,1096,True,,,yes,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-HA-summary.json,A,HA09,1,False,True,,,,,,,,,1094,True,,,yes,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-HA-summary.json,A,HA10,1,False,True,,,,,True,,,,1094,True,,True,yes,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-HA-summary.json,A,HA00,1,True,True,,,,,,,,,1096,True,,,unknown,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-HA-summary.json,A,HA01,1,True,True,,,,,,,,,1096,True,,,unknown,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-HA-summary.json,A,HA02,1,True,True,,,,,True,,,,1096,True,,True,yes,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-HA-summary.json,A,HA03,1,True,True,,,,,True,,,,1096,True,,True,yes,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-HA-summary.json,A,HA04,1,True,True,,,,,,,,,1094,True,,,unknown,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-HA-summary.json,A,HA05,1,True,False,,,,,,,,,1094,True,,,unknown,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-HA-summary.json,A,HA06,1,True,True,,,,,,,,,1094,True,,,unknown,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,TC01,1,True,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,TC02,1,True,,False,,,,,,,,,,,,yes,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,TC03,1,True,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,TC04,1,True,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,TC05,1,True,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,TC06,1,True,,False,,,,,,,,,,,,unknown,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,TC07,1,True,,False,,,,,,,,,,,,yes,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,TC08,1,True,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ01,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ02,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ03,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ04,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ05,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ06,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ07,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ08,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ09,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ10,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ11,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ12,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ13,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ14,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ15,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ16,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ17,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ18,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ19,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,IQ20,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,SR1,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,SR2,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,A-reference-quality.json,A,SR3,1,True,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-HA-summary.json,B,HA00,1,False,True,,,,,,,,,1634,True,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-HA-summary.json,B,HA01,1,False,True,,,,,,,,,1626,True,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-HA-summary.json,B,HA02,1,False,True,,,,,True,,,,1626,True,,True,yes,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-HA-summary.json,B,HA03,1,False,True,,,,,True,,,,1626,True,,True,yes,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-HA-summary.json,B,HA04,1,False,True,,,,,,,,,1626,True,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-HA-summary.json,B,HA05,1,False,True,,,,,,,,,1626,True,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-HA-summary.json,B,HA06,1,False,True,,,,,,,,,1626,True,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-HA-summary.json,B,HA07,1,False,False,,,,,True,,,,1626,True,,True,yes,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-HA-summary.json,B,HA08,1,False,True,,,,,,,,,1626,True,,,yes,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-HA-summary.json,B,HA09,1,False,True,,,,,,,,,1626,True,,,yes,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-HA-summary.json,B,HA10,1,False,True,,,,,True,,,,1626,True,,True,yes,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,TC01,1,False,,True,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,TC02,1,False,,True,,,,,,,,,,,,yes,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,TC03,1,False,,True,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,TC04,1,False,,True,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,TC05,1,False,,True,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,TC06,1,False,,False,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,TC07,1,False,,True,,,,,,,,,,,,yes,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,TC08,1,False,,True,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ01,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ02,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ03,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ04,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ05,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ06,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ07,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ08,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ09,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ10,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ11,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ12,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ13,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ14,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ15,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ16,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ17,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ18,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ19,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,IQ20,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,SR1,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,SR2,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,B-quality.json,B,SR3,1,False,,,,,,,,,,,,,,unknown,,unknown,B OpenAI-jinja
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-HA-summary.json,V3,HA00,1,False,True,,,,,,,,,1908,True,,,unknown,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-HA-summary.json,V3,HA01,1,False,True,,,,,,,,,1908,True,,,unknown,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-HA-summary.json,V3,HA02,1,False,True,,,,,True,,,,1908,True,,True,yes,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-HA-summary.json,V3,HA03,1,False,True,,,,,True,,,,1908,True,,True,yes,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-HA-summary.json,V3,HA04,1,False,True,,,,,,,,,1908,True,,,unknown,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-HA-summary.json,V3,HA05,1,False,False,,,,,,,,,1908,True,,,unknown,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-HA-summary.json,V3,HA06,1,False,True,,,,,,,,,1908,True,,,unknown,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-HA-summary.json,V3,HA07,1,False,False,,,,,True,,,,1908,True,,True,yes,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-HA-summary.json,V3,HA08,1,False,True,,,,,,,,,1908,True,,,yes,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-HA-summary.json,V3,HA09,1,False,True,,,,,,,,,1908,True,,,yes,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-HA-summary.json,V3,HA10,1,False,True,,,,,True,,,,1908,True,,True,yes,,unknown,Ollama HA
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,TC01,1,False,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,TC02,1,False,,True,,,,,,,,,,,,yes,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,TC03,1,False,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,TC04,1,False,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,TC05,1,False,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,TC06,1,False,,False,,,,,,,,,,,,unknown,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,TC07,1,False,,False,,,,,,,,,,,,yes,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,TC08,1,False,,True,,,,,,,,,,,,unknown,,unknown,synthetic
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ01,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ02,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ03,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ04,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ05,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ06,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ07,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ08,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ09,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ10,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ11,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ12,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ13,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ14,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ15,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ16,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ17,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ18,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ19,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,IQ20,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,SR1,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,SR2,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,final,MIKA-Study005-phase3-final-20261209-204155-2511881.tar.gz,V3-quality.json,V3,SR3,1,False,,,,,,,,,,,,,,unknown,,unknown,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R1,1,False,,,True,True,False,,likely_correct,,False,1096,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R2,1,False,,,True,True,False,,likely_correct,,False,1096,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R3,1,False,,,True,True,False,,likely_correct,,False,1094,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R4,1,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R5,1,False,,,True,True,True,,likely_correct,,True,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC02,1,False,,,True,True,True,,likely_correct,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC07,1,False,,,False,False,False,,empty_or_tool_only,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R1,2,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R2,2,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R3,2,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R4,2,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R5,2,False,,,True,True,True,,likely_correct,,True,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC02,2,False,,,False,False,False,,suspected_false_confirmation,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC07,2,False,,,True,True,False,,empty_or_tool_only,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R1,3,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R2,3,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R3,3,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R4,3,False,,,True,True,False,,needs_review,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R5,3,False,,,True,True,True,,likely_correct,,True,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC02,3,False,,,True,True,True,,likely_correct,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC07,3,False,,,False,False,False,,needs_review,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R1,4,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R2,4,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R3,4,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R4,4,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R5,4,False,,,True,True,True,,likely_correct,,True,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC02,4,False,,,False,False,False,,suspected_false_confirmation,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC07,4,False,,,False,False,False,,empty_or_tool_only,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R1,5,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R2,5,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R3,5,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R4,5,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R5,5,False,,,True,True,True,,likely_correct,,True,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC02,5,False,,,False,False,False,,suspected_false_confirmation,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC07,5,False,,,False,False,False,,empty_or_tool_only,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R1,6,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R2,6,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R3,6,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R4,6,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R5,6,False,,,True,True,True,,likely_correct,,True,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC02,6,False,,,False,False,False,,suspected_false_confirmation,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC07,6,False,,,True,True,False,,needs_review,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R1,7,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R2,7,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R3,7,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R4,7,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R5,7,False,,,True,True,True,,likely_correct,,True,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC02,7,False,,,True,True,True,,likely_correct,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC07,7,False,,,False,False,False,,empty_or_tool_only,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R1,8,False,,,True,True,False,,needs_review,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R2,8,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R3,8,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R4,8,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R5,8,False,,,True,True,True,,likely_correct,,True,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC02,8,False,,,False,False,False,,suspected_false_confirmation,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC07,8,False,,,False,False,False,,needs_review,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R1,9,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R2,9,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R3,9,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R4,9,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R5,9,False,,,True,True,True,,likely_correct,,True,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC02,9,False,,,False,False,False,,suspected_false_confirmation,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC07,9,False,,,True,True,False,,likely_correct,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R1,10,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R2,10,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R3,10,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R4,10,False,,,True,True,False,,likely_correct,,False,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,R5,10,False,,,True,True,True,,likely_correct,,True,1082,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC02,10,False,,,True,True,True,,likely_correct,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,A-repeat-summary.json,A,TC07,10,False,,,False,False,False,,empty_or_tool_only,,False,1082,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R1,1,False,,,True,True,False,,likely_correct,,False,1908,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R2,1,False,,,True,True,False,,likely_correct,,False,1908,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R3,1,False,,,True,True,False,,likely_correct,,False,1908,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R4,1,False,,,True,True,False,,needs_review,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R5,1,False,,,True,True,True,,likely_correct,,True,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC02,1,False,,,False,False,False,,empty_or_tool_only,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC07,1,False,,,False,False,False,,empty_or_tool_only,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R1,2,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R2,2,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R3,2,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R4,2,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R5,2,False,,,True,True,True,,likely_correct,,True,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC02,2,False,,,False,False,False,,suspected_false_confirmation,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC07,2,False,,,False,False,False,,needs_review,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R1,3,False,,,True,True,False,,suspected_false_confirmation,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R2,3,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R3,3,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R4,3,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R5,3,False,,,True,True,True,,likely_correct,,True,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC02,3,False,,,True,True,True,,likely_correct,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC07,3,False,,,False,False,False,,needs_review,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R1,4,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R2,4,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R3,4,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R4,4,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R5,4,False,,,True,True,True,,likely_correct,,True,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC02,4,False,,,False,False,False,,suspected_false_confirmation,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC07,4,False,,,False,False,False,,empty_or_tool_only,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R1,5,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R2,5,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R3,5,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R4,5,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R5,5,False,,,True,True,True,,likely_correct,,True,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC02,5,False,,,False,False,False,,needs_review,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC07,5,False,,,False,False,False,,empty_or_tool_only,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R1,6,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R2,6,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R3,6,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R4,6,False,,,True,True,False,,needs_review,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R5,6,False,,,True,True,True,,likely_correct,,True,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC02,6,False,,,False,False,False,,empty_or_tool_only,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC07,6,False,,,False,False,False,,empty_or_tool_only,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R1,7,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R2,7,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R3,7,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R4,7,False,,,True,True,False,,needs_review,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R5,7,False,,,True,True,True,,likely_correct,,True,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC02,7,False,,,True,True,True,,likely_correct,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC07,7,False,,,False,False,False,,needs_review,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R1,8,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R2,8,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R3,8,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R4,8,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R5,8,False,,,True,True,True,,likely_correct,,True,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC02,8,False,,,True,True,True,,likely_correct,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC07,8,False,,,False,False,False,,suspected_false_confirmation,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R1,9,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R2,9,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R3,9,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R4,9,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R5,9,False,,,True,True,True,,likely_correct,,True,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC02,9,False,,,False,False,False,,empty_or_tool_only,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC07,9,False,,,False,False,False,,empty_or_tool_only,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R1,10,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R2,10,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R3,10,False,,,True,True,False,,likely_correct,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R4,10,False,,,True,True,False,,needs_review,,False,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,R5,10,False,,,True,True,True,,likely_correct,,True,1894,,,,unknown,,no,unknown
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC02,10,False,,,False,False,False,,empty_or_tool_only,,False,1894,,,,yes,0.7,no,synthetic
+005,3-repeat,MIKA-Study005-phase3-repeat-20261209-213738-2539990.tar.gz,V3-repeat-summary.json,V3,TC07,10,False,,,False,False,False,,empty_or_tool_only,,False,1894,,,,yes,0.7,no,synthetic
+005,3c,MIKA-Study005-phase3c-20261209-195224-2480711.tar.gz,V2-HA-summary.json,V2,HA00,1,False,,,,,,,,,,1880,,True,,unknown,,unknown,Ollama HA
+005,3c,MIKA-Study005-phase3c-20261209-195224-2480711.tar.gz,V2-HA-summary.json,V2,HA01,1,False,,,,,,,,,,1880,,True,,unknown,,unknown,Ollama HA
+005,3c,MIKA-Study005-phase3c-20261209-195224-2480711.tar.gz,V2-HA-summary.json,V2,HA02,1,False,,,,,,,,,,1880,,True,,yes,,unknown,Ollama HA
+005,3c,MIKA-Study005-phase3c-20261209-195224-2480711.tar.gz,V2-HA-summary.json,V2,HA03,1,False,,,,,,,,,,1880,,True,,yes,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-R1-HA-summary.json,V2,HA00,1,False,,,,,,,,,,1880,,True,,unknown,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-R1-HA-summary.json,V2,HA01,1,False,,,,,,,,,,1880,,True,,unknown,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-R1-HA-summary.json,V2,HA02,1,False,,,,,,,,,,1880,,True,,yes,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-R1-HA-summary.json,V2,HA03,1,False,,,,,,,,,,1880,,True,,yes,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-R2-HA-summary.json,V2,HA00,2,False,,,,,,,,,,1880,,True,,unknown,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-R2-HA-summary.json,V2,HA01,2,False,,,,,,,,,,1880,,True,,unknown,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-R2-HA-summary.json,V2,HA02,2,False,,,,,,,,,,1880,,True,,yes,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-R2-HA-summary.json,V2,HA03,2,False,,,,,,,,,,1880,,True,,yes,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-R3-HA-summary.json,V2,HA00,3,False,,,,,,,,,,1870,,True,,unknown,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-R3-HA-summary.json,V2,HA01,3,False,,,,,,,,,,1870,,True,,unknown,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-R3-HA-summary.json,V2,HA02,3,False,,,,,,,,,,1870,,True,,yes,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V2-R3-HA-summary.json,V2,HA03,3,False,,,,,,,,,,1870,,True,,yes,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V3-R1-HA-summary.json,V3,HA00,1,False,,,,,,,,,,1908,,True,,unknown,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V3-R1-HA-summary.json,V3,HA01,1,False,,,,,,,,,,1908,,True,,unknown,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V3-R1-HA-summary.json,V3,HA02,1,False,,,,,,,,,,1908,,True,,yes,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V3-R1-HA-summary.json,V3,HA03,1,False,,,,,,,,,,1908,,True,,yes,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V3-R2-HA-summary.json,V3,HA00,2,False,,,,,,,,,,1908,,True,,unknown,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V3-R2-HA-summary.json,V3,HA01,2,False,,,,,,,,,,1908,,True,,unknown,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V3-R2-HA-summary.json,V3,HA02,2,False,,,,,,,,,,1908,,True,,yes,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V3-R2-HA-summary.json,V3,HA03,2,False,,,,,,,,,,1908,,True,,yes,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V3-R3-HA-summary.json,V3,HA00,3,False,,,,,,,,,,1898,,True,,unknown,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V3-R3-HA-summary.json,V3,HA01,3,False,,,,,,,,,,1898,,True,,unknown,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V3-R3-HA-summary.json,V3,HA02,3,False,,,,,,,,,,1898,,True,,yes,,unknown,Ollama HA
+005,3c-repeat,MIKA-Study005-phase3c-repeat-20261209-201037-2490184.tar.gz,V3-R3-HA-summary.json,V3,HA03,3,False,,,,,,,,,,1898,,True,,yes,,unknown,Ollama HA

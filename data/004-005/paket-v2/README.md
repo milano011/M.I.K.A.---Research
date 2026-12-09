@@ -1,0 +1,7 @@
+# Radni paket v2 — nije za objavu
+Pripadnost studijama prema Claudeovom nalogu A. Faza 3 preimenovana u 3b. Sirovi redovi zadržani; valid označava poznate greške, ne potvrdu svih uslova. Keširani PP redovi isključeni. Hladni JIT označen kao izvedena klasifikacija na osnovu prvog sporog zahteva; unknown nije potvrda toplog stanja. warm_statistics_eligible nije kompletna klasifikacija. HA04-tool dopunjen iz sažetaka.
+startup.csv: pojedinačni događaji iz runner logova, broj linije; empty_warmup_to_image_cap je razlika vremenskih oznaka, ne direktno logovano trajanje. W2/W4 logovi sadrže prethodne događaje; ne brojati kao nezavisna ponavljanja. Nedostaju detaljni startup logovi faza 3b/3c/final i ekstrakcija prvog bloka/100 tokena.
+stt.csv: audio_seconds, seconds, total_seconds u sekundama; min_free MiB. D3 2b stt-2 ima 1546 MiB pri 32.8533125 s.
+runs: tg/pp tok/s, ttft/wall_seconds s, Ollama duration ns, load_duration_ms ms; memory: bajtovi, cgroup_peak kumulativan, PSI procenat.
+Ručne oznake nisu popunjene: privatni odgovori nisu u arhivama. Automatske oznake nisu ljudska ocena. Uzorkovanje i imenilac zahtevaju dopunu. V2/V3 diff samo sačuvani env. V3 argv --no-jinja --chat-template chatml -b 512 -ub 512 interni Ollama runner; B final env nije sačuvan.
+Otvoreno: nezavisni GGUF hash, produkcijski digest, kompletna provera summary_ref, kompletna klasifikacija uslova i ručne ocene. Ne stavljati na granu.
