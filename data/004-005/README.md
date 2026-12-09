@@ -10,6 +10,8 @@ Status 9.12.2026: **paket je nepotpun.** Pojedinačna merenja (`runs.csv`, `memo
   - `OTVORENO`: vrednost postoji, ali dodela ili uslovi nisu potvrđeni.
   - `n = unknown`: broj ponavljanja nije zabeležen u reviziji; preuzima se iz sirovih podataka.
 
+- `ISPRAVKA 9.12` / `NOVO 9.12` u napomeni: vrednost je ispravljena ili dodata posle unakrsne provere sa radnim sanitizovanim paketom (ChatGPT ekstrakcija iz 14 arhiva); paket još nije konačan.
+
 **Upotreba:** `verified-summary.csv` služi samo za unakrsnu proveru. Tabele i grafikoni u rukopisima prave se isključivo iz `runs.csv` i `memory.csv` kad budu predati i provereni.
 
 ## Planirani sadržaj (po fazi)

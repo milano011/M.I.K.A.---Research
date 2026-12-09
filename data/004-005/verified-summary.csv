@@ -1,14 +1,14 @@
 study,phase,variant,metric,value,unit,n,status,note
-004,1,C2,tg_relative_to_B,0.96,ratio,unknown,IZ_IZVESTAJA,sirova arhiva Faze 1 nije predata Claudeu
-004,1,C2,pp_relative_to_B,1.00,ratio,unknown,IZ_IZVESTAJA,"""priblizno jednak"" u izvestaju"
-004,1,C2,min_free_vram_solo,1443,MiB,unknown,IZ_IZVESTAJA,
+005,1,C2,tg_relative_to_B,0.97/0.95,ratio,3,POTVRDJENO,ISPRAVKA 9.12: r1 46.02/47.35 i r2 46.00/48.24; C2 je optimizovana varijanta (Studija 005)
+005,1,C2,pp_relative_to_B,1.02,ratio,3,POTVRDJENO,r1 PP 2813: 515.1/504.7
+005,1,C2,min_free_vram_solo,1443,MiB,6,POTVRDJENO,
 004,1,C2,min_free_vram_with_whisper,210,MiB,0,PROCENA,1443 minus 1235 oduzimanjem; nije mereno
-005,2c,D3,tg_warm,45.26,tok/s,unknown,POTVRDJENO,runner log; broj ponavljanja preuzeti iz sirovih podataka
-005,2c,B,tg_warm,47.39,tok/s,unknown,POTVRDJENO,
-005,2c,D3,tg_relative_to_B,0.955,ratio,unknown,POTVRDJENO,45.26/47.39
-005,2c,D3,pp_relative_to_B,0.99,ratio,unknown,POTVRDJENO,
-005,2c,D3,tg_warm_reverse_load_order,44.84,tok/s,unknown,POTVRDJENO,Whisper ucitan pre LLM
-005,2c,D3,min_free_vram_with_whisper,1546,MiB,unknown,POTVRDJENO,oba redosleda ucitavanja
+005,2b,D3,tg_warm,45.26,tok/s,3,POTVRDJENO,ISPRAVKA 9.12: faza 2b (Whisper ucitan prvi); medijana 3 ponavljanja sa kesiranim promptom
+005,2b,B,tg_warm,47.39,tok/s,3,POTVRDJENO,ISPRAVKA 9.12: faza 2b (Whisper ucitan prvi)
+005,2b,D3,tg_relative_to_B,0.955,ratio,3,POTVRDJENO,ISPRAVKA 9.12: faza 2b; 45.26/47.39
+005,2b,D3,pp_relative_to_B,0.99,ratio,3,POTVRDJENO,ISPRAVKA 9.12: faza 2b; PP 2813 tokena
+005,2,D3,tg_warm_llm_first,44.84,tok/s,3,POTVRDJENO,ISPRAVKA 9.12: faza 2; LLM ucitan pre Whispera (ranije pogresno oznaceno kao obrnuti redosled)
+005,2-2b,D3,min_free_vram_with_whisper,1546,MiB,unknown,OTVORENO,ISPRAVKA 9.12: vrednost nije nadjena u paketu (paket ima 1866-1978); izvor verovatno STT test dugog govora; potvrditi ili ukloniti
 005,2c,D3-W1,empty_warmup_at_load,96.6,s,1,POTVRDJENO,svez kontejner
 005,2c,D3-W2,empty_warmup_at_load,1.9,s,1,POTVRDJENO,nov runner u istom kontejneru
 005,2c,D3-W3,empty_warmup_at_load,100,s,1,POTVRDJENO,priblizno; svez kontejner
@@ -35,8 +35,8 @@ study,phase,variant,metric,value,unit,n,status,note
 005,3b,A,ha_tool_selection,6/7,count,7,POTVRDJENO,HA05 nepotreban GetLiveContext
 005,3c,V2,cgroup_memory_peak,22.49,GiB,1,POTVRDJENO,load_mode none
 005,3c,V3,cgroup_memory_peak,14.07,GiB,1,POTVRDJENO,load_mode mmap
-005,3c,V2,shmem_peak,14.36,GiB,1,POTVRDJENO,
-005,3c,V3,shmem_peak,0.14,GiB,1,POTVRDJENO,
+005,3c,V2,shmem_peak,14.27,GiB,1,POTVRDJENO,ISPRAVKA 9.12: paket 15318310912 B = 14.27 GiB (ranije 14.36)
+005,3c,V3,shmem_peak,0.05,GiB,1,POTVRDJENO,ISPRAVKA 9.12: paket 54038528 B = 0.05 GiB (ranije 0.14); potvrditi izvor ranije vrednosti
 005,3c,V2,psi_memory_full_avg10_max,4.96,%,1,POTVRDJENO,
 005,3c,V3,psi_memory_full_avg10_max,0,%,1,POTVRDJENO,
 005,3c,V2,io_pressure_at_load,9.03,%,1,POTVRDJENO,
@@ -45,14 +45,16 @@ study,phase,variant,metric,value,unit,n,status,note
 005,3c,V3,cuda0_model_buffer,2459,MiB,1,POTVRDJENO,tezine na CPU strani kao CPU_Mapped
 005,3c,V2,ha_reloads,0/15,count,15,POTVRDJENO,
 005,3c,V3,ha_reloads,0/15,count,15,POTVRDJENO,najveci load_duration 3.5-5 ms
-005,3c,V3,tg_relative_to_V2,1.004,ratio,unknown,POTVRDJENO,razlika 0.4 posto
-005,3c,V3,tg_warm,43.5,tok/s,unknown,POTVRDJENO,
-005,3c,B,tg_warm_reference,47.4,tok/s,unknown,POTVRDJENO,
-005,3c,V3,tg_relative_to_B,0.918,ratio,unknown,POTVRDJENO,43.5/47.4
+005,3c,V3,tg_relative_to_V2,0.996,ratio,3,POTVRDJENO,ISPRAVKA 9.12: medijane 43.52 / 43.69; V3 0.4 posto sporiji (ranije pogresan smer)
+005,3c,V3,tg_warm,43.52,tok/s,3,POTVRDJENO,medijana TG1-TG3; TG1 posle prvog hladnog zahteva
+005,2b,B,tg_warm_reference,47.39,tok/s,3,POTVRDJENO,ISPRAVKA 9.12: referenca je iz faze 2b; B nije meren u 3c
+005,3c/2b,V3,tg_relative_to_B,0.918,ratio,3,POTVRDJENO,43.52/47.39; razliciti nizovi (3c i 2b)
 005,3c,V3,pp_first_cold_request,324,tok/s,1,POTVRDJENO,
 005,3c,V2,pp_first_cold_request,416,tok/s,1,POTVRDJENO,
-005,3c,V2_or_V3,ha_ttft_median_after_first,0.83 / 0.87,s,unknown,OTVORENO,dodela vrednosti V2/V3 nije potvrdjena
-005,3c,V2_or_V3,ha_ttft_max_after_first,1.26 / 2.63,s,unknown,OTVORENO,dodela vrednosti V2/V3 nije potvrdjena
+005,3c,V2,ha_ttft_median_after_first,0.754,s,11,POTVRDJENO,ISPRAVKA 9.12: HA00-HA03 iz R1-R3 bez prvog zahteva posle ucitavanja; HA04-tool nije u runs.csv
+005,3c,V3,ha_ttft_median_after_first,0.813,s,11,POTVRDJENO,isto kao V2
+005,3c,V2,ha_ttft_max_after_first,2.632,s,11,POTVRDJENO,ISPRAVKA 9.12: R2-HA00
+005,3c,V3,ha_ttft_max_after_first,1.204,s,11,POTVRDJENO,ISPRAVKA 9.12: ranije 1.26
 005,final,A,ha_tool_selection_HA00-HA06,6/7,count,7,POTVRDJENO,jedan uzorak po slucaju; temperatura 0.7
 005,final,V3,ha_tool_selection_HA00-HA06,6/7,count,7,POTVRDJENO,
 005,final,B,ha_tool_selection_HA00-HA06,7/7,count,7,POTVRDJENO,drugi put alata (OpenAI API sa jinja)
@@ -70,3 +72,12 @@ study,phase,variant,metric,value,unit,n,status,note
 005,final,B,min_free_vram,1626,MiB,unknown,POTVRDJENO,
 005,final,all,reloads,0,count,unknown,POTVRDJENO,
 005,final,all,serbian_cyrillic_or_ijekavian,0,count,unknown,POTVRDJENO,ljudska ocena SR1-SR3 jos nije predata
+004,1,C0,tg_cached_prompt,32.25,tok/s,3,POTVRDJENO,Ollama 0.40.21 automatski; isti dan kao A i B (arhiva Studije 005 faza 1)
+004,1,A,tg_cached_prompt,31.56,tok/s,3,POTVRDJENO,Ollama 0.34.4; r1
+004,1,B,tg_cached_prompt,47.35,tok/s,3,POTVRDJENO,llama.cpp; r1
+004,1,C0,pp_2813,396.7,tok/s,3,POTVRDJENO,medijana
+004,1,A,pp_2813,387.9,tok/s,3,POTVRDJENO,medijana r1
+004,1,B,pp_2813,504.7,tok/s,3,POTVRDJENO,medijana r1
+005,1,C1,pp_2813,525.1,tok/s,3,POTVRDJENO,C0->C1 PP +32.4 posto; vise izmena odjednom
+005,final,V3,psi_memory_full_avg10_max_at_load,3.40,%,1,POTVRDJENO,NOVO 9.12: u zavrsnom paketu V3 ima PSI pri ucitavanju (3c-repeat imao 0)
+005,final,V3,cgroup_memory_peak,17.00,GiB,1,POTVRDJENO,NOVO 9.12: vrh na kraju zavrsnog paketa (vise zahteva) 
