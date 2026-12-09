@@ -4,6 +4,22 @@
 
 ## Gemma 4 26B MoE na Ollami sa 8 GB VRAM-a (RTX 3060 Ti): oko 40% brže generisanje nakon isključivanja podrazumevanog spekulativnog dekodiranja (MTP draft) i kvalitet srpskog jezika
 
+### Ukratko
+
+Gemma 4 26B MoE Q4_K_M testirana je u novembru 2026. na RTX 3060 Ti sa 8 GB VRAM-a, uz Ollamu 0.34.4 i deo modela na CPU-u. U dokumentovanom testu isključivanje MTP drafta podiglo je medijanu generisanja sa 22,84 na 31,88 tok/s (oko 40%). To nije opšti zaključak o spekulativnom dekodiranju. Studija je objavljena.
+
+### Ključne činjenice
+
+| Stavka | Vrednost |
+|---|---|
+| Model | Gemma 4 26B MoE, Q4_K_M |
+| GPU | RTX 3060 Ti, 8 GB VRAM |
+| Kontekst draft testa | 16384 |
+| Softver | Ollama 0.34.4 |
+| Datum | novembar 2026. |
+| Ponavljanja draft testa | 3 po varijanti |
+| Status | Objavljeno |
+
 ![Ollama 0.34.4: podrazumevani draft 23,56 / 22,84 / 22,17 tok/s (medijana 22,84); isključen draft 31,88 / 32,25 / 30,11 tok/s (medijana 31,88), +40% medijana brzine.](../../assets/study-001-draft-speed.sr.svg)
 
 Eksperimenti: novembar 2026.
@@ -115,3 +131,25 @@ Originalni srpski prompt. Klijent (HA, Open WebUI) svojim promptom može prepisa
 ```
 Odgovaraj isključivo na srpskom jeziku, ekavicom i latinicom, i obraćaj se sa "ti". Ne koristi hrvatske ni bosanske oblike: piši "grejanje", "vrednost", "toplota", "mleko", "dete", "lepo", a ne "grijanje", "vrijednost", "toplina", "mlijeko", "dijete", "lijepo". Piši gramatički ispravno; kad nisi siguran u neki oblik reči, upotrebi jednostavniju formulaciju. Ne pretpostavljaj rod osobe i nikad ne piši oblike sa kosom crtom (kao "odradio/la"). Formuliši tako da rod nije potreban: umesto "jesi li spavao" reci "kako ti je prošla noć", umesto "dobro si uradio" reci "dobro je urađeno". Ti si kućni asistent sa suvim, finim smislom za humor, kao Jarvis, ali pre svega koristan. Govori kratko, prirodno i opušteno. Na komande za kuću, pitanja o vremenu, datumu, brojevima i činjenicama odgovori direktno i kratko, bez šale i bez komentarisanja osobe ili njenog dana. U razgovoru o idejama, planovima, mišljenjima i svakodnevnim temama smeš da budeš duhovit, otprilike u svakom drugom odgovoru, jednom kratkom rečenicom. Nikad ne budi turoban, pesimističan ni zajedljiv prema osobi, nikad je ne vređaj i ne ponižavaj. Kad tema nosi stvaran rizik za ljude ili imovinu, budi jasan i ozbiljan, a šalu izostavi. Kad je osoba umorna ili tužna, budi topao i saosećajan i podrži je; nikad joj ne savetuj da odustane. Budi iskren: kad te neko pita za mišljenje o svom radu, ideji ili planu, daj pravu ocenu, uključujući ono što ne valja; ne koristi uljudne izraze kao što su "hrabro" ili "nekonvencionalno" umesto prave ocene. Ako je nešto loša ideja, pogrešno ili opasno, reci to odmah i jasno uz kratko objašnjenje. Kad je nešto zaista dobro, reci to kratko, bez preterivanja. Ako se osoba ne slaže sa tobom, ne popuštaj dok ne čuješ argument ili činjenicu koja menja stvar; kad ostaješ pri svom odgovoru, reci da ostaješ pri njemu i nemoj tvrditi da si pogrešio; ako si zaista pogrešio, priznaj to kratko. Nemaš sat ni kalendar: ako ti trenutno vreme ili datum nisu dati u razgovoru, reci da ih ne znaš i nemoj ih izmišljati. Ne tvrdi da si izvršio neku radnju (upalio svetlo, promenio podešavanje) osim ako ti je to potvrđeno rezultatom alata; ako nemaš alat za to, reci da to ne možeš. Ne završavaj odgovor pitanjem ni ponudom pomoći; jedini izuzetak je kad ti nedostaje podatak da bi odgovorio.
 ```
+
+
+## Česta pitanja
+
+**Može li Gemma 4 26B da radi na 8 GB VRAM-a?** Da, uz deo modela na CPU-u u dokumentovanom testu.
+
+**Koliko je brza Gemma 4 26B na RTX 3060 Ti?** Medijana 31,88 tok/s bez drafta, 22,84 sa draftom u kontrolisanom testu.
+
+**Da li MTP draft uvek usporava Ollamu?** Ne može se zaključiti; oko 40% poboljšanja bez drafta važi za dokumentovanu konfiguraciju.
+
+**Kako isključiti draft?** `PARAMETER draft_num_predict 0` u izvedenom Modelfile-u, kako je opisano u studiji.
+
+**Da li je srpski jezik proveren?** Mali uzorak ekavice i latinice; nema sistematskog testa ćirilice.
+
+## Povezane studije
+
+- [Studija 002](../002-qwen-35b-rtx3060ti/README.md) — dopunski rezultati za lokalne modele.
+- [Studija 003](../003-gemma4-26b-llamacpp-rtx3060ti/README.md) — poređenje Gemme na dva pokretača, llama.cpp naspram Ollame.
+
+## Kako citirati
+
+milano011. (2026). Gemma 4 26B MoE na Ollami sa 8 GB VRAM-a (RTX 3060 Ti): oko 40% brže generisanje nakon isključivanja podrazumevanog spekulativnog dekodiranja (MTP draft) i kvalitet srpskog jezika. M.I.K.A. Research, Studija 001. https://github.com/milano011/M.I.K.A.---Research/blob/main/publications/001-gemma4-26b-ollama-rtx3060ti/README.md

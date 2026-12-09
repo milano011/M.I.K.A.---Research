@@ -21,6 +21,9 @@ Nezavisni istraživački projekat posvećen lokalnoj veštačkoj inteligenciji, 
 
 - Gemma 4 26B na Ollami 0.34.4, 8 GB VRAM-a, deo modela na CPU-u: isključivanje podrazumevanog MTP drafta (`draft_num_predict 0`) povećalo je medijanu brzine generisanja sa 22,84 na 31,88 tok/s (oko 40%). [Studija 001](publications/001-gemma4-26b-ollama-rtx3060ti/README.md)
 - Qwen4-35B-A3B na llama.cpp dostigao je 45,56 tok/s uz Whisper na istom GPU-u sa 8 GB VRAM-a, ali kvalitet srpskog jezika nije zadovoljio kriterijume projekta. [Studija 002](publications/002-qwen-35b-rtx3060ti/README.md)
+- Gemma 4 26B na RTX 3060 Ti sa 8 GB VRAM-a, llama.cpp b13024 naspram Ollame 0.34.4: u dokumentovanom opterećenju i na ovom hardveru prosek generisanja je 44,591 prema 32,456 tok/s (+37,4%), a obrade prompta od 2813 tokena 504,450 prema 394,650 tok/s (+27,8%). To je poređenje dve konfiguracije, ne univerzalna prednost pokretača. [Studija 003](publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md)
+
+![Prosek generisanja 32,456 prema 44,591 tok/s (+37,4%), obrada 394,650 prema 504,450 tok/s (+27,8%), TTFT 7,265 prema 5,519 s; dokumentovano opterećenje i hardver.](assets/study-003-pregled.sr.svg)
 
 ## Oblasti istraživanja
 
@@ -49,6 +52,16 @@ Referentno okruženje iz decembra 2026. Svaka studija navodi sopstvene uslove me
 [Studija #001 — Gemma 4 26B MoE na Ollami, RTX 3060 Ti 8 GB](publications/001-gemma4-26b-ollama-rtx3060ti/README.md) — **objavljeno**.
 
 [Studija #002 — Qwen 35B MoE na RTX 3060 Ti 8 GB](publications/002-qwen-35b-rtx3060ti/README.md) — **objavljeno**.
+
+[Studija #003 — Gemma 4 26B na RTX 3060 Ti 8 GB: llama.cpp naspram Ollame](publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md) — **objavljeno**.
+
+## Studije — pregled
+
+| Broj | Naslov | Ključni nalaz | Status |
+|---|---|---|---|
+| 001 | [Gemma 4 26B na Ollami](publications/001-gemma4-26b-ollama-rtx3060ti/README.md) | 22,84 → 31,88 tok/s, medijana, bez drafta u dokumentovanom testu | Objavljeno |
+| 002 | [Qwen4-35B-A3B na llama.cpp](publications/002-qwen-35b-rtx3060ti/README.md) | 45,56 tok/s u dokumentovanom testu; srpski nije zadovoljio kriterijume projekta | Objavljeno |
+| 003 | [Gemma 4 26B: llama.cpp naspram Ollame](publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md) | +37,4% generisanje i +27,8% obrada prompta u dokumentovanom opterećenju na RTX 3060 Ti | Objavljeno |
 
 ## Principi
 

@@ -4,6 +4,22 @@
 
 ## Qwen4-35B-A3B on llama.cpp with an 8 GB GPU (RTX 3060 Ti): ~45 tok/s, but Serbian language quality did not meet project criteria
 
+### At a glance
+
+Qwen4-35B-A3B UD-Q4_K_XL was tested on 6 December 2026 on RTX 3060 Ti with 8 GB VRAM using llama.cpp b13024. Finalist D reached median 45.56 tok/s and TTFT 1.753 s, with minimum 942 MiB free VRAM in the joint test. Serbian failed the project criteria, not a general model assessment. The study is published.
+
+### Key facts
+
+| Item | Value |
+|---|---|
+| Model | Qwen4-35B-A3B, UD-Q4_K_XL |
+| GPU | RTX 3060 Ti, 8 GB VRAM |
+| Context | 16384 |
+| Software | llama.cpp b13024 |
+| Date | 6 December 2026 |
+| Repetitions | Repetitions of language and functional tests are missing |
+| Status | Published |
+
 Experiments: December 6, 2026.
 
 ### Abstract
@@ -74,3 +90,25 @@ Gemma remains the primary model due to Serbian language quality. Speed alone is 
 
 ### AI assistance and licenses
 AI assistance: ChatGPT analysis and writing; Claude review; owner local experiments. Licenses: [CC BY 4.0](../../LICENSE) for original text/data, [MIT](../../LICENSE-CODE) for original code.
+
+
+## FAQ
+
+**Can Qwen4-35B-A3B run on 8 GB VRAM?** Yes, with CPU/GPU allocation and the documented configuration.
+
+**How many tokens per second does Qwen deliver on RTX 3060 Ti?** Finalist D: median 45.56 tok/s in the documented test.
+
+**Can Whisper run concurrently?** The joint test passed with minimum 942 MiB free VRAM; synthetic recordings were used.
+
+**Is Qwen good at Serbian?** It failed the project criteria; this is not a general model assessment.
+
+**Were tools tested in a real home?** No, they were simulated; tool selection was 6/8 for both models.
+
+## Related studies
+
+- [Study 001](../001-gemma4-26b-ollama-rtx3060ti/README.en.md) — complementary local-model results.
+- [Study 003](../003-gemma4-26b-llamacpp-rtx3060ti/README.en.md) — Gemma runtime comparison, llama.cpp vs Ollama.
+
+## How to cite
+
+milano011. (2026). Qwen4-35B-A3B on llama.cpp with an 8 GB GPU (RTX 3060 Ti): ~45 tok/s, but Serbian language quality did not meet project criteria. M.I.K.A. Research, Study 002. https://github.com/milano011/M.I.K.A.---Research/blob/main/publications/002-qwen-35b-rtx3060ti/README.en.md
