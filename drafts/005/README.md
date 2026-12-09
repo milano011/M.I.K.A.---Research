@@ -11,27 +11,27 @@ Optimizacija keša eksperata, načina učitavanja i trajnog CUDA JIT keša omogu
 ## Optimizovane varijante
 | Varijanta | TG tok/s | PP tok/s |
 |---|---:|---:|
-| C1 | 33.81 (33.75–33.84) | 525.06 (524.83–526.45) |
-| C2 | 46.02 (45.67–46.05) | 515.08 (513.10–516.25) |
-| C3 (draft) | 35.36 (34.82–35.47) | 515.47 (513.96–516.56) |
+| C1 | 33,81 (33,75–33,84) | 525,06 (524,83–526,45) |
+| C2 | 46,02 (45,67–46,05) | 515,08 (513,10–516,25) |
+| C3 (draft) | 35,36 (34,82–35,47) | 515,47 (513,96–516,56) |
 
 C3 uključuje MTP; nije deo poređenja bez drafta. C0–C1 menja više parametara odjednom.
 
 ## Redosled učitavanja
 | Faza | Varijanta | TG tok/s | PP tok/s |
 |---|---|---:|---:|
-| 2, LLM prvi | B | 47.30 (46.97–47.30) | 505.09 (501.32–506.22) |
-| 2 | D3 | 44.84 (44.77–45.16) | 505.52 (505.22–505.60) |
-| 2b | A | 31.56 (31.55–31.62) | 396.26 (388.76–397.68) |
-| 2b, Whisper prvi | B | 47.39 (47.07–47.39) | 504.17 (502.49–507.91) |
-| 2b | D3 | 45.26 (45.18–45.54) | 499.72 (494.07–502.34) |
+| 2, LLM prvi | B | 47,30 (46,97–47,30) | 505,09 (501,32–506,22) |
+| 2 | D3 | 44,84 (44,77–45,16) | 505,52 (505,22–505,60) |
+| 2b | A | 31,56 (31,55–31,62) | 396,26 (388,76–397,68) |
+| 2b, Whisper prvi | B | 47,39 (47,07–47,39) | 504,17 (502,49–507,91) |
+| 2b | D3 | 45,26 (45,18–45,54) | 499,72 (494,07–502,34) |
 
-A je postojeća referenca. D3 keš eksperata 1280 MiB, share 0,96; B 1536 MiB. D3 uz govor 32,8533125 s: 1578 MiB (2) i 1546 MiB (2b), stt-2. Nije dokaz optimalnosti share vrednosti.
+A je postojeća referenca. D3 keš eksperata 1280 MiB, share 0,96; B 1536 MiB. D3 uz govor 32,9 s: 1578 MiB (2) i 1546 MiB (2b), stt-2. Nije dokaz optimalnosti share vrednosti.
 
 ## Trajni CUDA JIT keš
 | Metrika | J1 prazan | J2 popunjen |
 |---|---:|---:|
-| Od praznog zagrevanja do image cap (s) | 101,919588820 | 1,125833477 |
+| Od praznog zagrevanja do image cap (s) | 101,9 | 1,13 |
 | Pokretanje servera (s) | 122,03 | 20,75 |
 | Prvi zahtev ukupno (s) | 137,45 | 12,48 |
 | TTFT (s) | 103,56 | 3,12 |
@@ -52,7 +52,7 @@ Faza 3b: neusklađeno use_mmap pri učitavanju i HA zahtev sa num_ctx doveli su 
 
 memory.csv, 3c-repeat, maksimum po varijanti (cgroup peak kumulativan); runs.csv V2/V3-TG1-warm, uprkos nazivu prvi zahtev. Vrh RAM-a manji za 37,4%. Final V3: 17,00 GiB i PSI 3,40%; ne tvrditi odsustvo pritiska pri učitavanju. Sačuvani env (11 ključeva) razlikuje se samo u LLAMA_ARG_LOAD_MODE; nije kompletan env procesa.
 
-OTVORENO: sva tri TG reda po V2/V3 označena su first_request_after_load=yes. Ne uključivati u toplu statistiku dok se ne utvrdi da li TG2/TG3 slede zasebno učitavanje.
+Toplo generisanje (TG2 i TG3, keširan prompt, TTFT oko 0,3 s; TG1 je prvi zahtev posle učitavanja i nije uključen): V2 44,14 i 43,69 tok/s, V3 43,96 i 43,52 tok/s (n=2 po varijanti). Razlika je u granicama šuma. Oznaka `first_request_after_load=yes` za TG2/TG3 u paketu je greška klasifikacije (Claude, 9.12.2026).
 
 ## Konfiguracija i funkcionalna validacija
 D3: q8_0 KV, flash attention, CPU MoE, 1280 MiB keša eksperata, share 0,96, lazy off, cache RAM 2048, projektor na CPU, trajni CUDA keš. V3 izostavlja LLAMA_ARG_LOAD_MODE. LLAMA_ARG važi za sve modele u instanci. Interni argv Ollame nije ručna konfiguracija.
