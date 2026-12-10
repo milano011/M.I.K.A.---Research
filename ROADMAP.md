@@ -4,9 +4,10 @@
 
 1. Gemma 4 26B MoE na Ollami — **objavljeno** ([Studija 001](publications/001-gemma4-26b-ollama-rtx3060ti/README.md)).
 2. Qwen4-35B-A3B na llama.cpp — **objavljeno** ([Studija 002](publications/002-qwen-35b-rtx3060ti/README.md)).
-3. Gemma 4 26B MoE na llama.cpp: optimizacija i poređenje sa Ollamom i Qwenom.
-4. Skup testova za srpski jezik (ćirilica i latinica).
-5. Optimizacija prepoznavanja govora.
-6. Arhitektura lokalnog asistenta M.I.K.A.
+3. Gemma 4 26B MoE na llama.cpp naspram Ollame — **objavljeno** ([Studija 003](publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md)).
+4. Izbor pokretača i podešavanje Ollame 0.40.21 — **objavljeno** ([Studija 004](publications/004-gemma4-26b-runtime-selection/README.md), [Studija 005](publications/005-gemma4-26b-ollama-optimization/README.md)); deo o Home Assistantu u dopuni.
+5. Skup testova za srpski jezik (ćirilica i latinica).
+6. Optimizacija prepoznavanja govora.
+7. Arhitektura lokalnog asistenta M.I.K.A.
 
 Ovo je plan, ne spisak objavljenih rezultata.

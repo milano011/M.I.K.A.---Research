@@ -46,6 +46,12 @@ Reference environment as of December 2026. Each study specifies its own measurem
 
 [Study 002](publications/002-qwen-35b-rtx3060ti/README.en.md): Qwen 35B MoE on an RTX 3060 Ti with 8 GB VRAM. **Published**.
 
+[Study 003](publications/003-gemma4-26b-llamacpp-rtx3060ti/README.en.md): Gemma 4 26B on an RTX 3060 Ti 8 GB: llama.cpp vs Ollama. **Published**.
+
+[Study 004](publications/004-gemma4-26b-runtime-selection/README.en.md): Choosing a runtime for Gemma 4 26B on an RTX 3060 Ti 8 GB. **Published** (Home Assistant section in an update).
+
+[Study 005](publications/005-gemma4-26b-ollama-optimization/README.en.md): Gemma 4 26B on Ollama 0.40.21 with 8 GB of VRAM. **Published** (Home Assistant section in an update).
+
 ## Studies at a glance
 
 | No. | Title | Key finding | Status |
@@ -53,6 +59,8 @@ Reference environment as of December 2026. Each study specifies its own measurem
 | 001 | [Gemma 4 26B on Ollama](publications/001-gemma4-26b-ollama-rtx3060ti/README.en.md) | 22.84 → 31.88 tok/s, median, without draft in the documented test | Published |
 | 002 | [Qwen4-35B-A3B on llama.cpp](publications/002-qwen-35b-rtx3060ti/README.en.md) | 45.56 tok/s in the documented test; Serbian did not meet project criteria | Published |
 | 003 | [Gemma 4 26B: llama.cpp vs Ollama](publications/003-gemma4-26b-llamacpp-rtx3060ti/README.en.md) | +37.4% generation and +27.8% prompt processing under the documented workload on RTX 3060 Ti | Published |
+| 004 | [Runtime choice: old Ollama, new Ollama, llama.cpp](publications/004-gemma4-26b-runtime-selection/README.en.md) | Same day: 31.6 / 32.3 / 45.3 (new Ollama tuned) / 47.4 tok/s; upgrading alone does not speed things up | Published |
+| 005 | [Tuning Ollama 0.40.21 on 8 GB](publications/005-gemma4-26b-ollama-optimization/README.en.md) | Persistent CUDA cache: start 122 → 21 s; mmap: peak RAM −37.4% | Published |
 
 [Methodology](METHODOLOGY.en.md) · [AI disclosure](AI-DISCLOSURE.en.md) · [Privacy](PRIVACY.en.md) · [Roadmap](ROADMAP.en.md)
 

@@ -55,6 +55,10 @@ Referentno okruženje iz decembra 2026. Svaka studija navodi sopstvene uslove me
 
 [Studija #003 — Gemma 4 26B na RTX 3060 Ti 8 GB: llama.cpp naspram Ollame](publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md) — **objavljeno**.
 
+[Studija #004 — Izbor pokretača za Gemma 4 26B na RTX 3060 Ti 8 GB](publications/004-gemma4-26b-runtime-selection/README.md) — **objavljeno** (deo o Home Assistantu u dopuni).
+
+[Studija #005 — Gemma 4 26B na Ollami 0.40.21 sa 8 GB VRAM-a](publications/005-gemma4-26b-ollama-optimization/README.md) — **objavljeno** (deo o Home Assistantu u dopuni).
+
 ## Studije — pregled
 
 | Broj | Naslov | Ključni nalaz | Status |
@@ -62,6 +66,8 @@ Referentno okruženje iz decembra 2026. Svaka studija navodi sopstvene uslove me
 | 001 | [Gemma 4 26B na Ollami](publications/001-gemma4-26b-ollama-rtx3060ti/README.md) | 22,84 → 31,88 tok/s, medijana, bez drafta u dokumentovanom testu | Objavljeno |
 | 002 | [Qwen4-35B-A3B na llama.cpp](publications/002-qwen-35b-rtx3060ti/README.md) | 45,56 tok/s u dokumentovanom testu; srpski nije zadovoljio kriterijume projekta | Objavljeno |
 | 003 | [Gemma 4 26B: llama.cpp naspram Ollame](publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md) | +37,4% generisanje i +27,8% obrada prompta u dokumentovanom opterećenju na RTX 3060 Ti | Objavljeno |
+| 004 | [Izbor pokretača: stara Ollama, nova Ollama, llama.cpp](publications/004-gemma4-26b-runtime-selection/README.md) | Isti dan: 31,6 / 32,3 / 45,3 (nova Ollama podešena) / 47,4 tok/s; sama nadogradnja ne ubrzava | Objavljeno |
+| 005 | [Podešavanje Ollame 0.40.21 na 8 GB](publications/005-gemma4-26b-ollama-optimization/README.md) | Trajni CUDA keš: pokretanje 122 → 21 s; mmap: vrh RAM-a −37,4% | Objavljeno |
 
 ## Principi
 

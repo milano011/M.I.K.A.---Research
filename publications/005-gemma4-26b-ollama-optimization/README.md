@@ -1,11 +1,12 @@
 # Studija 005 — Gemma 4 26B na Ollami 0.40.21 sa 8 GB VRAM-a
 
-**Pripremljeno za objavu — završna revizija u toku.**
+Eksperimenti: 9. decembar 2026.  
+Status: objavljeno; deo o testovima sa Home Assistantom biće dodat u dopuni.
 
 [English](README.en.md)
 
 ## Sažetak
-Podešavanjem Ollame model može brže da generiše tekst na kartici sa 8 GB VRAM-a. Trajni CUDA keš skraćuje čekanje pri pokretanju. Mapiranje modela u memoriju smanjuje vršnu potrošnju RAM-a u dokumentovanom testu.
+Podešavanjem Ollame model može brže da generiše tekst na kartici sa 8 GB VRAM-a. Trajni CUDA keš skraćuje pokretanje servera posle ponovnog pravljenja kontejnera sa oko 122 na oko 21 s. Mapiranje modela u memoriju smanjuje vršnu potrošnju RAM-a u dokumentovanom testu.
 
 ## Metod
 9. decembar 2026; RTX 3060 Ti 8 GB, Gemma 4 26B MoE Q4_K_M, ctx 16384. A: Ollama 0.34.4; B: llama.cpp b13024 (2ed8d0971); C/D/V: Ollama 0.40.21 (runner 1.1.0-dev, 59b716523). Izvor: [paket v2](../../data/004-005/paket-v2/) i [revizija](../../reviews/004-005-paket-v2-provera-Claude.md). Validne namenske TG/PP grupe, bez označenih prvih zahteva; PP bez keširanog prompta. TG sa keširanim ulazom nije merilo PP. Nepoznato zagrevanje nije dokaz toplog stanja. Medijana i min–max, n=3 po metrici u tabelama brzine.
