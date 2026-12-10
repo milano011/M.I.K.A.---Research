@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img"><title>Isti dan, isti model</title>
+<rect x="0" y="0" width="1200" height="675" fill="#081321" opacity="1"/>
+<rect x="0" y="0" width="600" height="5" fill="#ed5265" opacity="1"/>
+<rect x="600" y="0" width="600" height="5" fill="#39a9ff" opacity="1"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="48" y="53" font-size="32" fill="#f3f7fc" text-anchor="start" font-weight="bold">Gemma 4 26B MoE · RTX 3060 Ti 8 GB</text>
+<text x="48" y="91" font-size="29" fill="#f3f7fc" text-anchor="start" font-weight="bold">Isti dan, isti model</text>
+<text x="48" y="125" font-size="21" fill="#b8c9dc" text-anchor="start">Q4_K_M · kontekst 16.384 · generisanje, tok/s · 400 izlaznih tokena</text>
+<line x1="105" y1="510.0" x2="1135" y2="510.0" stroke="#34465c" stroke-width="2" />
+<text x="93" y="516.0" font-size="17" fill="#b8c9dc" text-anchor="end">0</text>
+<line x1="105" y1="479.5" x2="1135" y2="479.5" stroke="#34465c" stroke-width="1" />
+<text x="93" y="485.5" font-size="17" fill="#b8c9dc" text-anchor="end">5</text>
+<line x1="105" y1="449.0" x2="1135" y2="449.0" stroke="#34465c" stroke-width="1" />
+<text x="93" y="455.0" font-size="17" fill="#b8c9dc" text-anchor="end">10</text>
+<line x1="105" y1="418.5" x2="1135" y2="418.5" stroke="#34465c" stroke-width="1" />
+<text x="93" y="424.5" font-size="17" fill="#b8c9dc" text-anchor="end">15</text>
+<line x1="105" y1="388.0" x2="1135" y2="388.0" stroke="#34465c" stroke-width="1" />
+<text x="93" y="394.0" font-size="17" fill="#b8c9dc" text-anchor="end">20</text>
+<line x1="105" y1="357.5" x2="1135" y2="357.5" stroke="#34465c" stroke-width="1" />
+<text x="93" y="363.5" font-size="17" fill="#b8c9dc" text-anchor="end">25</text>
+<line x1="105" y1="327.0" x2="1135" y2="327.0" stroke="#34465c" stroke-width="1" />
+<text x="93" y="333.0" font-size="17" fill="#b8c9dc" text-anchor="end">30</text>
+<line x1="105" y1="296.5" x2="1135" y2="296.5" stroke="#34465c" stroke-width="1" />
+<text x="93" y="302.5" font-size="17" fill="#b8c9dc" text-anchor="end">35</text>
+<line x1="105" y1="266.0" x2="1135" y2="266.0" stroke="#34465c" stroke-width="1" />
+<text x="93" y="272.0" font-size="17" fill="#b8c9dc" text-anchor="end">40</text>
+<line x1="105" y1="235.5" x2="1135" y2="235.5" stroke="#34465c" stroke-width="1" />
+<text x="93" y="241.5" font-size="17" fill="#b8c9dc" text-anchor="end">45</text>
+<line x1="105" y1="205.0" x2="1135" y2="205.0" stroke="#34465c" stroke-width="1" />
+<text x="93" y="211.0" font-size="17" fill="#b8c9dc" text-anchor="end">50</text>
+<rect x="155" y="317.48400000000004" width="200" height="192.516" fill="#ed5265" opacity="0.55"/>
+<text x="255.0" y="299.48400000000004" font-size="32" fill="#f3f7fc" text-anchor="middle" font-weight="bold">31,56</text>
+<text x="255.0" y="545" font-size="22" fill="#f3f7fc" text-anchor="middle" font-weight="bold">Ollama 0.34.4</text>
+<text x="255.0" y="572" font-size="19" fill="#b8c9dc" text-anchor="middle">stara</text>
+<rect x="407" y="313.275" width="200" height="196.725" fill="#ed5265" opacity="0.55"/>
+<text x="507.0" y="295.275" font-size="32" fill="#f3f7fc" text-anchor="middle" font-weight="bold">32,25</text>
+<text x="507.0" y="545" font-size="22" fill="#f3f7fc" text-anchor="middle" font-weight="bold">Ollama 0.40.21</text>
+<text x="507.0" y="572" font-size="19" fill="#b8c9dc" text-anchor="middle">bez podešavanja</text>
+<rect x="659" y="233.91400000000004" width="200" height="276.08599999999996" fill="#ed5265" opacity="0.85"/>
+<text x="759.0" y="215.91400000000004" font-size="32" fill="#f3f7fc" text-anchor="middle" font-weight="bold">45,26</text>
+<text x="759.0" y="545" font-size="22" fill="#f3f7fc" text-anchor="middle" font-weight="bold">Ollama 0.40.21</text>
+<text x="759.0" y="572" font-size="19" fill="#b8c9dc" text-anchor="middle">podešena</text>
+<rect x="911" y="220.921" width="200" height="289.079" fill="#39a9ff" opacity="0.85"/>
+<text x="1011.0" y="202.921" font-size="32" fill="#f3f7fc" text-anchor="middle" font-weight="bold">47,39</text>
+<text x="1011.0" y="545" font-size="22" fill="#f3f7fc" text-anchor="middle" font-weight="bold">llama.cpp</text>
+<text x="1011.0" y="572" font-size="19" fill="#b8c9dc" text-anchor="middle">b13024</text>
+<text x="48" y="610" font-size="19" fill="#b8c9dc" text-anchor="start">Stubovi: medijana 3 merenja, merenja istog dana.</text>
+<text x="48" y="634" font-size="19" fill="#b8c9dc" text-anchor="start">Rezultat važi za dokumentovanu konfiguraciju i ovaj hardver.</text>
+<text x="48" y="660" font-size="17" fill="#b8c9dc" text-anchor="start">Izvor: M.I.K.A. Research, Studija 004 — github.com/milano011/M.I.K.A.---Research</text>
+</g></svg>

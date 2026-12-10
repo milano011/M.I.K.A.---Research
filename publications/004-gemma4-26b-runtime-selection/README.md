@@ -8,6 +8,8 @@ Status: objavljeno; deo o testovima sa Home Assistantom biće dodat u dopuni.
 ## Sažetak
 Isti dan, isti model i ista kartica: stara Ollama 31,6 tok/s, nova Ollama bez podešavanja 32,3, nova Ollama podešena 45,3, llama.cpp 47,4. Sama nadogradnja Ollame nije znatno ubrzala model. Dodatna podešavanja približila su brzinu novog izdanja pokretaču llama.cpp. Rezultati važe za dokumentovanu konfiguraciju na kartici sa 8 GB VRAM-a.
 
+![Generisanje, medijane, isti dan: Ollama 0.34.4 31,56; Ollama 0.40.21 bez podešavanja 32,25; Ollama 0.40.21 podešena 45,26; llama.cpp 47,39 tok/s.](../../assets/study-004-pregled.sr.svg)
+
 ## Metod
 9. decembar 2026; Gemma 4 26B MoE Q4_K_M, ctx 16384. A: Ollama 0.34.4; B: llama.cpp b13024 (2ed8d0971); C/D/V: Ollama 0.40.21 (runner 1.1.0-dev, 59b716523). Izvor: [paket v2](../../data/004-005/paket-v2/) i [revizija](../../reviews/004-005-paket-v2-provera-Claude.md). TG: generisanje; PP: obrada prompta. Validne namenske grupe, bez označenih prvih zahteva; PP bez keširanog prompta. TG sa keširanim ulazom nije merilo PP. Nepoznato zagrevanje nije dokaz toplog stanja. Medijana i min–max, n=3 po metrici.
 

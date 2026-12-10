@@ -8,6 +8,8 @@ Status: published; the Home Assistant test section will be added in an update.
 ## Abstract
 Same day, same model, same card: old Ollama 31.6 tok/s, new Ollama with default settings 32.3, new Ollama tuned 45.3, llama.cpp 47.4. Upgrading Ollama alone did not make the model noticeably faster. Additional tuning brought the new release close to llama.cpp. The results apply to the documented configuration on a card with 8 GB of VRAM.
 
+![Generation, medians, same day: Ollama 0.34.4 31.56; Ollama 0.40.21 default 32.25; Ollama 0.40.21 tuned 45.26; llama.cpp 47.39 tok/s.](../../assets/study-004-pregled.en.svg)
+
 ## Method
 9 December 2026; Gemma 4 26B MoE Q4_K_M, ctx 16384. A: Ollama 0.34.4; B: llama.cpp b13024 (2ed8d0971); C/D/V: Ollama 0.40.21 (runner 1.1.0-dev, 59b716523). Source: [data package v2](../../data/004-005/paket-v2/) and [review](../../reviews/004-005-paket-v2-provera-Claude.md). TG: generation; PP: prompt processing. Valid purpose-built groups only, excluding flagged first requests; PP without a cached prompt. TG with a cached input is not a PP measurement. An unknown warm-up state is not evidence of a warm state. Median and min–max, n=3 per metric.
 
