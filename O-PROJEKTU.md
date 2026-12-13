@@ -4,21 +4,21 @@
 
 Srpski | [Sve studije](README.md)
 
-M.I.K.A. (Moj Inteligentni Kućni Asistent), ili narodski receno - Mika, je kućni asistent koji govori srpski i radi potpuno lokalno: na kućnom serveru, bez interneta i bez pretplate, na običnoj grafičkoj kartici od 8 GB. Vodi računa šta imamo u frižideru i zamrzivaču, pravi spisak za kupovinu koji stiže na telefone i podseća na obaveze. A usput malo i popricamo o svemu i svacemu.
+M.I.K.A. (Moj Inteligentni Kućni Asistent), ili narodski rečeno Mika, kućni je asistent koji govori srpski i radi potpuno lokalno: na kućnom serveru, bez interneta i bez pretplate, na običnoj grafičkoj kartici od 8 GB. Vodi računa šta imamo u frižideru i zamrzivaču, pravi spisak za kupovinu koji stiže na telefone i podseća na obaveze. A usput i malo popričamo o svemu i svačemu.
 
-Nisam programer, po struci sam art direktor. Kod pišu AI alati, moje su ideje ali i da odlučim kako nešto treba da radi i kada nije dovoljno dobro. Sve što pri tome testiram objavljujem ovde, sa tačnim podešavanjima i podacima, da drugi ne bi morali da nagađaju.
+Nisam programer, po struci sam art direktor. Kod pišu AI alati, a ideje su moje, kao i odluka kako nešto treba da radi i kada nije dovoljno dobro. Sve što pri tome testiram objavljujem ovde, sa tačnim podešavanjima i podacima, da drugi ne bi morali da nagađaju.
 
 Ovo je kratak pregled, bez tabela. Detalji su u studijama.
 
 ## 1. Ne treba skupa oprema
 
-Veliki jezički modeli zvuče kao nešto za šta treba kartica od nekoliko hiljada evra. Ne mora. Današnji savremeni modeli koriste samo mali deo sebe za svaku reč, pa veći deo može da stoji u običnoj memoriji računara, a grafička kartica od 8 GB radi ostalo. Mika piše brže nego što čovek čita.
+Veliki jezički modeli zvuče kao nešto za šta treba kartica od nekoliko hiljada evra. Ne mora. Mnogi savremeni modeli koriste samo mali deo sebe za svaku reč, pa veći deo može da stoji u običnoj memoriji računara, a grafička kartica od 8 GB radi ostalo. Mika piše brže nego što čovek čita.
 
 ## 2. Za srpski je model važniji od brzine
 
 Isprobao sam više modela. Jedan od najbržih je na srpskom ubacivao ijekavicu, grešio u rodu i povremeno izmišljao reči, čak i uz jasno uputstvo. Ispostavilo se da isti problem prijavljuju i za nemački i druge jezike. Drugi model (Gemma 4) piše čist srpski, ekavicu i latinicu. Izabrao sam njega, iako je malo sporiji.
 
-## 3. Isti model, isti računar, a duplo drugačija brzina
+## 3. Isti model, isti računar, a sasvim drugačija brzina
 
 Program koji pokreće model i njegova podešavanja menjaju mnogo. Isti model na istoj kartici, istog dana, radio je oko 32 ili oko 47 „reči" u sekundi, samo u zavisnosti od programa i podešavanja. Sama nadogradnja programa na noviju verziju gotovo ništa nije promenila. Razliku je napravilo tek podešavanje.
 
@@ -32,7 +32,7 @@ Isto važi i za glas: srpski glas koji naglašava „devetnAest" ili decimale č
 
 Najgora greška asistenta nije kad ne zna. Najgora je kad ne razume, a kaže „U redu". Zato kod Mike model samo razume rečenicu, a šta se stvarno upisalo i šta se stvarno desilo, odlučuje i proverava običan kod. Brisanje i izmene traže potvrdu. Ako nije razumeo, pita drugačije.
 
-Na forumima vidim da ljudi koji prave slične asistente udaraju u isti zid, i da do istog zaključka dolaze posle mnogo pokušaja. Drago mi je da sam svojom idejom i resenjem to predupredio, pa sam izbegao mnogo ponavljanja i testiranja.
+Na forumima vidim da ljudi koji prave slične asistente udaraju u isti zid, i da do istog zaključka dolaze posle mnogo pokušaja. Drago mi je što sam to svojom idejom i rešenjem predupredio, pa sam izbegao mnogo ponavljanja i testiranja.
 
 ## Kako radim
 
