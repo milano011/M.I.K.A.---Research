@@ -1,0 +1,16 @@
+id,a_api_duration_ms,b_api_duration_ms,a_whitespace_units,b_whitespace_units,a_finish,b_finish,a_ai_language_flag,b_ai_language_flag,a_clear_unrequested_english_insertion,b_clear_unrequested_english_insertion
+SR01,11500,14974,78,88,stop,stop,1,1,0,0
+SR02,10468,19533,177,221,stop,stop,1,1,1,0
+SR03,7931,11879,125,146,stop,stop,1,1,0,0
+SR04,9454,10800,191,143,stop,stop,1,1,1,0
+SR05,3332,4713,28,40,stop,stop,0,1,0,0
+SR06,2583,3201,10,10,stop,stop,0,0,0,0
+SR07,4843,7886,48,68,stop,stop,1,0,0,0
+SR08,8696,15070,149,202,stop,stop,1,1,0,0
+SR09,5993,7486,77,71,stop,stop,1,0,0,0
+SR10,3138,4088,28,28,stop,stop,0,0,0,0
+SR11,8820,15629,162,195,stop,stop,1,1,0,0
+SR12,9478,14576,176,197,stop,stop,1,1,0,0
+SR13,2926,2824,22,8,stop,stop,1,0,0,0
+SR14,11453,15911,226,211,stop,stop,1,1,0,0
+SR15,5051,7410,78,96,stop,stop,0,1,0,0

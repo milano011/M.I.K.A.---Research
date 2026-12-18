@@ -18,6 +18,8 @@ Independent research into local AI, language model optimization on accessible ha
 
 ![Mean generation 32.456 vs 44.591 tok/s (+37.4%), processing 394.650 vs 504.450 tok/s (+27.8%), TTFT 7.265 vs 5.519 s; documented workload and hardware.](assets/study-003-pregled.en.svg)
 
+- Qwen4-35B-A3B with Multilingual Fix LoRA v3.2: two clear unrequested English insertions disappeared in matched responses, but language errors remained; aggregate API duration +47.62% in the 15-pair pilot. [Study 006](publications/006-qwen4-multilingual-fix-lora/README.en.md)
+
 ## Research areas
 
 - Local LLM performance and CPU/GPU offloading.
@@ -52,6 +54,8 @@ Reference environment as of December 2026. Each study specifies its own measurem
 
 [Study 005](publications/005-gemma4-26b-ollama-optimization/README.en.md): Gemma 4 26B on Ollama 0.40.21 with 8 GB of VRAM. **Published** (Home Assistant section in an update).
 
+[Study 006](publications/006-qwen4-multilingual-fix-lora/README.en.md): Qwen4-35B-A3B before and after Multilingual Fix LoRA v3.2. **Published** (pilot, not independently reviewed).
+
 ## Studies at a glance
 
 | No. | Title | Key finding | Status |
@@ -61,6 +65,7 @@ Reference environment as of December 2026. Each study specifies its own measurem
 | 003 | [Gemma 4 26B: llama.cpp vs Ollama](publications/003-gemma4-26b-llamacpp-rtx3060ti/README.en.md) | +37.4% generation and +27.8% prompt processing under the documented workload on RTX 3060 Ti | Published |
 | 004 | [Runtime choice: old Ollama, new Ollama, llama.cpp](publications/004-gemma4-26b-runtime-selection/README.en.md) | Same day: 31.6 / 32.3 / 45.3 (new Ollama tuned) / 47.4 tok/s; upgrading alone does not speed things up | Published |
 | 005 | [Tuning Ollama 0.40.21 on 8 GB](publications/005-gemma4-26b-ollama-optimization/README.en.md) | Persistent CUDA cache: start 122 → 21 s; mmap: peak RAM −37.4% | Published |
+| 006 | [Qwen4 before and after Multilingual Fix LoRA](publications/006-qwen4-multilingual-fix-lora/README.en.md) | 2 → 0 clear unrequested English insertions; aggregate API duration +47.62%; language errors remain | Published pilot |
 
 [Methodology](METHODOLOGY.en.md) · [AI disclosure](AI-DISCLOSURE.en.md) · [Privacy](PRIVACY.en.md) · [Roadmap](ROADMAP.en.md)
 
