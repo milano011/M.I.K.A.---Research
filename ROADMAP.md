@@ -7,8 +7,9 @@
 3. Gemma 4 26B MoE na llama.cpp naspram Ollame — **objavljeno** ([Studija 003](publications/003-gemma4-26b-llamacpp-rtx3060ti/README.md)).
 4. Izbor pokretača i podešavanje Ollame 0.40.21 — **objavljeno** ([Studija 004](publications/004-gemma4-26b-runtime-selection/README.md), [Studija 005](publications/005-gemma4-26b-ollama-optimization/README.md)); deo o Home Assistantu u dopuni.
 5. Qwen4 pre i posle Multilingual Fix LoRA v3.2 — **objavljen pilot** ([Studija 006](publications/006-qwen4-multilingual-fix-lora/README.md)); nezavisna jezička validacija predstoji.
-6. Skup testova za srpski jezik (ćirilica i latinica).
-7. Optimizacija prepoznavanja govora.
-8. Arhitektura lokalnog asistenta M.I.K.A.
+6. Autonomno Blender modelovanje: Qwen4 i Gemma 4 — **objavljen pilot osnovnog poređenja** ([Studija 007](publications/007-qwen-gemma-blender-rtx3060ti/README.md)); optimizacija i složeniji zadaci ostaju za kasnije.
+7. Skup testova za srpski jezik (ćirilica i latinica).
+8. Optimizacija prepoznavanja govora.
+9. Arhitektura lokalnog asistenta M.I.K.A.
 
 Ovo je plan, ne spisak objavljenih rezultata.

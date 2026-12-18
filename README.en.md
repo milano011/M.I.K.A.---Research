@@ -20,6 +20,8 @@ Independent research into local AI, language model optimization on accessible ha
 
 - Qwen4-35B-A3B with Multilingual Fix LoRA v3.2: two clear unrequested English insertions disappeared in matched responses, but language errors remained; aggregate API duration +47.62% in the 15-pair pilot. [Study 006](publications/006-qwen4-multilingual-fix-lora/README.en.md)
 
+- Autonomous Blender modelling: Qwen 3/3 BLEND+FBX and 2/3 owner-rated deliverable; Gemma 1/3 BLEND+FBX and 0/3 deliverable. Small single-task pilot. [Study 007](publications/007-qwen-gemma-blender-rtx3060ti/README.en.md)
+
 ## Research areas
 
 - Local LLM performance and CPU/GPU offloading.
@@ -56,6 +58,8 @@ Reference environment as of December 2026. Each study specifies its own measurem
 
 [Study 006](publications/006-qwen4-multilingual-fix-lora/README.en.md): Qwen4-35B-A3B before and after Multilingual Fix LoRA v3.2. **Published** (pilot, not independently reviewed).
 
+[Study 007](publications/007-qwen-gemma-blender-rtx3060ti/README.en.md): Qwen4 and Gemma 4 autonomous Blender modelling. **Published baseline pilot**.
+
 ## Studies at a glance
 
 | No. | Title | Key finding | Status |
@@ -66,6 +70,7 @@ Reference environment as of December 2026. Each study specifies its own measurem
 | 004 | [Runtime choice: old Ollama, new Ollama, llama.cpp](publications/004-gemma4-26b-runtime-selection/README.en.md) | Same day: 31.6 / 32.3 / 45.3 (new Ollama tuned) / 47.4 tok/s; upgrading alone does not speed things up | Published |
 | 005 | [Tuning Ollama 0.40.21 on 8 GB](publications/005-gemma4-26b-ollama-optimization/README.en.md) | Persistent CUDA cache: start 122 → 21 s; mmap: peak RAM −37.4% | Published |
 | 006 | [Qwen4 before and after Multilingual Fix LoRA](publications/006-qwen4-multilingual-fix-lora/README.en.md) | 2 → 0 clear unrequested English insertions; aggregate API duration +47.62%; language errors remain | Published pilot |
+| 007 | [Qwen4 and Gemma 4 in Blender](publications/007-qwen-gemma-blender-rtx3060ti/README.en.md) | Qwen 2/3 owner-rated deliverable, Gemma 0/3; small pilot | Published pilot |
 
 [Methodology](METHODOLOGY.en.md) · [AI disclosure](AI-DISCLOSURE.en.md) · [Privacy](PRIVACY.en.md) · [Roadmap](ROADMAP.en.md)
 

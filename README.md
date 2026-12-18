@@ -27,6 +27,8 @@ Nezavisni istraživački projekat posvećen lokalnoj veštačkoj inteligenciji, 
 
 - Qwen4-35B-A3B sa Multilingual Fix LoRA v3.2: dva jasna neželjena engleska umetanja nestala su u odgovarajućim parovima, ali jezičke greške ostaju; zbir API trajanja +47,62% u pilotu od 15 parova. [Studija 006](publications/006-qwen4-multilingual-fix-lora/README.md)
 
+- Autonomno 3D modelovanje u Blenderu: Qwen 3/3 BLEND+FBX, 2/3 isporučiva prema vlasniku; Gemma 1/3 BLEND+FBX, 0/3 isporučivih. Mali pilot na istom zadatku. [Studija 007](publications/007-qwen-gemma-blender-rtx3060ti/README.md)
+
 ## Oblasti istraživanja
 
 - Performanse lokalnih jezičkih modela i raspodela između CPU-a i GPU-a.
@@ -63,6 +65,8 @@ Referentno okruženje iz decembra 2026. Svaka studija navodi sopstvene uslove me
 
 [Studija #006 — Qwen4-35B-A3B pre i posle Multilingual Fix LoRA v3.2](publications/006-qwen4-multilingual-fix-lora/README.md) — **objavljeno** (pilot, bez nezavisne recenzije).
 
+[Studija #007 — Qwen4 i Gemma 4: autonomno Blender modelovanje](publications/007-qwen-gemma-blender-rtx3060ti/README.md) — **objavljen pilot osnovnog poređenja**.
+
 ## Studije — pregled
 
 | Broj | Naslov | Ključni nalaz | Status |
@@ -73,6 +77,7 @@ Referentno okruženje iz decembra 2026. Svaka studija navodi sopstvene uslove me
 | 004 | [Izbor pokretača: stara Ollama, nova Ollama, llama.cpp](publications/004-gemma4-26b-runtime-selection/README.md) | Isti dan: 31,6 / 32,3 / 45,3 (nova Ollama podešena) / 47,4 tok/s; sama nadogradnja ne ubrzava | Objavljeno |
 | 005 | [Podešavanje Ollame 0.40.21 na 8 GB](publications/005-gemma4-26b-ollama-optimization/README.md) | Trajni CUDA keš: pokretanje 122 → 21 s; mmap: vrh RAM-a −37,4% | Objavljeno |
 | 006 | [Qwen4 pre i posle Multilingual Fix LoRA](publications/006-qwen4-multilingual-fix-lora/README.md) | 2 → 0 jasnih neželjenih engleskih umetanja; zbir API trajanja +47,62%; jezičke greške ostaju | Objavljen pilot |
+| 007 | [Qwen4 i Gemma 4 u Blenderu](publications/007-qwen-gemma-blender-rtx3060ti/README.md) | Qwen 2/3 isporučiva, Gemma 0/3, prema vlasniku; mali pilot | Objavljen pilot |
 
 ## Principi
 

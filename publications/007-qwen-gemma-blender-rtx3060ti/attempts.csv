@@ -1,0 +1,7 @@
+attempt,model,blend_and_fbx_present,texture_directory_present,owner_outcome,observation
+Q-A01,Qwen4-35B-A3B,1,1,one_correction,One divider interferes with drawer space; owner requests correction.
+Q-A02,Qwen4-35B-A3B,1,1,deliverable,Good geometry; owner would use it; wood appearance needs improvement.
+Q-A03,Qwen4-35B-A3B,1,1,deliverable,Good geometry; owner would use it; wood appearance needs improvement.
+G-A01,Gemma 4 26B,1,0,unusable,"Narrow drawer, incomplete divider and no texture visible; final-render display not confirmed."
+G-A02,Gemma 4 26B,0,0,unfinished,Invalid JSON tool arguments; empty specification and build files.
+G-A03,Gemma 4 26B,0,0,unfinished,Attempted unavailable Blender CLI instead of available bpy; no BLEND or FBX.
