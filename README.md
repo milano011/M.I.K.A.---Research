@@ -29,6 +29,8 @@ Nezavisni istraživački projekat posvećen lokalnoj veštačkoj inteligenciji, 
 
 - Autonomno 3D modelovanje u Blenderu: Qwen 3/3 BLEND+FBX, 2/3 isporučiva prema vlasniku; Gemma 1/3 BLEND+FBX, 0/3 isporučivih. Mali pilot na istom zadatku. [Studija 007](publications/007-qwen-gemma-blender-rtx3060ti/README.md)
 
+- Namenski LoRA trening Qwen4-35B-A3B na RTX 3060 Ti (8 GB VRAM-a) uz CPU offload: jezički prolaz v2 13/62 → 32/62, kritične jezičke greške 32 → 5. Obe verzije odbijene po unapred zadatim kriterijumima prihvatanja. [Studija 008](publications/008-qwen-serbian-lora-v2/README.md)
+
 ## Oblasti istraživanja
 
 - Performanse lokalnih jezičkih modela i raspodela između CPU-a i GPU-a.
@@ -67,6 +69,8 @@ Referentno okruženje iz decembra 2026. Svaka studija navodi sopstvene uslove me
 
 [Studija #007 — Qwen4 i Gemma 4: autonomno Blender modelovanje](publications/007-qwen-gemma-blender-rtx3060ti/README.md) — **objavljen pilot osnovnog poređenja**.
 
+[Studija #008 — Namenski LoRA trening Qwen4 za srpski na 8 GB VRAM-a](publications/008-qwen-serbian-lora-v2/README.md) — **objavljeno** (eksperimentalni rezultat; v1 i v2 NO-GO).
+
 ## Studije — pregled
 
 | Broj | Naslov | Ključni nalaz | Status |
@@ -78,6 +82,7 @@ Referentno okruženje iz decembra 2026. Svaka studija navodi sopstvene uslove me
 | 005 | [Podešavanje Ollame 0.40.21 na 8 GB](publications/005-gemma4-26b-ollama-optimization/README.md) | Trajni CUDA keš: pokretanje 122 → 21 s; mmap: vrh RAM-a −37,4% | Objavljeno |
 | 006 | [Qwen4 pre i posle Multilingual Fix LoRA](publications/006-qwen4-multilingual-fix-lora/README.md) | 2 → 0 jasnih neželjenih engleskih umetanja; zbir API trajanja +47,62%; jezičke greške ostaju | Objavljen pilot |
 | 007 | [Qwen4 i Gemma 4 u Blenderu](publications/007-qwen-gemma-blender-rtx3060ti/README.md) | Qwen 2/3 isporučiva, Gemma 0/3, prema vlasniku; mali pilot | Objavljen pilot |
+| 008 | [Namenski Qwen4 LoRA za srpski](publications/008-qwen-serbian-lora-v2/README.md) | AB2: 13/62 → 32/62 jezičkih prolaza; kritične greške 32 → 5; NO-GO | Objavljeno |
 
 ## Principi
 

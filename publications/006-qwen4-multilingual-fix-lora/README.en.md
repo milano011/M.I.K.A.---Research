@@ -82,3 +82,7 @@ The examples are exact excerpts of generated responses, not recommended wording.
 - The project owner initiated the experiment and approved publication. ChatGPT processed the record, checked calculations, conducted the retrospective AI language assessment, wrote the documentation and translated it. Additional Claude review did not take place because it was unavailable; no independent human peer review was conducted.
 - [Base GGUF model](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) · [Multilingual Fix LoRA](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA)
 - Text and derived data: [CC BY 4.0](../../LICENSE). Third-party materials and models retain their respective licenses.
+
+## Follow-up research
+
+[Study 008 — targeted Serbian LoRA fine-tuning](../008-qwen-serbian-lora-v2/README.en.md) documents two project-trained adapters using the same quantized Qwen base, separately from this third-party adapter experiment.

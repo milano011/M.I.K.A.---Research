@@ -22,6 +22,8 @@ Independent research into local AI, language model optimization on accessible ha
 
 - Autonomous Blender modelling: Qwen 3/3 BLEND+FBX and 2/3 owner-rated deliverable; Gemma 1/3 BLEND+FBX and 0/3 deliverable. Small single-task pilot. [Study 007](publications/007-qwen-gemma-blender-rtx3060ti/README.en.md)
 
+- Targeted Qwen4-35B-A3B LoRA training on an RTX 3060 Ti (8 GB VRAM) with CPU offload: v2 language rubric passes 13/62 → 32/62, critical language errors 32 → 5. Both variants failed predefined acceptance gates. [Study 008](publications/008-qwen-serbian-lora-v2/README.en.md)
+
 ## Research areas
 
 - Local LLM performance and CPU/GPU offloading.
@@ -60,6 +62,8 @@ Reference environment as of December 2026. Each study specifies its own measurem
 
 [Study 007](publications/007-qwen-gemma-blender-rtx3060ti/README.en.md): Qwen4 and Gemma 4 autonomous Blender modelling. **Published baseline pilot**.
 
+[Study 008](publications/008-qwen-serbian-lora-v2/README.en.md): Targeted Serbian LoRA fine-tuning of Qwen4-35B-A3B on 8 GB of VRAM. **Published** (experimental result; v1/v2 NO-GO).
+
 ## Studies at a glance
 
 | No. | Title | Key finding | Status |
@@ -71,6 +75,7 @@ Reference environment as of December 2026. Each study specifies its own measurem
 | 005 | [Tuning Ollama 0.40.21 on 8 GB](publications/005-gemma4-26b-ollama-optimization/README.en.md) | Persistent CUDA cache: start 122 → 21 s; mmap: peak RAM −37.4% | Published |
 | 006 | [Qwen4 before and after Multilingual Fix LoRA](publications/006-qwen4-multilingual-fix-lora/README.en.md) | 2 → 0 clear unrequested English insertions; aggregate API duration +47.62%; language errors remain | Published pilot |
 | 007 | [Qwen4 and Gemma 4 in Blender](publications/007-qwen-gemma-blender-rtx3060ti/README.en.md) | Qwen 2/3 owner-rated deliverable, Gemma 0/3; small pilot | Published pilot |
+| 008 | [Targeted Qwen4 LoRA for Serbian](publications/008-qwen-serbian-lora-v2/README.en.md) | AB2: 13/62 → 32/62 language passes; critical errors 32 → 5; NO-GO | Published |
 
 [Methodology](METHODOLOGY.en.md) · [AI disclosure](AI-DISCLOSURE.en.md) · [Privacy](PRIVACY.en.md) · [Roadmap](ROADMAP.en.md)
 

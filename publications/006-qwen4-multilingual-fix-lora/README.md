@@ -82,3 +82,7 @@ Izdvojeni fragmenti su doslovni delovi generisanih odgovora; nisu preporučene f
 - Vlasnik projekta inicirao je eksperiment i odobrio javnu objavu. ChatGPT je obradio zapis, proverio račun, izvršio retrospektivnu AI jezičku procenu i pripremio dokumentaciju i prevod. Dodatna revizija Claudeom nije obavljena zbog nedostupnosti; nezavisna ljudska recenzija nije sprovedena.
 - [Osnovni GGUF model](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) · [Multilingual Fix LoRA](https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA)
 - Tekst i izvedeni podaci: [CC BY 4.0](../../LICENSE). Materijali i modeli trećih strana zadržavaju svoje licence.
+
+## Nastavak istraživanja
+
+[Studija 008 — namenski LoRA trening za srpski](../008-qwen-serbian-lora-v2/README.md) dokumentuje dva sopstvena adaptera trenirana nad istom kvantizovanom Qwen bazom, odvojeno od ovog eksperimenta sa tuđim adapterom.
